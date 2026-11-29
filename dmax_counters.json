@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-27T04:08:08.095873Z",
+  "generated_at": "2026-11-29T04:06:21.389256Z",
   "bosses": {
     "Bulbasaur": {
       "types": [
@@ -25735,6 +25735,1125 @@
               "maxMove": "Max Spirit",
               "dps": 23.8,
               "tdo": 8855.0
+            }
+          }
+        }
+      }
+    },
+    "Cryogonal": {
+      "types": [
+        "Ice"
+      ],
+      "tier": "D-Max T3",
+      "cpStandard": 1598,
+      "cpBoosted": 1998,
+      "strategy_guide": "Cryogonal is a Ice-type Max Battle boss. Build a team of strong Max Attackers with super-effective Max Moves. Coordinate Max Meter charging with fast attacks, swap to a defensive tank when targeted, and unleash Max Phase attacks.",
+      "l40": {
+        "standard": [
+          {
+            "name": "Zacian (Crowned Sword)",
+            "types": [
+              "Fairy",
+              "Steel"
+            ],
+            "fast": "Metal Claw",
+            "charged": "Behemoth Blade",
+            "maxMove": "Behemoth Blade",
+            "role": "attacker",
+            "dps": 85.9,
+            "tdo": 10384.0,
+            "ttw": 121.0,
+            "faints": 0,
+            "survivalRate": 100.0
+          },
+          {
+            "name": "Zamazenta (Crowned Shield)",
+            "types": [
+              "Fighting",
+              "Steel"
+            ],
+            "fast": "Metal Claw",
+            "charged": "Behemoth Bash",
+            "maxMove": "Behemoth Bash",
+            "role": "attacker",
+            "dps": 81.3,
+            "tdo": 10330.0,
+            "ttw": 127.1,
+            "faints": 0,
+            "survivalRate": 100.0
+          },
+          {
+            "name": "Cinderace (G-Max)",
+            "types": [
+              "Fire"
+            ],
+            "fast": "Tackle",
+            "charged": "Blast Burn",
+            "maxMove": "G-Max Fireball",
+            "role": "attacker",
+            "dps": 70.6,
+            "tdo": 10418.0,
+            "ttw": 147.5,
+            "faints": 1,
+            "survivalRate": 100.0
+          },
+          {
+            "name": "Registeel",
+            "types": [
+              "Steel"
+            ],
+            "fast": "Metal Claw",
+            "charged": "Flash Cannon",
+            "maxMove": "Max Steelspike / Max Guard",
+            "role": "tank",
+            "dps": 49.8,
+            "tdo": 10154.0,
+            "ttw": 204.0,
+            "faints": 0,
+            "survivalRate": 100.0
+          },
+          {
+            "name": "Blissey",
+            "types": [
+              "Normal"
+            ],
+            "fast": "Pound",
+            "charged": "Hyper Beam",
+            "maxMove": "Max Spirit",
+            "role": "healer",
+            "dps": 41.8,
+            "tdo": 10383.0,
+            "ttw": 248.3,
+            "faints": 0,
+            "survivalRate": 100.0
+          },
+          {
+            "name": "Dialga",
+            "types": [
+              "Steel",
+              "Dragon"
+            ],
+            "fast": "Metal Claw",
+            "charged": "Iron Head",
+            "maxMove": "Max Steelspike",
+            "role": "attacker",
+            "dps": 65.9,
+            "tdo": 10047.0,
+            "ttw": 152.4,
+            "faints": 0,
+            "survivalRate": 100.0
+          },
+          {
+            "name": "Melmetal (G-Max)",
+            "types": [
+              "Steel"
+            ],
+            "fast": "Thunder Shock",
+            "charged": "Double Iron Bash",
+            "maxMove": "G-Max Meltdown",
+            "role": "attacker",
+            "dps": 66.6,
+            "tdo": 10162.0,
+            "ttw": 152.5,
+            "faints": 0,
+            "survivalRate": 100.0
+          },
+          {
+            "name": "Charizard (G-Max)",
+            "types": [
+              "Fire",
+              "Flying"
+            ],
+            "fast": "Dragon Breath",
+            "charged": "Blast Burn",
+            "maxMove": "G-Max Wildfire",
+            "role": "attacker",
+            "dps": 60.7,
+            "tdo": 10092.0,
+            "ttw": 166.2,
+            "faints": 1,
+            "survivalRate": 100.0
+          },
+          {
+            "name": "Excadrill",
+            "types": [
+              "Ground",
+              "Steel"
+            ],
+            "fast": "Metal Claw",
+            "charged": "Iron Head",
+            "maxMove": "Max Steelspike",
+            "role": "attacker",
+            "dps": 58.3,
+            "tdo": 9410.0,
+            "ttw": 175.8,
+            "faints": 1,
+            "survivalRate": 80.0
+          },
+          {
+            "name": "Metagross",
+            "types": [
+              "Steel",
+              "Psychic"
+            ],
+            "fast": "Bullet Punch",
+            "charged": "Meteor Mash",
+            "maxMove": "Max Steelspike",
+            "role": "attacker",
+            "dps": 58.6,
+            "tdo": 10355.0,
+            "ttw": 176.8,
+            "faints": 0,
+            "survivalRate": 100.0
+          },
+          {
+            "name": "Regice",
+            "types": [
+              "Ice"
+            ],
+            "fast": "Lock On",
+            "charged": "Focus Blast",
+            "maxMove": "Max Guard",
+            "role": "tank",
+            "dps": 49.3,
+            "tdo": 10265.0,
+            "ttw": 208.4,
+            "faints": 0,
+            "survivalRate": 100.0
+          },
+          {
+            "name": "Chansey",
+            "types": [
+              "Normal"
+            ],
+            "fast": "Pound",
+            "charged": "Hyper Beam",
+            "maxMove": "Max Spirit",
+            "role": "healer",
+            "dps": 34.7,
+            "tdo": 9512.0,
+            "ttw": 298.7,
+            "faints": 1,
+            "survivalRate": 80.0
+          },
+          {
+            "name": "Cinderace",
+            "types": [
+              "Fire"
+            ],
+            "fast": "Fire Spin",
+            "charged": "Pyroball",
+            "maxMove": "Max Flare",
+            "role": "attacker",
+            "dps": 57.2,
+            "tdo": 9926.0,
+            "ttw": 179.3,
+            "faints": 1,
+            "survivalRate": 84.0
+          },
+          {
+            "name": "Gallade",
+            "types": [
+              "Psychic",
+              "Fighting"
+            ],
+            "fast": "Low Kick",
+            "charged": "Sacred Sword",
+            "maxMove": "Max Knuckle",
+            "role": "attacker",
+            "dps": 57.3,
+            "tdo": 9490.0,
+            "ttw": 181.2,
+            "faints": 1,
+            "survivalRate": 80.0
+          },
+          {
+            "name": "Duraludon",
+            "types": [
+              "Steel",
+              "Dragon"
+            ],
+            "fast": "Metal Claw",
+            "charged": "Flash Cannon",
+            "maxMove": "Max Steelspike",
+            "role": "attacker",
+            "dps": 55.8,
+            "tdo": 10199.0,
+            "ttw": 182.8,
+            "faints": 1,
+            "survivalRate": 100.0
+          }
+        ],
+        "dodging": [
+          {
+            "name": "Zacian (Crowned Sword)",
+            "types": [
+              "Fairy",
+              "Steel"
+            ],
+            "fast": "Metal Claw",
+            "charged": "Behemoth Blade",
+            "maxMove": "Behemoth Blade",
+            "role": "attacker",
+            "dps": 88.4,
+            "tdo": 10114.0,
+            "ttw": 114.4,
+            "faints": 0,
+            "survivalRate": 100.0
+          },
+          {
+            "name": "Zamazenta (Crowned Shield)",
+            "types": [
+              "Fighting",
+              "Steel"
+            ],
+            "fast": "Metal Claw",
+            "charged": "Behemoth Bash",
+            "maxMove": "Behemoth Bash",
+            "role": "attacker",
+            "dps": 82.9,
+            "tdo": 10207.0,
+            "ttw": 123.1,
+            "faints": 0,
+            "survivalRate": 100.0
+          },
+          {
+            "name": "Dialga",
+            "types": [
+              "Steel",
+              "Dragon"
+            ],
+            "fast": "Metal Claw",
+            "charged": "Iron Head",
+            "maxMove": "Max Steelspike",
+            "role": "attacker",
+            "dps": 60.3,
+            "tdo": 10092.0,
+            "ttw": 167.4,
+            "faints": 0,
+            "survivalRate": 100.0
+          },
+          {
+            "name": "Registeel",
+            "types": [
+              "Steel"
+            ],
+            "fast": "Metal Claw",
+            "charged": "Flash Cannon",
+            "maxMove": "Max Steelspike / Max Guard",
+            "role": "tank",
+            "dps": 53.7,
+            "tdo": 10081.0,
+            "ttw": 187.6,
+            "faints": 0,
+            "survivalRate": 100.0
+          },
+          {
+            "name": "Blissey",
+            "types": [
+              "Normal"
+            ],
+            "fast": "Pound",
+            "charged": "Hyper Beam",
+            "maxMove": "Max Spirit",
+            "role": "healer",
+            "dps": 37.2,
+            "tdo": 10170.0,
+            "ttw": 256.0,
+            "faints": 0,
+            "survivalRate": 90.0
+          },
+          {
+            "name": "Melmetal (G-Max)",
+            "types": [
+              "Steel"
+            ],
+            "fast": "Thunder Shock",
+            "charged": "Double Iron Bash",
+            "maxMove": "G-Max Meltdown",
+            "role": "attacker",
+            "dps": 60.2,
+            "tdo": 10112.0,
+            "ttw": 167.8,
+            "faints": 0,
+            "survivalRate": 100.0
+          },
+          {
+            "name": "Cinderace (G-Max)",
+            "types": [
+              "Fire"
+            ],
+            "fast": "Fire Spin",
+            "charged": "Pyroball",
+            "maxMove": "G-Max Fireball",
+            "role": "attacker",
+            "dps": 59.5,
+            "tdo": 10164.0,
+            "ttw": 170.9,
+            "faints": 1,
+            "survivalRate": 100.0
+          },
+          {
+            "name": "Metagross",
+            "types": [
+              "Steel",
+              "Psychic"
+            ],
+            "fast": "Bullet Punch",
+            "charged": "Meteor Mash",
+            "maxMove": "Max Steelspike",
+            "role": "attacker",
+            "dps": 55.0,
+            "tdo": 10162.0,
+            "ttw": 184.7,
+            "faints": 0,
+            "survivalRate": 100.0
+          },
+          {
+            "name": "Darmanitan (Standard)",
+            "types": [
+              "Fire"
+            ],
+            "fast": "Fire Fang",
+            "charged": "Overheat",
+            "maxMove": "Max Flare",
+            "role": "attacker",
+            "dps": 53.8,
+            "tdo": 10189.0,
+            "ttw": 189.5,
+            "faints": 1,
+            "survivalRate": 100.0
+          },
+          {
+            "name": "Moltres",
+            "types": [
+              "Fire",
+              "Flying"
+            ],
+            "fast": "Fire Spin",
+            "charged": "Overheat",
+            "maxMove": "Max Flare",
+            "role": "attacker",
+            "dps": 53.2,
+            "tdo": 10121.0,
+            "ttw": 190.3,
+            "faints": 1,
+            "survivalRate": 100.0
+          },
+          {
+            "name": "Regice",
+            "types": [
+              "Ice"
+            ],
+            "fast": "Lock On",
+            "charged": "Focus Blast",
+            "maxMove": "Max Guard",
+            "role": "tank",
+            "dps": 51.2,
+            "tdo": 10474.0,
+            "ttw": 204.8,
+            "faints": 0,
+            "survivalRate": 100.0
+          },
+          {
+            "name": "Chansey",
+            "types": [
+              "Normal"
+            ],
+            "fast": "Pound",
+            "charged": "Hyper Beam",
+            "maxMove": "Max Spirit",
+            "role": "healer",
+            "dps": 27.7,
+            "tdo": 9095.0,
+            "ttw": 322.9,
+            "faints": 1,
+            "survivalRate": 78.0
+          },
+          {
+            "name": "Machamp (G-Max)",
+            "types": [
+              "Fighting"
+            ],
+            "fast": "Counter",
+            "charged": "Dynamic Punch",
+            "maxMove": "G-Max Chi Strike",
+            "role": "attacker",
+            "dps": 53.5,
+            "tdo": 9999.0,
+            "ttw": 191.9,
+            "faints": 1,
+            "survivalRate": 84.0
+          },
+          {
+            "name": "Gallade",
+            "types": [
+              "Psychic",
+              "Fighting"
+            ],
+            "fast": "Low Kick",
+            "charged": "Sacred Sword",
+            "maxMove": "Max Knuckle",
+            "role": "attacker",
+            "dps": 51.7,
+            "tdo": 10036.0,
+            "ttw": 194.2,
+            "faints": 1,
+            "survivalRate": 94.0
+          },
+          {
+            "name": "Charizard (G-Max)",
+            "types": [
+              "Fire",
+              "Flying"
+            ],
+            "fast": "Dragon Breath",
+            "charged": "Blast Burn",
+            "maxMove": "G-Max Wildfire",
+            "role": "attacker",
+            "dps": 52.5,
+            "tdo": 10237.0,
+            "ttw": 194.8,
+            "faints": 1,
+            "survivalRate": 100.0
+          }
+        ],
+        "team_composition": {
+          "standard": {
+            "min_players_needed": 1,
+            "strategy_label": "1 Attacker + 1 Tank + 1 Healer",
+            "slot1": {
+              "name": "Zacian (Crowned Sword)",
+              "types": [
+                "Fairy",
+                "Steel"
+              ],
+              "role": "attacker",
+              "fast": "Metal Claw",
+              "charged": "Behemoth Blade",
+              "maxMove": "Behemoth Blade",
+              "dps": 85.9,
+              "tdo": 10384.0
+            },
+            "slot2": {
+              "name": "Registeel",
+              "types": [
+                "Steel"
+              ],
+              "role": "tank",
+              "fast": "Metal Claw",
+              "charged": "Flash Cannon",
+              "maxMove": "Max Steelspike / Max Guard",
+              "dps": 49.8,
+              "tdo": 10154.0
+            },
+            "slot3": {
+              "name": "Blissey",
+              "types": [
+                "Normal"
+              ],
+              "role": "healer",
+              "fast": "Pound",
+              "charged": "Hyper Beam",
+              "maxMove": "Max Spirit",
+              "dps": 41.8,
+              "tdo": 10383.0
+            }
+          },
+          "dodging": {
+            "min_players_needed": 1,
+            "strategy_label": "1 Attacker + 1 Tank + 1 Healer",
+            "slot1": {
+              "name": "Zacian (Crowned Sword)",
+              "types": [
+                "Fairy",
+                "Steel"
+              ],
+              "role": "attacker",
+              "fast": "Metal Claw",
+              "charged": "Behemoth Blade",
+              "maxMove": "Behemoth Blade",
+              "dps": 88.4,
+              "tdo": 10114.0
+            },
+            "slot2": {
+              "name": "Registeel",
+              "types": [
+                "Steel"
+              ],
+              "role": "tank",
+              "fast": "Metal Claw",
+              "charged": "Flash Cannon",
+              "maxMove": "Max Steelspike / Max Guard",
+              "dps": 53.7,
+              "tdo": 10081.0
+            },
+            "slot3": {
+              "name": "Blissey",
+              "types": [
+                "Normal"
+              ],
+              "role": "healer",
+              "fast": "Pound",
+              "charged": "Hyper Beam",
+              "maxMove": "Max Spirit",
+              "dps": 37.2,
+              "tdo": 10170.0
+            }
+          }
+        }
+      },
+      "l50": {
+        "standard": [
+          {
+            "name": "Zacian (Crowned Sword)",
+            "types": [
+              "Fairy",
+              "Steel"
+            ],
+            "fast": "Metal Claw",
+            "charged": "Behemoth Blade",
+            "maxMove": "Behemoth Blade",
+            "role": "attacker",
+            "dps": 92.6,
+            "tdo": 10192.0,
+            "ttw": 110.0,
+            "faints": 0,
+            "survivalRate": 100.0
+          },
+          {
+            "name": "Zamazenta (Crowned Shield)",
+            "types": [
+              "Fighting",
+              "Steel"
+            ],
+            "fast": "Metal Claw",
+            "charged": "Behemoth Bash",
+            "maxMove": "Behemoth Bash",
+            "role": "attacker",
+            "dps": 83.6,
+            "tdo": 10307.0,
+            "ttw": 123.3,
+            "faints": 0,
+            "survivalRate": 100.0
+          },
+          {
+            "name": "Dialga",
+            "types": [
+              "Steel",
+              "Dragon"
+            ],
+            "fast": "Metal Claw",
+            "charged": "Iron Head",
+            "maxMove": "Max Steelspike",
+            "role": "attacker",
+            "dps": 72.8,
+            "tdo": 10383.0,
+            "ttw": 142.6,
+            "faints": 0,
+            "survivalRate": 100.0
+          },
+          {
+            "name": "Registeel",
+            "types": [
+              "Steel"
+            ],
+            "fast": "Metal Claw",
+            "charged": "Flash Cannon",
+            "maxMove": "Max Steelspike / Max Guard",
+            "role": "tank",
+            "dps": 53.5,
+            "tdo": 10387.0,
+            "ttw": 194.3,
+            "faints": 0,
+            "survivalRate": 100.0
+          },
+          {
+            "name": "Blissey",
+            "types": [
+              "Normal"
+            ],
+            "fast": "Pound",
+            "charged": "Hyper Beam",
+            "maxMove": "Max Spirit",
+            "role": "healer",
+            "dps": 43.1,
+            "tdo": 10167.0,
+            "ttw": 236.0,
+            "faints": 0,
+            "survivalRate": 100.0
+          },
+          {
+            "name": "Cinderace (G-Max)",
+            "types": [
+              "Fire"
+            ],
+            "fast": "Tackle",
+            "charged": "Blast Burn",
+            "maxMove": "G-Max Fireball",
+            "role": "attacker",
+            "dps": 71.8,
+            "tdo": 10324.0,
+            "ttw": 143.7,
+            "faints": 0,
+            "survivalRate": 100.0
+          },
+          {
+            "name": "Charizard (G-Max)",
+            "types": [
+              "Fire",
+              "Flying"
+            ],
+            "fast": "Dragon Breath",
+            "charged": "Blast Burn",
+            "maxMove": "G-Max Wildfire",
+            "role": "attacker",
+            "dps": 69.5,
+            "tdo": 10224.0,
+            "ttw": 147.2,
+            "faints": 1,
+            "survivalRate": 100.0
+          },
+          {
+            "name": "Melmetal (G-Max)",
+            "types": [
+              "Steel"
+            ],
+            "fast": "Thunder Shock",
+            "charged": "Double Iron Bash",
+            "maxMove": "G-Max Meltdown",
+            "role": "attacker",
+            "dps": 69.8,
+            "tdo": 10409.0,
+            "ttw": 149.1,
+            "faints": 0,
+            "survivalRate": 100.0
+          },
+          {
+            "name": "Excadrill",
+            "types": [
+              "Ground",
+              "Steel"
+            ],
+            "fast": "Metal Claw",
+            "charged": "Iron Head",
+            "maxMove": "Max Steelspike",
+            "role": "attacker",
+            "dps": 66.0,
+            "tdo": 9549.0,
+            "ttw": 154.8,
+            "faints": 1,
+            "survivalRate": 80.0
+          },
+          {
+            "name": "Gallade",
+            "types": [
+              "Psychic",
+              "Fighting"
+            ],
+            "fast": "Low Kick",
+            "charged": "Sacred Sword",
+            "maxMove": "Max Knuckle",
+            "role": "attacker",
+            "dps": 60.8,
+            "tdo": 9600.0,
+            "ttw": 167.1,
+            "faints": 1,
+            "survivalRate": 80.0
+          },
+          {
+            "name": "Regice",
+            "types": [
+              "Ice"
+            ],
+            "fast": "Lock On",
+            "charged": "Focus Blast",
+            "maxMove": "Max Guard",
+            "role": "tank",
+            "dps": 51.3,
+            "tdo": 10278.0,
+            "ttw": 200.4,
+            "faints": 0,
+            "survivalRate": 100.0
+          },
+          {
+            "name": "Chansey",
+            "types": [
+              "Normal"
+            ],
+            "fast": "Pound",
+            "charged": "Hyper Beam",
+            "maxMove": "Max Spirit",
+            "role": "healer",
+            "dps": 36.0,
+            "tdo": 9973.0,
+            "ttw": 287.2,
+            "faints": 1,
+            "survivalRate": 82.0
+          },
+          {
+            "name": "Metagross",
+            "types": [
+              "Steel",
+              "Psychic"
+            ],
+            "fast": "Bullet Punch",
+            "charged": "Meteor Mash",
+            "maxMove": "Max Steelspike",
+            "role": "attacker",
+            "dps": 60.2,
+            "tdo": 10370.0,
+            "ttw": 172.2,
+            "faints": 0,
+            "survivalRate": 100.0
+          },
+          {
+            "name": "Cinderace",
+            "types": [
+              "Fire"
+            ],
+            "fast": "Fire Spin",
+            "charged": "Pyroball",
+            "maxMove": "Max Flare",
+            "role": "attacker",
+            "dps": 60.2,
+            "tdo": 10382.0,
+            "ttw": 172.6,
+            "faints": 1,
+            "survivalRate": 100.0
+          },
+          {
+            "name": "Duraludon",
+            "types": [
+              "Steel",
+              "Dragon"
+            ],
+            "fast": "Metal Claw",
+            "charged": "Flash Cannon",
+            "maxMove": "Max Steelspike",
+            "role": "attacker",
+            "dps": 58.1,
+            "tdo": 10168.0,
+            "ttw": 175.2,
+            "faints": 0,
+            "survivalRate": 100.0
+          }
+        ],
+        "dodging": [
+          {
+            "name": "Zacian (Crowned Sword)",
+            "types": [
+              "Fairy",
+              "Steel"
+            ],
+            "fast": "Metal Claw",
+            "charged": "Behemoth Blade",
+            "maxMove": "Behemoth Blade",
+            "role": "attacker",
+            "dps": 100.1,
+            "tdo": 10307.0,
+            "ttw": 103.0,
+            "faints": 0,
+            "survivalRate": 100.0
+          },
+          {
+            "name": "Zamazenta (Crowned Shield)",
+            "types": [
+              "Fighting",
+              "Steel"
+            ],
+            "fast": "Metal Claw",
+            "charged": "Behemoth Bash",
+            "maxMove": "Behemoth Bash",
+            "role": "attacker",
+            "dps": 89.3,
+            "tdo": 10339.0,
+            "ttw": 115.8,
+            "faints": 0,
+            "survivalRate": 100.0
+          },
+          {
+            "name": "Melmetal (G-Max)",
+            "types": [
+              "Steel"
+            ],
+            "fast": "Thunder Shock",
+            "charged": "Double Iron Bash",
+            "maxMove": "G-Max Meltdown",
+            "role": "attacker",
+            "dps": 65.3,
+            "tdo": 10253.0,
+            "ttw": 157.0,
+            "faints": 0,
+            "survivalRate": 100.0
+          },
+          {
+            "name": "Registeel",
+            "types": [
+              "Steel"
+            ],
+            "fast": "Metal Claw",
+            "charged": "Flash Cannon",
+            "maxMove": "Max Steelspike / Max Guard",
+            "role": "tank",
+            "dps": 58.0,
+            "tdo": 10549.0,
+            "ttw": 182.0,
+            "faints": 0,
+            "survivalRate": 100.0
+          },
+          {
+            "name": "Blissey",
+            "types": [
+              "Normal"
+            ],
+            "fast": "Pound",
+            "charged": "Hyper Beam",
+            "maxMove": "Max Spirit",
+            "role": "healer",
+            "dps": 41.4,
+            "tdo": 10295.0,
+            "ttw": 248.9,
+            "faints": 0,
+            "survivalRate": 100.0
+          },
+          {
+            "name": "Dialga",
+            "types": [
+              "Steel",
+              "Dragon"
+            ],
+            "fast": "Metal Claw",
+            "charged": "Iron Head",
+            "maxMove": "Max Steelspike",
+            "role": "attacker",
+            "dps": 65.0,
+            "tdo": 10252.0,
+            "ttw": 157.6,
+            "faints": 0,
+            "survivalRate": 100.0
+          },
+          {
+            "name": "Cinderace (G-Max)",
+            "types": [
+              "Fire"
+            ],
+            "fast": "Tackle",
+            "charged": "Blast Burn",
+            "maxMove": "G-Max Fireball",
+            "role": "attacker",
+            "dps": 63.9,
+            "tdo": 10163.0,
+            "ttw": 159.1,
+            "faints": 0,
+            "survivalRate": 100.0
+          },
+          {
+            "name": "Metagross",
+            "types": [
+              "Steel",
+              "Psychic"
+            ],
+            "fast": "Bullet Punch",
+            "charged": "Meteor Mash",
+            "maxMove": "Max Steelspike",
+            "role": "attacker",
+            "dps": 60.5,
+            "tdo": 10301.0,
+            "ttw": 170.2,
+            "faints": 0,
+            "survivalRate": 100.0
+          },
+          {
+            "name": "Excadrill",
+            "types": [
+              "Ground",
+              "Steel"
+            ],
+            "fast": "Metal Claw",
+            "charged": "Iron Head",
+            "maxMove": "Max Steelspike",
+            "role": "attacker",
+            "dps": 58.8,
+            "tdo": 10111.0,
+            "ttw": 172.4,
+            "faints": 1,
+            "survivalRate": 96.0
+          },
+          {
+            "name": "Machamp (G-Max)",
+            "types": [
+              "Fighting"
+            ],
+            "fast": "Karate Chop",
+            "charged": "Dynamic Punch",
+            "maxMove": "G-Max Chi Strike",
+            "role": "attacker",
+            "dps": 56.5,
+            "tdo": 10112.0,
+            "ttw": 179.5,
+            "faints": 1,
+            "survivalRate": 98.0
+          },
+          {
+            "name": "Regice",
+            "types": [
+              "Ice"
+            ],
+            "fast": "Lock On",
+            "charged": "Focus Blast",
+            "maxMove": "Max Guard",
+            "role": "tank",
+            "dps": 52.7,
+            "tdo": 10219.0,
+            "ttw": 193.9,
+            "faints": 0,
+            "survivalRate": 100.0
+          },
+          {
+            "name": "Chansey",
+            "types": [
+              "Normal"
+            ],
+            "fast": "Pound",
+            "charged": "Hyper Beam",
+            "maxMove": "Max Spirit",
+            "role": "healer",
+            "dps": 30.4,
+            "tdo": 9200.0,
+            "ttw": 284.9,
+            "faints": 1,
+            "survivalRate": 80.0
+          },
+          {
+            "name": "Urshifu (Rapid Strike)",
+            "types": [
+              "Fighting",
+              "Water"
+            ],
+            "fast": "Counter",
+            "charged": "Dynamic Punch",
+            "maxMove": "Max Knuckle",
+            "role": "attacker",
+            "dps": 56.4,
+            "tdo": 9779.0,
+            "ttw": 179.9,
+            "faints": 1,
+            "survivalRate": 80.0
+          },
+          {
+            "name": "Cinderace",
+            "types": [
+              "Fire"
+            ],
+            "fast": "Fire Spin",
+            "charged": "Pyroball",
+            "maxMove": "Max Flare",
+            "role": "attacker",
+            "dps": 55.9,
+            "tdo": 10072.0,
+            "ttw": 180.2,
+            "faints": 1,
+            "survivalRate": 100.0
+          },
+          {
+            "name": "Charizard (G-Max)",
+            "types": [
+              "Fire",
+              "Flying"
+            ],
+            "fast": "Fire Spin",
+            "charged": "Blast Burn",
+            "maxMove": "G-Max Wildfire",
+            "role": "attacker",
+            "dps": 56.5,
+            "tdo": 10182.0,
+            "ttw": 180.3,
+            "faints": 1,
+            "survivalRate": 100.0
+          }
+        ],
+        "team_composition": {
+          "standard": {
+            "min_players_needed": 1,
+            "strategy_label": "1 Attacker + 1 Tank + 1 Healer",
+            "slot1": {
+              "name": "Zacian (Crowned Sword)",
+              "types": [
+                "Fairy",
+                "Steel"
+              ],
+              "role": "attacker",
+              "fast": "Metal Claw",
+              "charged": "Behemoth Blade",
+              "maxMove": "Behemoth Blade",
+              "dps": 92.6,
+              "tdo": 10192.0
+            },
+            "slot2": {
+              "name": "Registeel",
+              "types": [
+                "Steel"
+              ],
+              "role": "tank",
+              "fast": "Metal Claw",
+              "charged": "Flash Cannon",
+              "maxMove": "Max Steelspike / Max Guard",
+              "dps": 53.5,
+              "tdo": 10387.0
+            },
+            "slot3": {
+              "name": "Blissey",
+              "types": [
+                "Normal"
+              ],
+              "role": "healer",
+              "fast": "Pound",
+              "charged": "Hyper Beam",
+              "maxMove": "Max Spirit",
+              "dps": 43.1,
+              "tdo": 10167.0
+            }
+          },
+          "dodging": {
+            "min_players_needed": 1,
+            "strategy_label": "1 Attacker + 1 Tank + 1 Healer",
+            "slot1": {
+              "name": "Zacian (Crowned Sword)",
+              "types": [
+                "Fairy",
+                "Steel"
+              ],
+              "role": "attacker",
+              "fast": "Metal Claw",
+              "charged": "Behemoth Blade",
+              "maxMove": "Behemoth Blade",
+              "dps": 100.1,
+              "tdo": 10307.0
+            },
+            "slot2": {
+              "name": "Registeel",
+              "types": [
+                "Steel"
+              ],
+              "role": "tank",
+              "fast": "Metal Claw",
+              "charged": "Flash Cannon",
+              "maxMove": "Max Steelspike / Max Guard",
+              "dps": 58.0,
+              "tdo": 10549.0
+            },
+            "slot3": {
+              "name": "Blissey",
+              "types": [
+                "Normal"
+              ],
+              "role": "healer",
+              "fast": "Pound",
+              "charged": "Hyper Beam",
+              "maxMove": "Max Spirit",
+              "dps": 41.4,
+              "tdo": 10295.0
             }
           }
         }
