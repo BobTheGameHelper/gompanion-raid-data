@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-29T13:02:07.817464",
+  "generated_at": "2026-11-30T05:02:12.503889",
   "bosses": {
     "Beedrill (MEGA)": {
       "types": [
@@ -12555,6 +12555,2511 @@
             "avg_faints": 25,
             "ttw": 670.5,
             "estimator": 2.27
+          }
+        ]
+      }
+    },
+    "Diglett (Alola)": {
+      "types": [
+        "Ground",
+        "Steel"
+      ],
+      "tier": "T1",
+      "l40": {
+        "megas": [
+          {
+            "name": "Mewtwo (MEGA X)",
+            "types": [
+              "Psychic",
+              "Fighting"
+            ],
+            "fast": "Counter",
+            "charged": "Dynamic Punch +",
+            "dps": 123.83,
+            "tdo": 13931.0,
+            "avg_faints": 0,
+            "ttw": 4.8,
+            "estimator": 0.03
+          },
+          {
+            "name": "Kyogre (PRIMAL)",
+            "types": [
+              "Water"
+            ],
+            "fast": "Waterfall",
+            "charged": "Origin Pulse",
+            "dps": 93.48,
+            "tdo": 13146.0,
+            "avg_faints": 0,
+            "ttw": 6.4,
+            "estimator": 0.04
+          },
+          {
+            "name": "Greninja (MEGA)",
+            "types": [
+              "Water",
+              "Dark"
+            ],
+            "fast": "Water Shuriken",
+            "charged": "Surf +",
+            "dps": 106.14,
+            "tdo": 6965.0,
+            "avg_faints": 0,
+            "ttw": 5.7,
+            "estimator": 0.03
+          },
+          {
+            "name": "Delphox (MEGA)",
+            "types": [
+              "Fire",
+              "Psychic"
+            ],
+            "fast": "Fire Spin",
+            "charged": "Mystical Fire +",
+            "dps": 110.31,
+            "tdo": 6075.0,
+            "avg_faints": 0,
+            "ttw": 5.4,
+            "estimator": 0.03
+          },
+          {
+            "name": "Falinks (MEGA)",
+            "types": [
+              "Fighting"
+            ],
+            "fast": "Counter",
+            "charged": "Brick Break +",
+            "dps": 97.29,
+            "tdo": 8807.0,
+            "avg_faints": 0,
+            "ttw": 6.2,
+            "estimator": 0.04
+          },
+          {
+            "name": "Mewtwo (MEGA Y)",
+            "types": [
+              "Psychic"
+            ],
+            "fast": "Counter",
+            "charged": "Focus Blast",
+            "dps": 89.87,
+            "tdo": 10110.0,
+            "avg_faints": 0,
+            "ttw": 6.7,
+            "estimator": 0.04
+          },
+          {
+            "name": "Heracross (MEGA)",
+            "types": [
+              "Bug",
+              "Fighting"
+            ],
+            "fast": "Counter",
+            "charged": "Close Combat",
+            "dps": 83.56,
+            "tdo": 11153.0,
+            "avg_faints": 0,
+            "ttw": 7.2,
+            "estimator": 0.04
+          },
+          {
+            "name": "Groudon (PRIMAL)",
+            "types": [
+              "Ground",
+              "Fire"
+            ],
+            "fast": "Mud Shot",
+            "charged": "Precipice Blades",
+            "dps": 92.05,
+            "tdo": 8237.0,
+            "avg_faints": 0,
+            "ttw": 6.5,
+            "estimator": 0.04
+          },
+          {
+            "name": "Lucario (MEGA)",
+            "types": [
+              "Fighting",
+              "Steel"
+            ],
+            "fast": "Force Palm",
+            "charged": "Aura Sphere",
+            "dps": 108.77,
+            "tdo": 4923.0,
+            "avg_faints": 0,
+            "ttw": 5.5,
+            "estimator": 0.03
+          },
+          {
+            "name": "Charizard (MEGA Y)",
+            "types": [
+              "Fire",
+              "Flying"
+            ],
+            "fast": "Fire Spin",
+            "charged": "Blast Burn",
+            "dps": 93.92,
+            "tdo": 7547.0,
+            "avg_faints": 0,
+            "ttw": 6.4,
+            "estimator": 0.04
+          },
+          {
+            "name": "Starmie (MEGA)",
+            "types": [
+              "Water",
+              "Psychic"
+            ],
+            "fast": "Water Gun",
+            "charged": "Liquidation +",
+            "dps": 96.14,
+            "tdo": 7011.0,
+            "avg_faints": 0,
+            "ttw": 6.2,
+            "estimator": 0.04
+          },
+          {
+            "name": "Blaziken (MEGA)",
+            "types": [
+              "Fire",
+              "Fighting"
+            ],
+            "fast": "Counter",
+            "charged": "Aura Sphere",
+            "dps": 105.59,
+            "tdo": 5040.0,
+            "avg_faints": 0,
+            "ttw": 5.7,
+            "estimator": 0.03
+          },
+          {
+            "name": "Gallade (MEGA)",
+            "types": [
+              "Psychic",
+              "Fighting"
+            ],
+            "fast": "Low Kick",
+            "charged": "Sacred Sword",
+            "dps": 89.24,
+            "tdo": 8078.0,
+            "avg_faints": 0,
+            "ttw": 6.7,
+            "estimator": 0.04
+          },
+          {
+            "name": "Garchomp (MEGA)",
+            "types": [
+              "Dragon",
+              "Ground"
+            ],
+            "fast": "Mud Shot",
+            "charged": "Earth Power",
+            "dps": 82.53,
+            "tdo": 9848.0,
+            "avg_faints": 0,
+            "ttw": 7.3,
+            "estimator": 0.04
+          },
+          {
+            "name": "Swampert (MEGA)",
+            "types": [
+              "Water",
+              "Ground"
+            ],
+            "fast": "Water Gun",
+            "charged": "Hydro Cannon",
+            "dps": 81.01,
+            "tdo": 9114.0,
+            "avg_faints": 0,
+            "ttw": 7.4,
+            "estimator": 0.04
+          },
+          {
+            "name": "Salamence (MEGA)",
+            "types": [
+              "Dragon",
+              "Flying"
+            ],
+            "fast": "Fire Fang",
+            "charged": "Hydro Pump",
+            "dps": 68.11,
+            "tdo": 11920.0,
+            "avg_faints": 0,
+            "ttw": 8.8,
+            "estimator": 0.05
+          },
+          {
+            "name": "Gyarados (MEGA)",
+            "types": [
+              "Water",
+              "Dark"
+            ],
+            "fast": "Waterfall",
+            "charged": "Hydro Pump",
+            "dps": 72.69,
+            "tdo": 8673.0,
+            "avg_faints": 0,
+            "ttw": 8.3,
+            "estimator": 0.05
+          },
+          {
+            "name": "Blastoise (MEGA)",
+            "types": [
+              "Water"
+            ],
+            "fast": "Water Gun",
+            "charged": "Hydro Cannon",
+            "dps": 76.02,
+            "tdo": 7043.0,
+            "avg_faints": 0,
+            "ttw": 7.9,
+            "estimator": 0.05
+          },
+          {
+            "name": "Chandelure (MEGA)",
+            "types": [
+              "Ghost",
+              "Fire"
+            ],
+            "fast": "Fire Spin",
+            "charged": "Overheat",
+            "dps": 88.94,
+            "tdo": 4002.0,
+            "avg_faints": 0,
+            "ttw": 6.7,
+            "estimator": 0.04
+          },
+          {
+            "name": "Chesnaught (MEGA)",
+            "types": [
+              "Grass",
+              "Fighting"
+            ],
+            "fast": "Low Kick",
+            "charged": "Seed Bomb +",
+            "dps": 62.01,
+            "tdo": 10852.0,
+            "avg_faints": 0,
+            "ttw": 9.7,
+            "estimator": 0.06
+          },
+          {
+            "name": "Lopunny (MEGA)",
+            "types": [
+              "Normal",
+              "Fighting"
+            ],
+            "fast": "Double Kick",
+            "charged": "Focus Blast",
+            "dps": 73.0,
+            "tdo": 6051.0,
+            "avg_faints": 0,
+            "ttw": 8.2,
+            "estimator": 0.05
+          },
+          {
+            "name": "Alakazam (MEGA)",
+            "types": [
+              "Psychic"
+            ],
+            "fast": "Counter",
+            "charged": "Focus Blast",
+            "dps": 77.66,
+            "tdo": 4668.0,
+            "avg_faints": 0,
+            "ttw": 7.7,
+            "estimator": 0.04
+          },
+          {
+            "name": "Staraptor (MEGA)",
+            "types": [
+              "Fighting",
+              "Flying"
+            ],
+            "fast": "Sand Attack",
+            "charged": "Close Combat",
+            "dps": 60.16,
+            "tdo": 9870.0,
+            "avg_faints": 0,
+            "ttw": 10.0,
+            "estimator": 0.06
+          },
+          {
+            "name": "Latios (MEGA)",
+            "types": [
+              "Dragon",
+              "Psychic"
+            ],
+            "fast": "Zen Headbutt",
+            "charged": "Aura Sphere",
+            "dps": 67.35,
+            "tdo": 6630.0,
+            "avg_faints": 0,
+            "ttw": 8.9,
+            "estimator": 0.05
+          },
+          {
+            "name": "Charizard (MEGA X)",
+            "types": [
+              "Fire",
+              "Dragon"
+            ],
+            "fast": "Fire Spin",
+            "charged": "Blast Burn",
+            "dps": 80.04,
+            "tdo": 3915.0,
+            "avg_faints": 0,
+            "ttw": 7.5,
+            "estimator": 0.04
+          },
+          {
+            "name": "Latias (MEGA)",
+            "types": [
+              "Dragon",
+              "Psychic"
+            ],
+            "fast": "Zen Headbutt",
+            "charged": "Aura Sphere",
+            "dps": 58.88,
+            "tdo": 7359.0,
+            "avg_faints": 0,
+            "ttw": 10.2,
+            "estimator": 0.06
+          },
+          {
+            "name": "Sharpedo (MEGA)",
+            "types": [
+              "Water",
+              "Dark"
+            ],
+            "fast": "Waterfall",
+            "charged": "Hydro Pump",
+            "dps": 71.51,
+            "tdo": 3633.0,
+            "avg_faints": 0,
+            "ttw": 8.4,
+            "estimator": 0.05
+          },
+          {
+            "name": "Houndoom (MEGA)",
+            "types": [
+              "Dark",
+              "Fire"
+            ],
+            "fast": "Fire Fang",
+            "charged": "Fire Blast",
+            "dps": 72.78,
+            "tdo": 3257.0,
+            "avg_faints": 0,
+            "ttw": 8.2,
+            "estimator": 0.05
+          },
+          {
+            "name": "Pinsir (MEGA)",
+            "types": [
+              "Bug",
+              "Flying"
+            ],
+            "fast": "Rock Smash",
+            "charged": "Super Power",
+            "dps": 59.07,
+            "tdo": 5815.0,
+            "avg_faints": 0,
+            "ttw": 10.2,
+            "estimator": 0.06
+          },
+          {
+            "name": "Slowbro (MEGA)",
+            "types": [
+              "Water",
+              "Psychic"
+            ],
+            "fast": "Water Gun",
+            "charged": "Surf",
+            "dps": 54.35,
+            "tdo": 6903.0,
+            "avg_faints": 0,
+            "ttw": 11.0,
+            "estimator": 0.06
+          }
+        ],
+        "shadows": [
+          {
+            "name": "Shadow Groudon",
+            "types": [
+              "Ground"
+            ],
+            "fast": "Mud Shot",
+            "charged": "Precipice Blades",
+            "dps": 85.24,
+            "tdo": 7628.0,
+            "avg_faints": 0,
+            "ttw": 7.0,
+            "estimator": 0.04
+          },
+          {
+            "name": "Shadow Landorus (Incarnate)",
+            "types": [
+              "Ground",
+              "Flying"
+            ],
+            "fast": "Mud Shot",
+            "charged": "Earth Power",
+            "dps": 76.95,
+            "tdo": 9935.0,
+            "avg_faints": 0,
+            "ttw": 7.8,
+            "estimator": 0.04
+          },
+          {
+            "name": "Shadow Kyogre",
+            "types": [
+              "Water"
+            ],
+            "fast": "Waterfall",
+            "charged": "Origin Pulse",
+            "dps": 85.88,
+            "tdo": 6763.0,
+            "avg_faints": 0,
+            "ttw": 7.0,
+            "estimator": 0.04
+          },
+          {
+            "name": "Shadow Reshiram",
+            "types": [
+              "Dragon",
+              "Fire"
+            ],
+            "fast": "Fire Fang",
+            "charged": "Fusion Flare",
+            "dps": 96.06,
+            "tdo": 4372.0,
+            "avg_faints": 0,
+            "ttw": 6.2,
+            "estimator": 0.04
+          },
+          {
+            "name": "Shadow Conkeldurr",
+            "types": [
+              "Fighting"
+            ],
+            "fast": "Force Palm",
+            "charged": "Dynamic Punch",
+            "dps": 85.77,
+            "tdo": 5676.0,
+            "avg_faints": 0,
+            "ttw": 7.0,
+            "estimator": 0.04
+          },
+          {
+            "name": "Shadow Garchomp",
+            "types": [
+              "Dragon",
+              "Ground"
+            ],
+            "fast": "Mud Shot",
+            "charged": "Earth Power",
+            "dps": 77.69,
+            "tdo": 6723.0,
+            "avg_faints": 0,
+            "ttw": 7.7,
+            "estimator": 0.04
+          },
+          {
+            "name": "Shadow Salamence",
+            "types": [
+              "Dragon",
+              "Flying"
+            ],
+            "fast": "Fire Fang",
+            "charged": "Hydro Pump",
+            "dps": 73.56,
+            "tdo": 7151.0,
+            "avg_faints": 0,
+            "ttw": 8.2,
+            "estimator": 0.05
+          },
+          {
+            "name": "Shadow Gyarados",
+            "types": [
+              "Water",
+              "Flying"
+            ],
+            "fast": "Waterfall",
+            "charged": "Hydro Pump",
+            "dps": 72.25,
+            "tdo": 7486.0,
+            "avg_faints": 0,
+            "ttw": 8.3,
+            "estimator": 0.05
+          },
+          {
+            "name": "Shadow Moltres",
+            "types": [
+              "Fire",
+              "Flying"
+            ],
+            "fast": "Fire Spin",
+            "charged": "Overheat",
+            "dps": 82.53,
+            "tdo": 4814.0,
+            "avg_faints": 0,
+            "ttw": 7.3,
+            "estimator": 0.04
+          },
+          {
+            "name": "Shadow Ho-Oh",
+            "types": [
+              "Fire",
+              "Flying"
+            ],
+            "fast": "Incinerate",
+            "charged": "Sacred Fire",
+            "dps": 74.65,
+            "tdo": 6254.0,
+            "avg_faints": 0,
+            "ttw": 8.0,
+            "estimator": 0.05
+          },
+          {
+            "name": "Shadow Mewtwo",
+            "types": [
+              "Psychic"
+            ],
+            "fast": "Counter",
+            "charged": "Focus Blast",
+            "dps": 79.01,
+            "tdo": 5273.0,
+            "avg_faints": 0,
+            "ttw": 7.6,
+            "estimator": 0.04
+          },
+          {
+            "name": "Shadow Blaziken",
+            "types": [
+              "Fire",
+              "Fighting"
+            ],
+            "fast": "Fire Spin",
+            "charged": "Aura Sphere",
+            "dps": 93.5,
+            "tdo": 3107.0,
+            "avg_faints": 0,
+            "ttw": 6.4,
+            "estimator": 0.04
+          },
+          {
+            "name": "Shadow Gallade",
+            "types": [
+              "Psychic",
+              "Fighting"
+            ],
+            "fast": "Low Kick",
+            "charged": "Sacred Sword",
+            "dps": 80.71,
+            "tdo": 4779.0,
+            "avg_faints": 0,
+            "ttw": 7.4,
+            "estimator": 0.04
+          },
+          {
+            "name": "Shadow Greninja",
+            "types": [
+              "Water",
+              "Dark"
+            ],
+            "fast": "Water Shuriken",
+            "charged": "Hydro Cannon",
+            "dps": 84.55,
+            "tdo": 4060.0,
+            "avg_faints": 0,
+            "ttw": 7.1,
+            "estimator": 0.04
+          },
+          {
+            "name": "Shadow Machamp",
+            "types": [
+              "Fighting"
+            ],
+            "fast": "Counter",
+            "charged": "Dynamic Punch",
+            "dps": 78.46,
+            "tdo": 4646.0,
+            "avg_faints": 0,
+            "ttw": 7.6,
+            "estimator": 0.04
+          },
+          {
+            "name": "Shadow Swampert",
+            "types": [
+              "Water",
+              "Ground"
+            ],
+            "fast": "Mud Shot",
+            "charged": "Hydro Cannon",
+            "dps": 74.12,
+            "tdo": 5507.0,
+            "avg_faints": 0,
+            "ttw": 8.1,
+            "estimator": 0.05
+          },
+          {
+            "name": "Shadow Mamoswine",
+            "types": [
+              "Ice",
+              "Ground"
+            ],
+            "fast": "Mud Slap",
+            "charged": "High Horsepower",
+            "dps": 78.35,
+            "tdo": 4639.0,
+            "avg_faints": 0,
+            "ttw": 7.7,
+            "estimator": 0.04
+          },
+          {
+            "name": "Shadow Hariyama",
+            "types": [
+              "Fighting"
+            ],
+            "fast": "Force Palm",
+            "charged": "Dynamic Punch",
+            "dps": 75.71,
+            "tdo": 4808.0,
+            "avg_faints": 0,
+            "ttw": 7.9,
+            "estimator": 0.05
+          },
+          {
+            "name": "Shadow Torterra",
+            "types": [
+              "Grass",
+              "Ground"
+            ],
+            "fast": "Mud Slap",
+            "charged": "Earthquake",
+            "dps": 64.19,
+            "tdo": 7777.0,
+            "avg_faints": 0,
+            "ttw": 9.3,
+            "estimator": 0.05
+          },
+          {
+            "name": "Shadow Kingler",
+            "types": [
+              "Water"
+            ],
+            "fast": "Bubble",
+            "charged": "Crabhammer",
+            "dps": 82.02,
+            "tdo": 3670.0,
+            "avg_faints": 0,
+            "ttw": 7.3,
+            "estimator": 0.04
+          },
+          {
+            "name": "Shadow Charizard",
+            "types": [
+              "Fire",
+              "Flying"
+            ],
+            "fast": "Fire Spin",
+            "charged": "Blast Burn",
+            "dps": 79.78,
+            "tdo": 3976.0,
+            "avg_faints": 0,
+            "ttw": 7.5,
+            "estimator": 0.04
+          },
+          {
+            "name": "Shadow Rhyperior",
+            "types": [
+              "Ground",
+              "Rock"
+            ],
+            "fast": "Mud Slap",
+            "charged": "Earthquake",
+            "dps": 75.33,
+            "tdo": 4460.0,
+            "avg_faints": 0,
+            "ttw": 8.0,
+            "estimator": 0.05
+          },
+          {
+            "name": "Shadow Golisopod",
+            "types": [
+              "Bug",
+              "Water"
+            ],
+            "fast": "Waterfall",
+            "charged": "Razor Shell",
+            "dps": 70.7,
+            "tdo": 5253.0,
+            "avg_faints": 0,
+            "ttw": 8.5,
+            "estimator": 0.05
+          },
+          {
+            "name": "Shadow Heatran",
+            "types": [
+              "Fire",
+              "Steel"
+            ],
+            "fast": "Fire Spin",
+            "charged": "Magma Storm",
+            "dps": 85.46,
+            "tdo": 2965.0,
+            "avg_faints": 0,
+            "ttw": 7.0,
+            "estimator": 0.04
+          },
+          {
+            "name": "Shadow Annihilape",
+            "types": [
+              "Fighting",
+              "Ghost"
+            ],
+            "fast": "Counter",
+            "charged": "Close Combat",
+            "dps": 67.85,
+            "tdo": 5871.0,
+            "avg_faints": 0,
+            "ttw": 8.8,
+            "estimator": 0.05
+          },
+          {
+            "name": "Shadow Excadrill",
+            "types": [
+              "Ground",
+              "Steel"
+            ],
+            "fast": "Mud Slap",
+            "charged": "Scorching Sands",
+            "dps": 81.26,
+            "tdo": 3350.0,
+            "avg_faints": 0,
+            "ttw": 7.4,
+            "estimator": 0.04
+          },
+          {
+            "name": "Shadow Samurott",
+            "types": [
+              "Water"
+            ],
+            "fast": "Waterfall",
+            "charged": "Hydro Cannon",
+            "dps": 74.34,
+            "tdo": 4273.0,
+            "avg_faints": 0,
+            "ttw": 8.1,
+            "estimator": 0.05
+          },
+          {
+            "name": "Shadow Feraligatr",
+            "types": [
+              "Water"
+            ],
+            "fast": "Water Gun",
+            "charged": "Hydro Cannon",
+            "dps": 72.44,
+            "tdo": 4564.0,
+            "avg_faints": 0,
+            "ttw": 8.3,
+            "estimator": 0.05
+          },
+          {
+            "name": "Shadow Entei",
+            "types": [
+              "Fire"
+            ],
+            "fast": "Fire Fang",
+            "charged": "Overheat",
+            "dps": 78.73,
+            "tdo": 3483.0,
+            "avg_faints": 0,
+            "ttw": 7.6,
+            "estimator": 0.04
+          },
+          {
+            "name": "Shadow Ursaluna",
+            "types": [
+              "Ground",
+              "Normal"
+            ],
+            "fast": "Rock Smash",
+            "charged": "High Horsepower",
+            "dps": 65.06,
+            "tdo": 6172.0,
+            "avg_faints": 0,
+            "ttw": 9.2,
+            "estimator": 0.05
+          }
+        ],
+        "regulars": [
+          {
+            "name": "Keldeo (Resolute)",
+            "types": [
+              "Water",
+              "Fighting"
+            ],
+            "fast": "Low Kick",
+            "charged": "Secret Sword",
+            "dps": 92.0,
+            "tdo": 8729.0,
+            "avg_faints": 0,
+            "ttw": 6.5,
+            "estimator": 0.04
+          },
+          {
+            "name": "Landorus (Therian)",
+            "types": [
+              "Ground",
+              "Flying"
+            ],
+            "fast": "Mud Shot",
+            "charged": "Sandsear Storm",
+            "dps": 79.51,
+            "tdo": 10795.0,
+            "avg_faints": 0,
+            "ttw": 7.5,
+            "estimator": 0.04
+          },
+          {
+            "name": "Groudon",
+            "types": [
+              "Ground"
+            ],
+            "fast": "Mud Shot",
+            "charged": "Precipice Blades",
+            "dps": 71.62,
+            "tdo": 7834.0,
+            "avg_faints": 0,
+            "ttw": 8.4,
+            "estimator": 0.05
+          },
+          {
+            "name": "Kyogre",
+            "types": [
+              "Water"
+            ],
+            "fast": "Waterfall",
+            "charged": "Origin Pulse",
+            "dps": 72.59,
+            "tdo": 7424.0,
+            "avg_faints": 0,
+            "ttw": 8.3,
+            "estimator": 0.05
+          },
+          {
+            "name": "Blacephalon",
+            "types": [
+              "Fire",
+              "Ghost"
+            ],
+            "fast": "Incinerate",
+            "charged": "Mind Blown",
+            "dps": 98.72,
+            "tdo": 2923.0,
+            "avg_faints": 0,
+            "ttw": 6.1,
+            "estimator": 0.03
+          },
+          {
+            "name": "Keldeo (Ordinary)",
+            "types": [
+              "Water",
+              "Fighting"
+            ],
+            "fast": "Low Kick",
+            "charged": "Sacred Sword",
+            "dps": 73.47,
+            "tdo": 6807.0,
+            "avg_faints": 0,
+            "ttw": 8.2,
+            "estimator": 0.05
+          },
+          {
+            "name": "Reshiram",
+            "types": [
+              "Dragon",
+              "Fire"
+            ],
+            "fast": "Fire Fang",
+            "charged": "Fusion Flare",
+            "dps": 80.9,
+            "tdo": 4455.0,
+            "avg_faints": 0,
+            "ttw": 7.4,
+            "estimator": 0.04
+          },
+          {
+            "name": "Urshifu (Rapid Strike)",
+            "types": [
+              "Fighting",
+              "Water"
+            ],
+            "fast": "Counter",
+            "charged": "Dynamic Punch",
+            "dps": 70.89,
+            "tdo": 6568.0,
+            "avg_faints": 0,
+            "ttw": 8.5,
+            "estimator": 0.05
+          },
+          {
+            "name": "Terrakion",
+            "types": [
+              "Rock",
+              "Fighting"
+            ],
+            "fast": "Double Kick",
+            "charged": "Sacred Sword",
+            "dps": 79.72,
+            "tdo": 4549.0,
+            "avg_faints": 0,
+            "ttw": 7.5,
+            "estimator": 0.04
+          },
+          {
+            "name": "Landorus (Incarnate)",
+            "types": [
+              "Ground",
+              "Flying"
+            ],
+            "fast": "Mud Shot",
+            "charged": "Earth Power",
+            "dps": 64.17,
+            "tdo": 8712.0,
+            "avg_faints": 0,
+            "ttw": 9.4,
+            "estimator": 0.05
+          },
+          {
+            "name": "Conkeldurr",
+            "types": [
+              "Fighting"
+            ],
+            "fast": "Force Palm",
+            "charged": "Dynamic Punch",
+            "dps": 72.0,
+            "tdo": 6163.0,
+            "avg_faints": 0,
+            "ttw": 8.3,
+            "estimator": 0.05
+          },
+          {
+            "name": "Urshifu (Single Strike)",
+            "types": [
+              "Fighting",
+              "Dark"
+            ],
+            "fast": "Counter",
+            "charged": "Dynamic Punch",
+            "dps": 70.66,
+            "tdo": 6396.0,
+            "avg_faints": 0,
+            "ttw": 8.5,
+            "estimator": 0.05
+          },
+          {
+            "name": "Zapdos (Galarian)",
+            "types": [
+              "Fighting",
+              "Flying"
+            ],
+            "fast": "Counter",
+            "charged": "Close Combat",
+            "dps": 63.31,
+            "tdo": 8747.0,
+            "avg_faints": 0,
+            "ttw": 9.5,
+            "estimator": 0.05
+          },
+          {
+            "name": "Virizion",
+            "types": [
+              "Grass",
+              "Fighting"
+            ],
+            "fast": "Double Kick",
+            "charged": "Sacred Sword",
+            "dps": 59.52,
+            "tdo": 10415.0,
+            "avg_faints": 0,
+            "ttw": 10.1,
+            "estimator": 0.06
+          },
+          {
+            "name": "Lucario",
+            "types": [
+              "Fighting",
+              "Steel"
+            ],
+            "fast": "Force Palm",
+            "charged": "Aura Sphere",
+            "dps": 84.57,
+            "tdo": 3487.0,
+            "avg_faints": 0,
+            "ttw": 7.1,
+            "estimator": 0.04
+          },
+          {
+            "name": "Decidueye (Hisuian)",
+            "types": [
+              "Grass",
+              "Fighting"
+            ],
+            "fast": "Magical Leaf",
+            "charged": "Aura Sphere",
+            "dps": 62.91,
+            "tdo": 7990.0,
+            "avg_faints": 0,
+            "ttw": 9.5,
+            "estimator": 0.05
+          },
+          {
+            "name": "Hawlucha",
+            "types": [
+              "Fighting",
+              "Flying"
+            ],
+            "fast": "Low Kick",
+            "charged": "Flying Press",
+            "dps": 62.51,
+            "tdo": 8069.0,
+            "avg_faints": 0,
+            "ttw": 9.6,
+            "estimator": 0.05
+          },
+          {
+            "name": "Marshadow",
+            "types": [
+              "Fighting",
+              "Ghost"
+            ],
+            "fast": "Counter",
+            "charged": "Close Combat",
+            "dps": 67.21,
+            "tdo": 6015.0,
+            "avg_faints": 0,
+            "ttw": 8.9,
+            "estimator": 0.05
+          },
+          {
+            "name": "Garchomp",
+            "types": [
+              "Dragon",
+              "Ground"
+            ],
+            "fast": "Mud Shot",
+            "charged": "Earth Power",
+            "dps": 64.76,
+            "tdo": 6710.0,
+            "avg_faints": 0,
+            "ttw": 9.3,
+            "estimator": 0.05
+          },
+          {
+            "name": "Buzzwole",
+            "types": [
+              "Bug",
+              "Fighting"
+            ],
+            "fast": "Counter",
+            "charged": "Super Power",
+            "dps": 61.78,
+            "tdo": 7602.0,
+            "avg_faints": 0,
+            "ttw": 9.7,
+            "estimator": 0.06
+          },
+          {
+            "name": "Moltres",
+            "types": [
+              "Fire",
+              "Flying"
+            ],
+            "fast": "Fire Spin",
+            "charged": "Overheat",
+            "dps": 69.17,
+            "tdo": 5340.0,
+            "avg_faints": 0,
+            "ttw": 8.7,
+            "estimator": 0.05
+          },
+          {
+            "name": "Breloom",
+            "types": [
+              "Grass",
+              "Fighting"
+            ],
+            "fast": "Force Palm",
+            "charged": "Dynamic Punch",
+            "dps": 69.79,
+            "tdo": 5042.0,
+            "avg_faints": 0,
+            "ttw": 8.6,
+            "estimator": 0.05
+          },
+          {
+            "name": "Inteleon",
+            "types": [
+              "Water"
+            ],
+            "fast": "Water Gun",
+            "charged": "Hydro Cannon",
+            "dps": 75.8,
+            "tdo": 3851.0,
+            "avg_faints": 0,
+            "ttw": 7.9,
+            "estimator": 0.05
+          },
+          {
+            "name": "Quaquaval",
+            "types": [
+              "Water",
+              "Fighting"
+            ],
+            "fast": "Low Kick",
+            "charged": "Hydro Cannon",
+            "dps": 68.71,
+            "tdo": 4964.0,
+            "avg_faints": 0,
+            "ttw": 8.7,
+            "estimator": 0.05
+          },
+          {
+            "name": "Ho-Oh",
+            "types": [
+              "Fire",
+              "Flying"
+            ],
+            "fast": "Incinerate",
+            "charged": "Sacred Fire",
+            "dps": 62.18,
+            "tdo": 6443.0,
+            "avg_faints": 0,
+            "ttw": 9.6,
+            "estimator": 0.06
+          },
+          {
+            "name": "Kyurem (White)",
+            "types": [
+              "Dragon",
+              "Ice"
+            ],
+            "fast": "Ice Fang",
+            "charged": "Fusion Flare",
+            "dps": 66.25,
+            "tdo": 5324.0,
+            "avg_faints": 0,
+            "ttw": 9.1,
+            "estimator": 0.05
+          },
+          {
+            "name": "Primarina",
+            "types": [
+              "Water",
+              "Fairy"
+            ],
+            "fast": "Waterfall",
+            "charged": "Hydro Cannon",
+            "dps": 67.06,
+            "tdo": 5078.0,
+            "avg_faints": 0,
+            "ttw": 8.9,
+            "estimator": 0.05
+          },
+          {
+            "name": "Volcarona",
+            "types": [
+              "Bug",
+              "Fire"
+            ],
+            "fast": "Fire Spin",
+            "charged": "Overheat",
+            "dps": 71.86,
+            "tdo": 4071.0,
+            "avg_faints": 0,
+            "ttw": 8.4,
+            "estimator": 0.05
+          },
+          {
+            "name": "Gallade",
+            "types": [
+              "Psychic",
+              "Fighting"
+            ],
+            "fast": "Low Kick",
+            "charged": "Sacred Sword",
+            "dps": 66.24,
+            "tdo": 5165.0,
+            "avg_faints": 0,
+            "ttw": 9.1,
+            "estimator": 0.05
+          },
+          {
+            "name": "Salamence",
+            "types": [
+              "Dragon",
+              "Flying"
+            ],
+            "fast": "Fire Fang",
+            "charged": "Hydro Pump",
+            "dps": 60.83,
+            "tdo": 6653.0,
+            "avg_faints": 0,
+            "ttw": 9.9,
+            "estimator": 0.06
+          }
+        ]
+      },
+      "l50": {
+        "megas": [
+          {
+            "name": "Mewtwo (MEGA X)",
+            "types": [
+              "Psychic",
+              "Fighting"
+            ],
+            "fast": "Counter",
+            "charged": "Dynamic Punch +",
+            "dps": 132.39,
+            "tdo": 17377.0,
+            "avg_faints": 0,
+            "ttw": 4.5,
+            "estimator": 0.03
+          },
+          {
+            "name": "Kyogre (PRIMAL)",
+            "types": [
+              "Water"
+            ],
+            "fast": "Waterfall",
+            "charged": "Origin Pulse",
+            "dps": 99.5,
+            "tdo": 13993.0,
+            "avg_faints": 0,
+            "ttw": 6.0,
+            "estimator": 0.03
+          },
+          {
+            "name": "Falinks (MEGA)",
+            "types": [
+              "Fighting"
+            ],
+            "fast": "Counter",
+            "charged": "Brick Break +",
+            "dps": 104.12,
+            "tdo": 10512.0,
+            "avg_faints": 0,
+            "ttw": 5.8,
+            "estimator": 0.03
+          },
+          {
+            "name": "Greninja (MEGA)",
+            "types": [
+              "Water",
+              "Dark"
+            ],
+            "fast": "Water Shuriken",
+            "charged": "Surf +",
+            "dps": 112.68,
+            "tdo": 8216.0,
+            "avg_faints": 0,
+            "ttw": 5.3,
+            "estimator": 0.03
+          },
+          {
+            "name": "Delphox (MEGA)",
+            "types": [
+              "Fire",
+              "Psychic"
+            ],
+            "fast": "Fire Spin",
+            "charged": "Mystical Fire +",
+            "dps": 117.34,
+            "tdo": 7108.0,
+            "avg_faints": 0,
+            "ttw": 5.1,
+            "estimator": 0.03
+          },
+          {
+            "name": "Heracross (MEGA)",
+            "types": [
+              "Bug",
+              "Fighting"
+            ],
+            "fast": "Counter",
+            "charged": "Close Combat",
+            "dps": 88.85,
+            "tdo": 15548.0,
+            "avg_faints": 0,
+            "ttw": 6.8,
+            "estimator": 0.04
+          },
+          {
+            "name": "Lucario (MEGA)",
+            "types": [
+              "Fighting",
+              "Steel"
+            ],
+            "fast": "Force Palm",
+            "charged": "Aura Sphere",
+            "dps": 117.32,
+            "tdo": 6416.0,
+            "avg_faints": 0,
+            "ttw": 5.1,
+            "estimator": 0.03
+          },
+          {
+            "name": "Mewtwo (MEGA Y)",
+            "types": [
+              "Psychic"
+            ],
+            "fast": "Counter",
+            "charged": "Focus Blast",
+            "dps": 95.65,
+            "tdo": 11588.0,
+            "avg_faints": 0,
+            "ttw": 6.3,
+            "estimator": 0.04
+          },
+          {
+            "name": "Starmie (MEGA)",
+            "types": [
+              "Water",
+              "Psychic"
+            ],
+            "fast": "Water Gun",
+            "charged": "Liquidation +",
+            "dps": 102.04,
+            "tdo": 8548.0,
+            "avg_faints": 0,
+            "ttw": 5.9,
+            "estimator": 0.03
+          },
+          {
+            "name": "Charizard (MEGA Y)",
+            "types": [
+              "Fire",
+              "Flying"
+            ],
+            "fast": "Fire Spin",
+            "charged": "Blast Burn",
+            "dps": 99.65,
+            "tdo": 8624.0,
+            "avg_faints": 0,
+            "ttw": 6.0,
+            "estimator": 0.03
+          },
+          {
+            "name": "Groudon (PRIMAL)",
+            "types": [
+              "Ground",
+              "Fire"
+            ],
+            "fast": "Mud Shot",
+            "charged": "Precipice Blades",
+            "dps": 96.83,
+            "tdo": 9299.0,
+            "avg_faints": 0,
+            "ttw": 6.2,
+            "estimator": 0.04
+          },
+          {
+            "name": "Blaziken (MEGA)",
+            "types": [
+              "Fire",
+              "Fighting"
+            ],
+            "fast": "Fire Spin",
+            "charged": "Aura Sphere",
+            "dps": 111.87,
+            "tdo": 5796.0,
+            "avg_faints": 0,
+            "ttw": 5.4,
+            "estimator": 0.03
+          },
+          {
+            "name": "Gallade (MEGA)",
+            "types": [
+              "Psychic",
+              "Fighting"
+            ],
+            "fast": "Low Kick",
+            "charged": "Sacred Sword",
+            "dps": 94.49,
+            "tdo": 9540.0,
+            "avg_faints": 0,
+            "ttw": 6.3,
+            "estimator": 0.04
+          },
+          {
+            "name": "Garchomp (MEGA)",
+            "types": [
+              "Dragon",
+              "Ground"
+            ],
+            "fast": "Mud Shot",
+            "charged": "Earth Power",
+            "dps": 87.54,
+            "tdo": 11684.0,
+            "avg_faints": 0,
+            "ttw": 6.9,
+            "estimator": 0.04
+          },
+          {
+            "name": "Swampert (MEGA)",
+            "types": [
+              "Water",
+              "Ground"
+            ],
+            "fast": "Mud Shot",
+            "charged": "Hydro Cannon",
+            "dps": 85.96,
+            "tdo": 11672.0,
+            "avg_faints": 0,
+            "ttw": 7.0,
+            "estimator": 0.04
+          },
+          {
+            "name": "Salamence (MEGA)",
+            "types": [
+              "Dragon",
+              "Flying"
+            ],
+            "fast": "Fire Fang",
+            "charged": "Hydro Pump",
+            "dps": 72.93,
+            "tdo": 12763.0,
+            "avg_faints": 0,
+            "ttw": 8.2,
+            "estimator": 0.05
+          },
+          {
+            "name": "Blastoise (MEGA)",
+            "types": [
+              "Water"
+            ],
+            "fast": "Water Gun",
+            "charged": "Hydro Cannon",
+            "dps": 80.57,
+            "tdo": 9196.0,
+            "avg_faints": 0,
+            "ttw": 7.4,
+            "estimator": 0.04
+          },
+          {
+            "name": "Gyarados (MEGA)",
+            "types": [
+              "Water",
+              "Dark"
+            ],
+            "fast": "Waterfall",
+            "charged": "Hydro Pump",
+            "dps": 77.81,
+            "tdo": 9883.0,
+            "avg_faints": 0,
+            "ttw": 7.7,
+            "estimator": 0.04
+          },
+          {
+            "name": "Chandelure (MEGA)",
+            "types": [
+              "Ghost",
+              "Fire"
+            ],
+            "fast": "Fire Spin",
+            "charged": "Overheat",
+            "dps": 95.8,
+            "tdo": 4775.0,
+            "avg_faints": 0,
+            "ttw": 6.3,
+            "estimator": 0.04
+          },
+          {
+            "name": "Chesnaught (MEGA)",
+            "types": [
+              "Grass",
+              "Fighting"
+            ],
+            "fast": "Low Kick",
+            "charged": "Seed Bomb +",
+            "dps": 67.32,
+            "tdo": 11781.0,
+            "avg_faints": 0,
+            "ttw": 8.9,
+            "estimator": 0.05
+          },
+          {
+            "name": "Alakazam (MEGA)",
+            "types": [
+              "Psychic"
+            ],
+            "fast": "Counter",
+            "charged": "Focus Blast",
+            "dps": 83.44,
+            "tdo": 5867.0,
+            "avg_faints": 0,
+            "ttw": 7.2,
+            "estimator": 0.04
+          },
+          {
+            "name": "Lopunny (MEGA)",
+            "types": [
+              "Normal",
+              "Fighting"
+            ],
+            "fast": "Double Kick",
+            "charged": "Focus Blast",
+            "dps": 77.38,
+            "tdo": 7342.0,
+            "avg_faints": 0,
+            "ttw": 7.8,
+            "estimator": 0.04
+          },
+          {
+            "name": "Charizard (MEGA X)",
+            "types": [
+              "Fire",
+              "Dragon"
+            ],
+            "fast": "Fire Spin",
+            "charged": "Blast Burn",
+            "dps": 86.25,
+            "tdo": 4958.0,
+            "avg_faints": 0,
+            "ttw": 7.0,
+            "estimator": 0.04
+          },
+          {
+            "name": "Latios (MEGA)",
+            "types": [
+              "Dragon",
+              "Psychic"
+            ],
+            "fast": "Zen Headbutt",
+            "charged": "Aura Sphere",
+            "dps": 72.56,
+            "tdo": 8282.0,
+            "avg_faints": 0,
+            "ttw": 8.3,
+            "estimator": 0.05
+          },
+          {
+            "name": "Staraptor (MEGA)",
+            "types": [
+              "Fighting",
+              "Flying"
+            ],
+            "fast": "Sand Attack",
+            "charged": "Close Combat",
+            "dps": 64.48,
+            "tdo": 11285.0,
+            "avg_faints": 0,
+            "ttw": 9.3,
+            "estimator": 0.05
+          },
+          {
+            "name": "Latias (MEGA)",
+            "types": [
+              "Dragon",
+              "Psychic"
+            ],
+            "fast": "Zen Headbutt",
+            "charged": "Aura Sphere",
+            "dps": 62.63,
+            "tdo": 9306.0,
+            "avg_faints": 0,
+            "ttw": 9.6,
+            "estimator": 0.05
+          },
+          {
+            "name": "Sharpedo (MEGA)",
+            "types": [
+              "Water",
+              "Dark"
+            ],
+            "fast": "Waterfall",
+            "charged": "Hydro Pump",
+            "dps": 75.47,
+            "tdo": 4572.0,
+            "avg_faints": 0,
+            "ttw": 8.0,
+            "estimator": 0.05
+          },
+          {
+            "name": "Pinsir (MEGA)",
+            "types": [
+              "Bug",
+              "Flying"
+            ],
+            "fast": "Rock Smash",
+            "charged": "Super Power",
+            "dps": 63.12,
+            "tdo": 7310.0,
+            "avg_faints": 0,
+            "ttw": 9.5,
+            "estimator": 0.05
+          },
+          {
+            "name": "Houndoom (MEGA)",
+            "types": [
+              "Dark",
+              "Fire"
+            ],
+            "fast": "Fire Fang",
+            "charged": "Dark Pulse +",
+            "dps": 78.03,
+            "tdo": 3817.0,
+            "avg_faints": 0,
+            "ttw": 7.7,
+            "estimator": 0.04
+          },
+          {
+            "name": "Sceptile (MEGA)",
+            "types": [
+              "Grass",
+              "Dragon"
+            ],
+            "fast": "Fury Cutter",
+            "charged": "Earthquake",
+            "dps": 62.9,
+            "tdo": 6518.0,
+            "avg_faints": 0,
+            "ttw": 9.5,
+            "estimator": 0.05
+          }
+        ],
+        "shadows": [
+          {
+            "name": "Shadow Groudon",
+            "types": [
+              "Ground"
+            ],
+            "fast": "Mud Shot",
+            "charged": "Precipice Blades",
+            "dps": 91.06,
+            "tdo": 9435.0,
+            "avg_faints": 0,
+            "ttw": 6.6,
+            "estimator": 0.04
+          },
+          {
+            "name": "Shadow Kyogre",
+            "types": [
+              "Water"
+            ],
+            "fast": "Waterfall",
+            "charged": "Origin Pulse",
+            "dps": 91.71,
+            "tdo": 7936.0,
+            "avg_faints": 0,
+            "ttw": 6.5,
+            "estimator": 0.04
+          },
+          {
+            "name": "Shadow Landorus (Incarnate)",
+            "types": [
+              "Ground",
+              "Flying"
+            ],
+            "fast": "Mud Shot",
+            "charged": "Earth Power",
+            "dps": 81.91,
+            "tdo": 11121.0,
+            "avg_faints": 0,
+            "ttw": 7.3,
+            "estimator": 0.04
+          },
+          {
+            "name": "Shadow Conkeldurr",
+            "types": [
+              "Fighting"
+            ],
+            "fast": "Force Palm",
+            "charged": "Dynamic Punch",
+            "dps": 91.6,
+            "tdo": 7593.0,
+            "avg_faints": 0,
+            "ttw": 6.5,
+            "estimator": 0.04
+          },
+          {
+            "name": "Shadow Reshiram",
+            "types": [
+              "Dragon",
+              "Fire"
+            ],
+            "fast": "Fire Fang",
+            "charged": "Fusion Flare",
+            "dps": 102.98,
+            "tdo": 5300.0,
+            "avg_faints": 0,
+            "ttw": 5.8,
+            "estimator": 0.03
+          },
+          {
+            "name": "Shadow Garchomp",
+            "types": [
+              "Dragon",
+              "Ground"
+            ],
+            "fast": "Mud Shot",
+            "charged": "Earth Power",
+            "dps": 82.54,
+            "tdo": 8333.0,
+            "avg_faints": 0,
+            "ttw": 7.3,
+            "estimator": 0.04
+          },
+          {
+            "name": "Shadow Ho-Oh",
+            "types": [
+              "Fire",
+              "Flying"
+            ],
+            "fast": "Incinerate",
+            "charged": "Sacred Fire",
+            "dps": 79.92,
+            "tdo": 7966.0,
+            "avg_faints": 0,
+            "ttw": 7.5,
+            "estimator": 0.04
+          },
+          {
+            "name": "Shadow Salamence",
+            "types": [
+              "Dragon",
+              "Flying"
+            ],
+            "fast": "Fire Fang",
+            "charged": "Hydro Pump",
+            "dps": 78.0,
+            "tdo": 8190.0,
+            "avg_faints": 0,
+            "ttw": 7.7,
+            "estimator": 0.04
+          },
+          {
+            "name": "Shadow Moltres",
+            "types": [
+              "Fire",
+              "Flying"
+            ],
+            "fast": "Fire Spin",
+            "charged": "Overheat",
+            "dps": 88.05,
+            "tdo": 5684.0,
+            "avg_faints": 0,
+            "ttw": 6.8,
+            "estimator": 0.04
+          },
+          {
+            "name": "Shadow Blaziken",
+            "types": [
+              "Fire",
+              "Fighting"
+            ],
+            "fast": "Counter",
+            "charged": "Aura Sphere",
+            "dps": 100.05,
+            "tdo": 3752.0,
+            "avg_faints": 0,
+            "ttw": 6.0,
+            "estimator": 0.03
+          },
+          {
+            "name": "Shadow Gyarados",
+            "types": [
+              "Water",
+              "Flying"
+            ],
+            "fast": "Waterfall",
+            "charged": "Hydro Pump",
+            "dps": 76.27,
+            "tdo": 8342.0,
+            "avg_faints": 0,
+            "ttw": 7.9,
+            "estimator": 0.04
+          },
+          {
+            "name": "Shadow Mewtwo",
+            "types": [
+              "Psychic"
+            ],
+            "fast": "Counter",
+            "charged": "Focus Blast",
+            "dps": 84.0,
+            "tdo": 6182.0,
+            "avg_faints": 0,
+            "ttw": 7.1,
+            "estimator": 0.04
+          },
+          {
+            "name": "Shadow Swampert",
+            "types": [
+              "Water",
+              "Ground"
+            ],
+            "fast": "Mud Shot",
+            "charged": "Hydro Cannon",
+            "dps": 79.32,
+            "tdo": 7098.0,
+            "avg_faints": 0,
+            "ttw": 7.6,
+            "estimator": 0.04
+          },
+          {
+            "name": "Shadow Gallade",
+            "types": [
+              "Psychic",
+              "Fighting"
+            ],
+            "fast": "Low Kick",
+            "charged": "Sacred Sword",
+            "dps": 84.91,
+            "tdo": 5715.0,
+            "avg_faints": 0,
+            "ttw": 7.1,
+            "estimator": 0.04
+          },
+          {
+            "name": "Shadow Machamp",
+            "types": [
+              "Fighting"
+            ],
+            "fast": "Counter",
+            "charged": "Dynamic Punch",
+            "dps": 83.27,
+            "tdo": 5962.0,
+            "avg_faints": 0,
+            "ttw": 7.2,
+            "estimator": 0.04
+          },
+          {
+            "name": "Shadow Greninja",
+            "types": [
+              "Water",
+              "Dark"
+            ],
+            "fast": "Water Shuriken",
+            "charged": "Hydro Cannon",
+            "dps": 89.34,
+            "tdo": 4659.0,
+            "avg_faints": 0,
+            "ttw": 6.7,
+            "estimator": 0.04
+          },
+          {
+            "name": "Shadow Mamoswine",
+            "types": [
+              "Ice",
+              "Ground"
+            ],
+            "fast": "Mud Slap",
+            "charged": "High Horsepower",
+            "dps": 83.65,
+            "tdo": 5630.0,
+            "avg_faints": 0,
+            "ttw": 7.2,
+            "estimator": 0.04
+          },
+          {
+            "name": "Shadow Hariyama",
+            "types": [
+              "Fighting"
+            ],
+            "fast": "Force Palm",
+            "charged": "Dynamic Punch",
+            "dps": 80.22,
+            "tdo": 6133.0,
+            "avg_faints": 0,
+            "ttw": 7.5,
+            "estimator": 0.04
+          },
+          {
+            "name": "Shadow Torterra",
+            "types": [
+              "Grass",
+              "Ground"
+            ],
+            "fast": "Mud Slap",
+            "charged": "Earthquake",
+            "dps": 68.16,
+            "tdo": 9940.0,
+            "avg_faints": 0,
+            "ttw": 8.8,
+            "estimator": 0.05
+          },
+          {
+            "name": "Shadow Charizard",
+            "types": [
+              "Fire",
+              "Flying"
+            ],
+            "fast": "Fire Spin",
+            "charged": "Blast Burn",
+            "dps": 85.1,
+            "tdo": 4964.0,
+            "avg_faints": 0,
+            "ttw": 7.1,
+            "estimator": 0.04
+          },
+          {
+            "name": "Shadow Golisopod",
+            "types": [
+              "Bug",
+              "Water"
+            ],
+            "fast": "Waterfall",
+            "charged": "Razor Shell",
+            "dps": 75.19,
+            "tdo": 7049.0,
+            "avg_faints": 0,
+            "ttw": 8.0,
+            "estimator": 0.05
+          },
+          {
+            "name": "Shadow Kingler",
+            "types": [
+              "Water"
+            ],
+            "fast": "Bubble",
+            "charged": "Crabhammer",
+            "dps": 88.08,
+            "tdo": 4229.0,
+            "avg_faints": 0,
+            "ttw": 6.8,
+            "estimator": 0.04
+          },
+          {
+            "name": "Shadow Heatran",
+            "types": [
+              "Fire",
+              "Steel"
+            ],
+            "fast": "Fire Spin",
+            "charged": "Magma Storm",
+            "dps": 91.71,
+            "tdo": 3666.0,
+            "avg_faints": 0,
+            "ttw": 6.5,
+            "estimator": 0.04
+          },
+          {
+            "name": "Shadow Rhyperior",
+            "types": [
+              "Ground",
+              "Rock"
+            ],
+            "fast": "Mud Slap",
+            "charged": "Earthquake",
+            "dps": 80.15,
+            "tdo": 5395.0,
+            "avg_faints": 0,
+            "ttw": 7.5,
+            "estimator": 0.04
+          },
+          {
+            "name": "Shadow Annihilape",
+            "types": [
+              "Fighting",
+              "Ghost"
+            ],
+            "fast": "Counter",
+            "charged": "Close Combat",
+            "dps": 72.15,
+            "tdo": 7192.0,
+            "avg_faints": 0,
+            "ttw": 8.3,
+            "estimator": 0.05
+          },
+          {
+            "name": "Shadow Samurott",
+            "types": [
+              "Water"
+            ],
+            "fast": "Waterfall",
+            "charged": "Hydro Cannon",
+            "dps": 79.13,
+            "tdo": 5419.0,
+            "avg_faints": 0,
+            "ttw": 7.6,
+            "estimator": 0.04
+          },
+          {
+            "name": "Shadow Feraligatr",
+            "types": [
+              "Water"
+            ],
+            "fast": "Water Gun",
+            "charged": "Hydro Cannon",
+            "dps": 77.26,
+            "tdo": 5633.0,
+            "avg_faints": 0,
+            "ttw": 7.8,
+            "estimator": 0.04
+          },
+          {
+            "name": "Shadow Excadrill",
+            "types": [
+              "Ground",
+              "Steel"
+            ],
+            "fast": "Mud Slap",
+            "charged": "Scorching Sands",
+            "dps": 86.29,
+            "tdo": 3997.0,
+            "avg_faints": 0,
+            "ttw": 7.0,
+            "estimator": 0.04
+          },
+          {
+            "name": "Shadow Chesnaught",
+            "types": [
+              "Grass",
+              "Fighting"
+            ],
+            "fast": "Low Kick",
+            "charged": "Super Power",
+            "dps": 63.08,
+            "tdo": 9934.0,
+            "avg_faints": 0,
+            "ttw": 9.5,
+            "estimator": 0.05
+          },
+          {
+            "name": "Shadow Delphox",
+            "types": [
+              "Fire",
+              "Psychic"
+            ],
+            "fast": "Fire Spin",
+            "charged": "Blast Burn",
+            "dps": 87.5,
+            "tdo": 3705.0,
+            "avg_faints": 0,
+            "ttw": 6.9,
+            "estimator": 0.04
+          }
+        ],
+        "regulars": [
+          {
+            "name": "Keldeo (Resolute)",
+            "types": [
+              "Water",
+              "Fighting"
+            ],
+            "fast": "Low Kick",
+            "charged": "Secret Sword",
+            "dps": 96.92,
+            "tdo": 9912.0,
+            "avg_faints": 0,
+            "ttw": 6.2,
+            "estimator": 0.04
+          },
+          {
+            "name": "Landorus (Therian)",
+            "types": [
+              "Ground",
+              "Flying"
+            ],
+            "fast": "Mud Shot",
+            "charged": "Sandsear Storm",
+            "dps": 84.75,
+            "tdo": 12834.0,
+            "avg_faints": 0,
+            "ttw": 7.1,
+            "estimator": 0.04
+          },
+          {
+            "name": "Kyogre",
+            "types": [
+              "Water"
+            ],
+            "fast": "Waterfall",
+            "charged": "Origin Pulse",
+            "dps": 77.12,
+            "tdo": 9202.0,
+            "avg_faints": 0,
+            "ttw": 7.8,
+            "estimator": 0.04
+          },
+          {
+            "name": "Blacephalon",
+            "types": [
+              "Fire",
+              "Ghost"
+            ],
+            "fast": "Incinerate",
+            "charged": "Mind Blown",
+            "dps": 105.92,
+            "tdo": 3461.0,
+            "avg_faints": 0,
+            "ttw": 5.7,
+            "estimator": 0.03
+          },
+          {
+            "name": "Keldeo (Ordinary)",
+            "types": [
+              "Water",
+              "Fighting"
+            ],
+            "fast": "Low Kick",
+            "charged": "Sacred Sword",
+            "dps": 77.7,
+            "tdo": 8159.0,
+            "avg_faints": 0,
+            "ttw": 7.7,
+            "estimator": 0.04
+          },
+          {
+            "name": "Groudon",
+            "types": [
+              "Ground"
+            ],
+            "fast": "Mud Shot",
+            "charged": "Precipice Blades",
+            "dps": 76.29,
+            "tdo": 8582.0,
+            "avg_faints": 0,
+            "ttw": 7.9,
+            "estimator": 0.04
+          },
+          {
+            "name": "Reshiram",
+            "types": [
+              "Dragon",
+              "Fire"
+            ],
+            "fast": "Fire Fang",
+            "charged": "Fusion Flare",
+            "dps": 87.4,
+            "tdo": 5463.0,
+            "avg_faints": 0,
+            "ttw": 6.9,
+            "estimator": 0.04
+          },
+          {
+            "name": "Zapdos (Galarian)",
+            "types": [
+              "Fighting",
+              "Flying"
+            ],
+            "fast": "Counter",
+            "charged": "Close Combat",
+            "dps": 67.7,
+            "tdo": 11344.0,
+            "avg_faints": 0,
+            "ttw": 8.9,
+            "estimator": 0.05
+          },
+          {
+            "name": "Terrakion",
+            "types": [
+              "Rock",
+              "Fighting"
+            ],
+            "fast": "Double Kick",
+            "charged": "Sacred Sword",
+            "dps": 84.83,
+            "tdo": 5661.0,
+            "avg_faints": 0,
+            "ttw": 7.1,
+            "estimator": 0.04
+          },
+          {
+            "name": "Landorus (Incarnate)",
+            "types": [
+              "Ground",
+              "Flying"
+            ],
+            "fast": "Mud Shot",
+            "charged": "Earth Power",
+            "dps": 68.2,
+            "tdo": 10530.0,
+            "avg_faints": 0,
+            "ttw": 8.8,
+            "estimator": 0.05
+          },
+          {
+            "name": "Urshifu (Rapid Strike)",
+            "types": [
+              "Fighting",
+              "Water"
+            ],
+            "fast": "Counter",
+            "charged": "Dynamic Punch",
+            "dps": 75.44,
+            "tdo": 7715.0,
+            "avg_faints": 0,
+            "ttw": 8.0,
+            "estimator": 0.05
+          },
+          {
+            "name": "Conkeldurr",
+            "types": [
+              "Fighting"
+            ],
+            "fast": "Force Palm",
+            "charged": "Dynamic Punch",
+            "dps": 76.28,
+            "tdo": 7416.0,
+            "avg_faints": 0,
+            "ttw": 7.9,
+            "estimator": 0.04
+          },
+          {
+            "name": "Urshifu (Single Strike)",
+            "types": [
+              "Fighting",
+              "Dark"
+            ],
+            "fast": "Counter",
+            "charged": "Dynamic Punch",
+            "dps": 75.31,
+            "tdo": 7507.0,
+            "avg_faints": 0,
+            "ttw": 8.0,
+            "estimator": 0.05
+          },
+          {
+            "name": "Buzzwole",
+            "types": [
+              "Bug",
+              "Fighting"
+            ],
+            "fast": "Counter",
+            "charged": "Super Power",
+            "dps": 65.43,
+            "tdo": 11201.0,
+            "avg_faints": 0,
+            "ttw": 9.2,
+            "estimator": 0.05
+          },
+          {
+            "name": "Decidueye (Hisuian)",
+            "types": [
+              "Grass",
+              "Fighting"
+            ],
+            "fast": "Magical Leaf",
+            "charged": "Aura Sphere",
+            "dps": 66.95,
+            "tdo": 9585.0,
+            "avg_faints": 0,
+            "ttw": 9.0,
+            "estimator": 0.05
+          },
+          {
+            "name": "Virizion",
+            "types": [
+              "Grass",
+              "Fighting"
+            ],
+            "fast": "Double Kick",
+            "charged": "Sacred Sword",
+            "dps": 63.6,
+            "tdo": 11131.0,
+            "avg_faints": 0,
+            "ttw": 9.4,
+            "estimator": 0.05
+          },
+          {
+            "name": "Lucario",
+            "types": [
+              "Fighting",
+              "Steel"
+            ],
+            "fast": "Force Palm",
+            "charged": "Aura Sphere",
+            "dps": 89.84,
+            "tdo": 3887.0,
+            "avg_faints": 0,
+            "ttw": 6.7,
+            "estimator": 0.04
+          },
+          {
+            "name": "Breloom",
+            "types": [
+              "Grass",
+              "Fighting"
+            ],
+            "fast": "Force Palm",
+            "charged": "Dynamic Punch",
+            "dps": 74.6,
+            "tdo": 6386.0,
+            "avg_faints": 0,
+            "ttw": 8.0,
+            "estimator": 0.05
+          },
+          {
+            "name": "Moltres",
+            "types": [
+              "Fire",
+              "Flying"
+            ],
+            "fast": "Fire Spin",
+            "charged": "Overheat",
+            "dps": 74.49,
+            "tdo": 6377.0,
+            "avg_faints": 0,
+            "ttw": 8.1,
+            "estimator": 0.05
+          },
+          {
+            "name": "Marshadow",
+            "types": [
+              "Fighting",
+              "Ghost"
+            ],
+            "fast": "Counter",
+            "charged": "Close Combat",
+            "dps": 71.3,
+            "tdo": 7019.0,
+            "avg_faints": 0,
+            "ttw": 8.4,
+            "estimator": 0.05
+          },
+          {
+            "name": "Hawlucha",
+            "types": [
+              "Fighting",
+              "Flying"
+            ],
+            "fast": "Low Kick",
+            "charged": "Flying Press",
+            "dps": 66.36,
+            "tdo": 8567.0,
+            "avg_faints": 0,
+            "ttw": 9.0,
+            "estimator": 0.05
+          },
+          {
+            "name": "Inteleon",
+            "types": [
+              "Water"
+            ],
+            "fast": "Water Gun",
+            "charged": "Hydro Cannon",
+            "dps": 80.62,
+            "tdo": 4703.0,
+            "avg_faints": 0,
+            "ttw": 7.4,
+            "estimator": 0.04
+          },
+          {
+            "name": "Garchomp",
+            "types": [
+              "Dragon",
+              "Ground"
+            ],
+            "fast": "Mud Shot",
+            "charged": "Earth Power",
+            "dps": 68.57,
+            "tdo": 7605.0,
+            "avg_faints": 0,
+            "ttw": 8.8,
+            "estimator": 0.05
+          },
+          {
+            "name": "Quaquaval",
+            "types": [
+              "Water",
+              "Fighting"
+            ],
+            "fast": "Water Gun",
+            "charged": "Hydro Cannon",
+            "dps": 73.16,
+            "tdo": 6065.0,
+            "avg_faints": 0,
+            "ttw": 8.2,
+            "estimator": 0.05
+          },
+          {
+            "name": "Gyarados",
+            "types": [
+              "Water",
+              "Flying"
+            ],
+            "fast": "Waterfall",
+            "charged": "Hydro Pump",
+            "dps": 64.36,
+            "tdo": 8738.0,
+            "avg_faints": 0,
+            "ttw": 9.3,
+            "estimator": 0.05
+          },
+          {
+            "name": "Volcarona",
+            "types": [
+              "Bug",
+              "Fire"
+            ],
+            "fast": "Fire Spin",
+            "charged": "Overheat",
+            "dps": 77.56,
+            "tdo": 4886.0,
+            "avg_faints": 0,
+            "ttw": 7.7,
+            "estimator": 0.04
+          },
+          {
+            "name": "Gallade",
+            "types": [
+              "Psychic",
+              "Fighting"
+            ],
+            "fast": "Low Kick",
+            "charged": "Sacred Sword",
+            "dps": 70.38,
+            "tdo": 6520.0,
+            "avg_faints": 0,
+            "ttw": 8.5,
+            "estimator": 0.05
+          },
+          {
+            "name": "Primarina",
+            "types": [
+              "Water",
+              "Fairy"
+            ],
+            "fast": "Waterfall",
+            "charged": "Hydro Cannon",
+            "dps": 71.25,
+            "tdo": 6166.0,
+            "avg_faints": 0,
+            "ttw": 8.4,
+            "estimator": 0.05
+          },
+          {
+            "name": "Mewtwo",
+            "types": [
+              "Psychic"
+            ],
+            "fast": "Counter",
+            "charged": "Focus Blast",
+            "dps": 70.31,
+            "tdo": 6364.0,
+            "avg_faints": 0,
+            "ttw": 8.5,
+            "estimator": 0.05
+          },
+          {
+            "name": "Ho-Oh",
+            "types": [
+              "Fire",
+              "Flying"
+            ],
+            "fast": "Incinerate",
+            "charged": "Sacred Fire",
+            "dps": 66.55,
+            "tdo": 7382.0,
+            "avg_faints": 0,
+            "ttw": 9.0,
+            "estimator": 0.05
           }
         ]
       }
@@ -27575,6 +30080,2502 @@
             "avg_faints": 10,
             "ttw": 528.5,
             "estimator": 1.79
+          }
+        ]
+      }
+    },
+    "Sandygast": {
+      "types": [
+        "Ghost",
+        "Ground"
+      ],
+      "tier": "T1",
+      "l40": {
+        "megas": [
+          {
+            "name": "Chesnaught (MEGA)",
+            "types": [
+              "Grass",
+              "Fighting"
+            ],
+            "fast": "Vine Whip",
+            "charged": "Seed Bomb +",
+            "dps": 64.21,
+            "tdo": 8871.0,
+            "avg_faints": 0,
+            "ttw": 9.3,
+            "estimator": 0.05
+          },
+          {
+            "name": "Kyogre (PRIMAL)",
+            "types": [
+              "Water"
+            ],
+            "fast": "Waterfall",
+            "charged": "Origin Pulse",
+            "dps": 67.02,
+            "tdo": 6577.0,
+            "avg_faints": 0,
+            "ttw": 9.0,
+            "estimator": 0.05
+          },
+          {
+            "name": "Greninja (MEGA)",
+            "types": [
+              "Water",
+              "Dark"
+            ],
+            "fast": "Water Shuriken",
+            "charged": "Surf +",
+            "dps": 76.19,
+            "tdo": 4211.0,
+            "avg_faints": 0,
+            "ttw": 7.9,
+            "estimator": 0.05
+          },
+          {
+            "name": "Rayquaza (MEGA)",
+            "types": [
+              "Dragon",
+              "Flying"
+            ],
+            "fast": "Dragon Tail",
+            "charged": "Dragon Ascent",
+            "dps": 54.7,
+            "tdo": 7762.0,
+            "avg_faints": 0,
+            "ttw": 11.0,
+            "estimator": 0.06
+          },
+          {
+            "name": "Mewtwo (MEGA Y)",
+            "types": [
+              "Psychic"
+            ],
+            "fast": "Psycho Cut",
+            "charged": "Shadow Ball",
+            "dps": 64.73,
+            "tdo": 4442.0,
+            "avg_faints": 0,
+            "ttw": 9.3,
+            "estimator": 0.05
+          },
+          {
+            "name": "Chandelure (MEGA)",
+            "types": [
+              "Ghost",
+              "Fire"
+            ],
+            "fast": "Hex",
+            "charged": "Ominous Wind +",
+            "dps": 76.12,
+            "tdo": 2709.0,
+            "avg_faints": 0,
+            "ttw": 7.9,
+            "estimator": 0.05
+          },
+          {
+            "name": "Houndoom (MEGA)",
+            "types": [
+              "Dark",
+              "Fire"
+            ],
+            "fast": "Snarl",
+            "charged": "Dark Pulse +",
+            "dps": 72.4,
+            "tdo": 3115.0,
+            "avg_faints": 0,
+            "ttw": 8.3,
+            "estimator": 0.05
+          },
+          {
+            "name": "Sceptile (MEGA)",
+            "types": [
+              "Grass",
+              "Dragon"
+            ],
+            "fast": "Bullet Seed",
+            "charged": "Frenzy Plant",
+            "dps": 63.77,
+            "tdo": 4434.0,
+            "avg_faints": 0,
+            "ttw": 9.4,
+            "estimator": 0.05
+          },
+          {
+            "name": "Starmie (MEGA)",
+            "types": [
+              "Water",
+              "Psychic"
+            ],
+            "fast": "Psywave",
+            "charged": "Liquidation +",
+            "dps": 69.78,
+            "tdo": 3256.0,
+            "avg_faints": 0,
+            "ttw": 8.6,
+            "estimator": 0.05
+          },
+          {
+            "name": "Swampert (MEGA)",
+            "types": [
+              "Water",
+              "Ground"
+            ],
+            "fast": "Water Gun",
+            "charged": "Hydro Cannon",
+            "dps": 60.02,
+            "tdo": 4848.0,
+            "avg_faints": 0,
+            "ttw": 10.0,
+            "estimator": 0.06
+          },
+          {
+            "name": "Mewtwo (MEGA X)",
+            "types": [
+              "Psychic",
+              "Fighting"
+            ],
+            "fast": "Psycho Cut",
+            "charged": "Shadow Ball",
+            "dps": 61.82,
+            "tdo": 4357.0,
+            "avg_faints": 0,
+            "ttw": 9.7,
+            "estimator": 0.06
+          },
+          {
+            "name": "Salamence (MEGA)",
+            "types": [
+              "Dragon",
+              "Flying"
+            ],
+            "fast": "Bite",
+            "charged": "Brutal Swing",
+            "dps": 49.86,
+            "tdo": 8054.0,
+            "avg_faints": 0,
+            "ttw": 12.0,
+            "estimator": 0.07
+          },
+          {
+            "name": "Tyranitar (MEGA)",
+            "types": [
+              "Rock",
+              "Dark"
+            ],
+            "fast": "Bite",
+            "charged": "Brutal Swing",
+            "dps": 60.02,
+            "tdo": 4534.0,
+            "avg_faints": 0,
+            "ttw": 10.0,
+            "estimator": 0.06
+          },
+          {
+            "name": "Gyarados (MEGA)",
+            "types": [
+              "Water",
+              "Dark"
+            ],
+            "fast": "Waterfall",
+            "charged": "Hydro Pump",
+            "dps": 53.08,
+            "tdo": 5630.0,
+            "avg_faints": 0,
+            "ttw": 11.3,
+            "estimator": 0.06
+          },
+          {
+            "name": "Dragonite (MEGA)",
+            "types": [
+              "Dragon",
+              "Flying"
+            ],
+            "fast": "Dragon Tail",
+            "charged": "Outrage +",
+            "dps": 47.08,
+            "tdo": 7490.0,
+            "avg_faints": 0,
+            "ttw": 12.7,
+            "estimator": 0.07
+          },
+          {
+            "name": "Blastoise (MEGA)",
+            "types": [
+              "Water"
+            ],
+            "fast": "Water Gun",
+            "charged": "Hydro Cannon",
+            "dps": 55.37,
+            "tdo": 3876.0,
+            "avg_faints": 0,
+            "ttw": 10.8,
+            "estimator": 0.06
+          },
+          {
+            "name": "Absol (MEGA)",
+            "types": [
+              "Dark"
+            ],
+            "fast": "Snarl",
+            "charged": "Brutal Swing",
+            "dps": 64.12,
+            "tdo": 2475.0,
+            "avg_faints": 0,
+            "ttw": 9.4,
+            "estimator": 0.05
+          },
+          {
+            "name": "Gengar (MEGA)",
+            "types": [
+              "Ghost",
+              "Poison"
+            ],
+            "fast": "Lick",
+            "charged": "Shadow Ball",
+            "dps": 67.18,
+            "tdo": 1959.0,
+            "avg_faints": 0,
+            "ttw": 8.9,
+            "estimator": 0.05
+          },
+          {
+            "name": "Venusaur (MEGA)",
+            "types": [
+              "Grass",
+              "Poison"
+            ],
+            "fast": "Vine Whip",
+            "charged": "Frenzy Plant",
+            "dps": 52.87,
+            "tdo": 3966.0,
+            "avg_faints": 0,
+            "ttw": 11.3,
+            "estimator": 0.06
+          },
+          {
+            "name": "Staraptor (MEGA)",
+            "types": [
+              "Fighting",
+              "Flying"
+            ],
+            "fast": "Sand Attack",
+            "charged": "Brave Bird +",
+            "dps": 45.42,
+            "tdo": 5482.0,
+            "avg_faints": 0,
+            "ttw": 13.2,
+            "estimator": 0.08
+          },
+          {
+            "name": "Banette (MEGA)",
+            "types": [
+              "Ghost"
+            ],
+            "fast": "Shadow Claw",
+            "charged": "Shadow Ball",
+            "dps": 59.01,
+            "tdo": 2115.0,
+            "avg_faints": 0,
+            "ttw": 10.2,
+            "estimator": 0.06
+          },
+          {
+            "name": "Gardevoir (MEGA)",
+            "types": [
+              "Psychic",
+              "Fairy"
+            ],
+            "fast": "Magical Leaf",
+            "charged": "Shadow Ball",
+            "dps": 54.28,
+            "tdo": 2714.0,
+            "avg_faints": 0,
+            "ttw": 11.1,
+            "estimator": 0.06
+          },
+          {
+            "name": "Abomasnow (MEGA)",
+            "types": [
+              "Grass",
+              "Ice"
+            ],
+            "fast": "Razor Leaf",
+            "charged": "Weather Ball Ice",
+            "dps": 46.44,
+            "tdo": 3997.0,
+            "avg_faints": 0,
+            "ttw": 12.9,
+            "estimator": 0.07
+          },
+          {
+            "name": "Aerodactyl (MEGA)",
+            "types": [
+              "Rock",
+              "Flying"
+            ],
+            "fast": "Bite",
+            "charged": "Brutal Swing",
+            "dps": 46.82,
+            "tdo": 3871.0,
+            "avg_faints": 0,
+            "ttw": 12.8,
+            "estimator": 0.07
+          },
+          {
+            "name": "Alakazam (MEGA)",
+            "types": [
+              "Psychic"
+            ],
+            "fast": "Psycho Cut",
+            "charged": "Shadow Ball",
+            "dps": 55.68,
+            "tdo": 2284.0,
+            "avg_faints": 0,
+            "ttw": 10.8,
+            "estimator": 0.06
+          },
+          {
+            "name": "Groudon (PRIMAL)",
+            "types": [
+              "Ground",
+              "Fire"
+            ],
+            "fast": "Mud Shot",
+            "charged": "Solar Beam",
+            "dps": 49.77,
+            "tdo": 3092.0,
+            "avg_faints": 0,
+            "ttw": 12.1,
+            "estimator": 0.07
+          },
+          {
+            "name": "Victreebel (MEGA)",
+            "types": [
+              "Grass",
+              "Poison"
+            ],
+            "fast": "Magical Leaf",
+            "charged": "Leaf Blade",
+            "dps": 51.52,
+            "tdo": 2718.0,
+            "avg_faints": 0,
+            "ttw": 11.6,
+            "estimator": 0.07
+          },
+          {
+            "name": "Skarmory (MEGA)",
+            "types": [
+              "Steel",
+              "Flying"
+            ],
+            "fast": "Steel Wing",
+            "charged": "Drill Peck +",
+            "dps": 44.41,
+            "tdo": 3671.0,
+            "avg_faints": 0,
+            "ttw": 13.5,
+            "estimator": 0.08
+          },
+          {
+            "name": "Pidgeot (MEGA)",
+            "types": [
+              "Normal",
+              "Flying"
+            ],
+            "fast": "Gust",
+            "charged": "Brave Bird",
+            "dps": 36.68,
+            "tdo": 6419.0,
+            "avg_faints": 0,
+            "ttw": 16.4,
+            "estimator": 0.09
+          },
+          {
+            "name": "Garchomp (MEGA)",
+            "types": [
+              "Dragon",
+              "Ground"
+            ],
+            "fast": "Dragon Tail",
+            "charged": "Breaking Swipe",
+            "dps": 43.72,
+            "tdo": 3702.0,
+            "avg_faints": 0,
+            "ttw": 13.7,
+            "estimator": 0.08
+          }
+        ],
+        "shadows": [
+          {
+            "name": "Shadow Darkrai",
+            "types": [
+              "Dark"
+            ],
+            "fast": "Snarl",
+            "charged": "Foul Play",
+            "dps": 65.02,
+            "tdo": 3190.0,
+            "avg_faints": 0,
+            "ttw": 9.2,
+            "estimator": 0.05
+          },
+          {
+            "name": "Shadow Kyogre",
+            "types": [
+              "Water"
+            ],
+            "fast": "Waterfall",
+            "charged": "Origin Pulse",
+            "dps": 61.98,
+            "tdo": 3616.0,
+            "avg_faints": 0,
+            "ttw": 9.7,
+            "estimator": 0.06
+          },
+          {
+            "name": "Shadow Hydreigon",
+            "types": [
+              "Dark",
+              "Dragon"
+            ],
+            "fast": "Bite",
+            "charged": "Brutal Swing",
+            "dps": 59.96,
+            "tdo": 3441.0,
+            "avg_faints": 0,
+            "ttw": 10.0,
+            "estimator": 0.06
+          },
+          {
+            "name": "Shadow Salamence",
+            "types": [
+              "Dragon",
+              "Flying"
+            ],
+            "fast": "Bite",
+            "charged": "Brutal Swing",
+            "dps": 53.71,
+            "tdo": 4585.0,
+            "avg_faints": 0,
+            "ttw": 11.2,
+            "estimator": 0.06
+          },
+          {
+            "name": "Shadow Gyarados",
+            "types": [
+              "Water",
+              "Flying"
+            ],
+            "fast": "Waterfall",
+            "charged": "Hydro Pump",
+            "dps": 52.07,
+            "tdo": 4838.0,
+            "avg_faints": 0,
+            "ttw": 11.5,
+            "estimator": 0.07
+          },
+          {
+            "name": "Shadow Chesnaught",
+            "types": [
+              "Grass",
+              "Fighting"
+            ],
+            "fast": "Vine Whip",
+            "charged": "Frenzy Plant",
+            "dps": 53.41,
+            "tdo": 4064.0,
+            "avg_faints": 0,
+            "ttw": 11.2,
+            "estimator": 0.06
+          },
+          {
+            "name": "Shadow Tyranitar",
+            "types": [
+              "Rock",
+              "Dark"
+            ],
+            "fast": "Bite",
+            "charged": "Brutal Swing",
+            "dps": 60.05,
+            "tdo": 2741.0,
+            "avg_faints": 0,
+            "ttw": 10.0,
+            "estimator": 0.06
+          },
+          {
+            "name": "Shadow Honchkrow",
+            "types": [
+              "Dark",
+              "Flying"
+            ],
+            "fast": "Snarl",
+            "charged": "Dark Pulse",
+            "dps": 53.38,
+            "tdo": 3892.0,
+            "avg_faints": 0,
+            "ttw": 11.2,
+            "estimator": 0.06
+          },
+          {
+            "name": "Shadow Tangrowth",
+            "types": [
+              "Grass"
+            ],
+            "fast": "Vine Whip",
+            "charged": "Power Whip",
+            "dps": 52.53,
+            "tdo": 3857.0,
+            "avg_faints": 0,
+            "ttw": 11.4,
+            "estimator": 0.07
+          },
+          {
+            "name": "Shadow Greninja",
+            "types": [
+              "Water",
+              "Dark"
+            ],
+            "fast": "Water Shuriken",
+            "charged": "Hydro Cannon",
+            "dps": 60.66,
+            "tdo": 2459.0,
+            "avg_faints": 0,
+            "ttw": 9.9,
+            "estimator": 0.06
+          },
+          {
+            "name": "Shadow Weavile",
+            "types": [
+              "Dark",
+              "Ice"
+            ],
+            "fast": "Snarl",
+            "charged": "Avalanche",
+            "dps": 58.91,
+            "tdo": 2474.0,
+            "avg_faints": 0,
+            "ttw": 10.2,
+            "estimator": 0.06
+          },
+          {
+            "name": "Shadow Tornadus (Incarnate)",
+            "types": [
+              "Flying"
+            ],
+            "fast": "Bite",
+            "charged": "Grass Knot",
+            "dps": 52.12,
+            "tdo": 3554.0,
+            "avg_faints": 0,
+            "ttw": 11.5,
+            "estimator": 0.07
+          },
+          {
+            "name": "Shadow Golisopod",
+            "types": [
+              "Bug",
+              "Water"
+            ],
+            "fast": "Waterfall",
+            "charged": "Razor Shell",
+            "dps": 50.76,
+            "tdo": 3834.0,
+            "avg_faints": 0,
+            "ttw": 11.8,
+            "estimator": 0.07
+          },
+          {
+            "name": "Shadow Torterra",
+            "types": [
+              "Grass",
+              "Ground"
+            ],
+            "fast": "Razor Leaf",
+            "charged": "Frenzy Plant",
+            "dps": 50.78,
+            "tdo": 3755.0,
+            "avg_faints": 0,
+            "ttw": 11.8,
+            "estimator": 0.07
+          },
+          {
+            "name": "Shadow Mamoswine",
+            "types": [
+              "Ice",
+              "Ground"
+            ],
+            "fast": "Powder Snow",
+            "charged": "Avalanche",
+            "dps": 55.78,
+            "tdo": 2699.0,
+            "avg_faints": 0,
+            "ttw": 10.8,
+            "estimator": 0.06
+          },
+          {
+            "name": "Shadow Sceptile",
+            "types": [
+              "Grass"
+            ],
+            "fast": "Bullet Seed",
+            "charged": "Frenzy Plant",
+            "dps": 54.29,
+            "tdo": 2865.0,
+            "avg_faints": 0,
+            "ttw": 11.1,
+            "estimator": 0.06
+          },
+          {
+            "name": "Shadow Kingler",
+            "types": [
+              "Water"
+            ],
+            "fast": "Bubble",
+            "charged": "Crabhammer",
+            "dps": 59.39,
+            "tdo": 2158.0,
+            "avg_faints": 0,
+            "ttw": 10.1,
+            "estimator": 0.06
+          },
+          {
+            "name": "Shadow Articuno",
+            "types": [
+              "Ice",
+              "Flying"
+            ],
+            "fast": "Frost Breath",
+            "charged": "Triple Axel",
+            "dps": 43.27,
+            "tdo": 5540.0,
+            "avg_faints": 0,
+            "ttw": 13.9,
+            "estimator": 0.08
+          },
+          {
+            "name": "Shadow Mewtwo",
+            "types": [
+              "Psychic"
+            ],
+            "fast": "Psycho Cut",
+            "charged": "Shadow Ball",
+            "dps": 56.67,
+            "tdo": 2361.0,
+            "avg_faints": 0,
+            "ttw": 10.6,
+            "estimator": 0.06
+          },
+          {
+            "name": "Shadow Swampert",
+            "types": [
+              "Water",
+              "Ground"
+            ],
+            "fast": "Water Gun",
+            "charged": "Hydro Cannon",
+            "dps": 53.31,
+            "tdo": 2771.0,
+            "avg_faints": 0,
+            "ttw": 11.3,
+            "estimator": 0.06
+          },
+          {
+            "name": "Shadow Crawdaunt",
+            "types": [
+              "Water",
+              "Dark"
+            ],
+            "fast": "Snarl",
+            "charged": "Crabhammer",
+            "dps": 58.57,
+            "tdo": 2023.0,
+            "avg_faints": 0,
+            "ttw": 10.2,
+            "estimator": 0.06
+          },
+          {
+            "name": "Shadow Absol",
+            "types": [
+              "Dark"
+            ],
+            "fast": "Snarl",
+            "charged": "Brutal Swing",
+            "dps": 60.46,
+            "tdo": 1803.0,
+            "avg_faints": 0,
+            "ttw": 9.9,
+            "estimator": 0.06
+          },
+          {
+            "name": "Shadow Samurott",
+            "types": [
+              "Water"
+            ],
+            "fast": "Waterfall",
+            "charged": "Hydro Cannon",
+            "dps": 54.21,
+            "tdo": 2402.0,
+            "avg_faints": 0,
+            "ttw": 11.1,
+            "estimator": 0.06
+          },
+          {
+            "name": "Shadow Giratina (Altered)",
+            "types": [
+              "Ghost",
+              "Dragon"
+            ],
+            "fast": "Shadow Claw",
+            "charged": "Shadow Force",
+            "dps": 47.04,
+            "tdo": 3632.0,
+            "avg_faints": 0,
+            "ttw": 12.8,
+            "estimator": 0.07
+          },
+          {
+            "name": "Shadow Feraligatr",
+            "types": [
+              "Water"
+            ],
+            "fast": "Water Gun",
+            "charged": "Hydro Cannon",
+            "dps": 52.44,
+            "tdo": 2585.0,
+            "avg_faints": 0,
+            "ttw": 11.4,
+            "estimator": 0.07
+          },
+          {
+            "name": "Shadow Venusaur",
+            "types": [
+              "Grass",
+              "Poison"
+            ],
+            "fast": "Vine Whip",
+            "charged": "Frenzy Plant",
+            "dps": 52.73,
+            "tdo": 2450.0,
+            "avg_faints": 0,
+            "ttw": 11.4,
+            "estimator": 0.07
+          },
+          {
+            "name": "Shadow Exeggutor (Alola)",
+            "types": [
+              "Grass",
+              "Dragon"
+            ],
+            "fast": "Bullet Seed",
+            "charged": "Solar Beam",
+            "dps": 50.33,
+            "tdo": 2796.0,
+            "avg_faints": 0,
+            "ttw": 11.9,
+            "estimator": 0.07
+          },
+          {
+            "name": "Shadow Toucannon",
+            "types": [
+              "Normal",
+              "Flying"
+            ],
+            "fast": "Bullet Seed",
+            "charged": "Beak Blast",
+            "dps": 43.42,
+            "tdo": 4342.0,
+            "avg_faints": 0,
+            "ttw": 13.8,
+            "estimator": 0.08
+          },
+          {
+            "name": "Shadow Cacturne",
+            "types": [
+              "Grass",
+              "Dark"
+            ],
+            "fast": "Sucker Punch",
+            "charged": "Grass Knot",
+            "dps": 53.95,
+            "tdo": 2239.0,
+            "avg_faints": 0,
+            "ttw": 11.1,
+            "estimator": 0.06
+          },
+          {
+            "name": "Shadow Palkia",
+            "types": [
+              "Water",
+              "Dragon"
+            ],
+            "fast": "Dragon Tail",
+            "charged": "Hydro Pump",
+            "dps": 50.76,
+            "tdo": 2613.0,
+            "avg_faints": 0,
+            "ttw": 11.8,
+            "estimator": 0.07
+          }
+        ],
+        "regulars": [
+          {
+            "name": "Kyurem (White)",
+            "types": [
+              "Dragon",
+              "Ice"
+            ],
+            "fast": "Ice Fang",
+            "charged": "Ice Burn",
+            "dps": 66.08,
+            "tdo": 4595.0,
+            "avg_faints": 0,
+            "ttw": 9.1,
+            "estimator": 0.05
+          },
+          {
+            "name": "Kyurem (Black)",
+            "types": [
+              "Dragon",
+              "Ice"
+            ],
+            "fast": "Shadow Claw",
+            "charged": "Freeze Shock",
+            "dps": 64.58,
+            "tdo": 4375.0,
+            "avg_faints": 0,
+            "ttw": 9.3,
+            "estimator": 0.05
+          },
+          {
+            "name": "Necrozma (Dawn Wings)",
+            "types": [
+              "Psychic",
+              "Ghost"
+            ],
+            "fast": "Psycho Cut",
+            "charged": "Moongeist Beam",
+            "dps": 70.63,
+            "tdo": 3340.0,
+            "avg_faints": 0,
+            "ttw": 8.5,
+            "estimator": 0.05
+          },
+          {
+            "name": "Shaymin (Sky)",
+            "types": [
+              "Grass",
+              "Flying"
+            ],
+            "fast": "Magical Leaf",
+            "charged": "Grass Knot",
+            "dps": 53.59,
+            "tdo": 7033.0,
+            "avg_faints": 0,
+            "ttw": 11.2,
+            "estimator": 0.06
+          },
+          {
+            "name": "Zarude",
+            "types": [
+              "Dark",
+              "Grass"
+            ],
+            "fast": "Vine Whip",
+            "charged": "Power Whip",
+            "dps": 50.05,
+            "tdo": 6653.0,
+            "avg_faints": 0,
+            "ttw": 12.0,
+            "estimator": 0.07
+          },
+          {
+            "name": "Yveltal",
+            "types": [
+              "Dark",
+              "Flying"
+            ],
+            "fast": "Snarl",
+            "charged": "Dark Pulse",
+            "dps": 45.55,
+            "tdo": 7971.0,
+            "avg_faints": 0,
+            "ttw": 13.2,
+            "estimator": 0.08
+          },
+          {
+            "name": "Kyogre",
+            "types": [
+              "Water"
+            ],
+            "fast": "Waterfall",
+            "charged": "Origin Pulse",
+            "dps": 51.88,
+            "tdo": 3656.0,
+            "avg_faints": 0,
+            "ttw": 11.6,
+            "estimator": 0.07
+          },
+          {
+            "name": "Darkrai",
+            "types": [
+              "Dark"
+            ],
+            "fast": "Snarl",
+            "charged": "Foul Play",
+            "dps": 54.48,
+            "tdo": 3143.0,
+            "avg_faints": 0,
+            "ttw": 11.0,
+            "estimator": 0.06
+          },
+          {
+            "name": "Rillaboom",
+            "types": [
+              "Grass"
+            ],
+            "fast": "Razor Leaf",
+            "charged": "Frenzy Plant",
+            "dps": 49.58,
+            "tdo": 4099.0,
+            "avg_faints": 0,
+            "ttw": 12.1,
+            "estimator": 0.07
+          },
+          {
+            "name": "Kartana",
+            "types": [
+              "Grass",
+              "Steel"
+            ],
+            "fast": "Razor Leaf",
+            "charged": "Leaf Blade",
+            "dps": 58.69,
+            "tdo": 2326.0,
+            "avg_faints": 0,
+            "ttw": 10.2,
+            "estimator": 0.06
+          },
+          {
+            "name": "Kingambit",
+            "types": [
+              "Dark",
+              "Steel"
+            ],
+            "fast": "Snarl",
+            "charged": "Kowtow Cleave",
+            "dps": 53.44,
+            "tdo": 2953.0,
+            "avg_faints": 0,
+            "ttw": 11.2,
+            "estimator": 0.06
+          },
+          {
+            "name": "Meowscarada",
+            "types": [
+              "Grass",
+              "Dark"
+            ],
+            "fast": "Leafage",
+            "charged": "Frenzy Plant",
+            "dps": 48.91,
+            "tdo": 3776.0,
+            "avg_faints": 0,
+            "ttw": 12.3,
+            "estimator": 0.07
+          },
+          {
+            "name": "Salamence",
+            "types": [
+              "Dragon",
+              "Flying"
+            ],
+            "fast": "Bite",
+            "charged": "Brutal Swing",
+            "dps": 44.52,
+            "tdo": 4973.0,
+            "avg_faints": 0,
+            "ttw": 13.5,
+            "estimator": 0.08
+          },
+          {
+            "name": "Hydreigon",
+            "types": [
+              "Dark",
+              "Dragon"
+            ],
+            "fast": "Bite",
+            "charged": "Brutal Swing",
+            "dps": 50.19,
+            "tdo": 3400.0,
+            "avg_faints": 0,
+            "ttw": 12.0,
+            "estimator": 0.07
+          },
+          {
+            "name": "Gyarados",
+            "types": [
+              "Water",
+              "Flying"
+            ],
+            "fast": "Waterfall",
+            "charged": "Hydro Pump",
+            "dps": 43.53,
+            "tdo": 5078.0,
+            "avg_faints": 0,
+            "ttw": 13.8,
+            "estimator": 0.08
+          },
+          {
+            "name": "Zamazenta (Crowned Shield)",
+            "types": [
+              "Fighting",
+              "Steel"
+            ],
+            "fast": "Ice Fang",
+            "charged": "Behemoth Bash",
+            "dps": 50.62,
+            "tdo": 3072.0,
+            "avg_faints": 0,
+            "ttw": 11.9,
+            "estimator": 0.07
+          },
+          {
+            "name": "Tapu Bulu",
+            "types": [
+              "Grass",
+              "Fairy"
+            ],
+            "fast": "Bullet Seed",
+            "charged": "Grass Knot",
+            "dps": 46.56,
+            "tdo": 3911.0,
+            "avg_faints": 0,
+            "ttw": 12.9,
+            "estimator": 0.07
+          },
+          {
+            "name": "Shaymin (Land)",
+            "types": [
+              "Grass"
+            ],
+            "fast": "Magical Leaf",
+            "charged": "Grass Knot",
+            "dps": 43.95,
+            "tdo": 4395.0,
+            "avg_faints": 0,
+            "ttw": 13.7,
+            "estimator": 0.08
+          },
+          {
+            "name": "Chesnaught",
+            "types": [
+              "Grass",
+              "Fighting"
+            ],
+            "fast": "Vine Whip",
+            "charged": "Frenzy Plant",
+            "dps": 45.18,
+            "tdo": 4020.0,
+            "avg_faints": 0,
+            "ttw": 13.3,
+            "estimator": 0.08
+          },
+          {
+            "name": "Inteleon",
+            "types": [
+              "Water"
+            ],
+            "fast": "Water Gun",
+            "charged": "Hydro Cannon",
+            "dps": 54.88,
+            "tdo": 2080.0,
+            "avg_faints": 0,
+            "ttw": 10.9,
+            "estimator": 0.06
+          },
+          {
+            "name": "Tsareena",
+            "types": [
+              "Grass"
+            ],
+            "fast": "Magical Leaf",
+            "charged": "Grass Knot",
+            "dps": 45.98,
+            "tdo": 3524.0,
+            "avg_faints": 0,
+            "ttw": 13.0,
+            "estimator": 0.07
+          },
+          {
+            "name": "Giratina (Origin)",
+            "types": [
+              "Ghost",
+              "Dragon"
+            ],
+            "fast": "Shadow Claw",
+            "charged": "Shadow Force",
+            "dps": 46.5,
+            "tdo": 3367.0,
+            "avg_faints": 0,
+            "ttw": 12.9,
+            "estimator": 0.07
+          },
+          {
+            "name": "Honchkrow",
+            "types": [
+              "Dark",
+              "Flying"
+            ],
+            "fast": "Snarl",
+            "charged": "Dark Pulse",
+            "dps": 44.78,
+            "tdo": 3762.0,
+            "avg_faints": 0,
+            "ttw": 13.4,
+            "estimator": 0.08
+          },
+          {
+            "name": "Rayquaza",
+            "types": [
+              "Dragon",
+              "Flying"
+            ],
+            "fast": "Dragon Tail",
+            "charged": "Dragon Ascent",
+            "dps": 41.67,
+            "tdo": 4655.0,
+            "avg_faints": 0,
+            "ttw": 14.4,
+            "estimator": 0.08
+          },
+          {
+            "name": "Tyranitar",
+            "types": [
+              "Rock",
+              "Dark"
+            ],
+            "fast": "Bite",
+            "charged": "Brutal Swing",
+            "dps": 50.0,
+            "tdo": 2665.0,
+            "avg_faints": 0,
+            "ttw": 12.0,
+            "estimator": 0.07
+          },
+          {
+            "name": "Eternatus",
+            "types": [
+              "Poison",
+              "Dragon"
+            ],
+            "fast": "Dragon Tail",
+            "charged": "Dynamax Cannon",
+            "dps": 49.33,
+            "tdo": 2770.0,
+            "avg_faints": 0,
+            "ttw": 12.2,
+            "estimator": 0.07
+          },
+          {
+            "name": "Lunala",
+            "types": [
+              "Psychic",
+              "Ghost"
+            ],
+            "fast": "Shadow Claw",
+            "charged": "Shadow Ball",
+            "dps": 50.75,
+            "tdo": 2538.0,
+            "avg_faints": 0,
+            "ttw": 11.8,
+            "estimator": 0.07
+          },
+          {
+            "name": "Baxcalibur",
+            "types": [
+              "Dragon",
+              "Ice"
+            ],
+            "fast": "Ice Fang",
+            "charged": "Avalanche",
+            "dps": 48.05,
+            "tdo": 2933.0,
+            "avg_faints": 0,
+            "ttw": 12.5,
+            "estimator": 0.07
+          },
+          {
+            "name": "Weavile",
+            "types": [
+              "Dark",
+              "Ice"
+            ],
+            "fast": "Snarl",
+            "charged": "Avalanche",
+            "dps": 49.64,
+            "tdo": 2632.0,
+            "avg_faints": 0,
+            "ttw": 12.1,
+            "estimator": 0.07
+          },
+          {
+            "name": "Tangrowth",
+            "types": [
+              "Grass"
+            ],
+            "fast": "Vine Whip",
+            "charged": "Power Whip",
+            "dps": 43.41,
+            "tdo": 3896.0,
+            "avg_faints": 0,
+            "ttw": 13.8,
+            "estimator": 0.08
+          }
+        ]
+      },
+      "l50": {
+        "megas": [
+          {
+            "name": "Chesnaught (MEGA)",
+            "types": [
+              "Grass",
+              "Fighting"
+            ],
+            "fast": "Vine Whip",
+            "charged": "Seed Bomb +",
+            "dps": 68.38,
+            "tdo": 10257.0,
+            "avg_faints": 0,
+            "ttw": 8.8,
+            "estimator": 0.05
+          },
+          {
+            "name": "Greninja (MEGA)",
+            "types": [
+              "Water",
+              "Dark"
+            ],
+            "fast": "Water Shuriken",
+            "charged": "Surf +",
+            "dps": 80.7,
+            "tdo": 4955.0,
+            "avg_faints": 0,
+            "ttw": 7.4,
+            "estimator": 0.04
+          },
+          {
+            "name": "Kyogre (PRIMAL)",
+            "types": [
+              "Water"
+            ],
+            "fast": "Waterfall",
+            "charged": "Origin Pulse",
+            "dps": 71.1,
+            "tdo": 7110.0,
+            "avg_faints": 0,
+            "ttw": 8.4,
+            "estimator": 0.05
+          },
+          {
+            "name": "Rayquaza (MEGA)",
+            "types": [
+              "Dragon",
+              "Flying"
+            ],
+            "fast": "Dragon Tail",
+            "charged": "Dragon Ascent",
+            "dps": 58.19,
+            "tdo": 9548.0,
+            "avg_faints": 0,
+            "ttw": 10.3,
+            "estimator": 0.06
+          },
+          {
+            "name": "Mewtwo (MEGA Y)",
+            "types": [
+              "Psychic"
+            ],
+            "fast": "Psycho Cut",
+            "charged": "Shadow Ball",
+            "dps": 68.13,
+            "tdo": 5419.0,
+            "avg_faints": 0,
+            "ttw": 8.8,
+            "estimator": 0.05
+          },
+          {
+            "name": "Sceptile (MEGA)",
+            "types": [
+              "Grass",
+              "Dragon"
+            ],
+            "fast": "Bullet Seed",
+            "charged": "Frenzy Plant",
+            "dps": 68.07,
+            "tdo": 5414.0,
+            "avg_faints": 0,
+            "ttw": 8.8,
+            "estimator": 0.05
+          },
+          {
+            "name": "Chandelure (MEGA)",
+            "types": [
+              "Ghost",
+              "Fire"
+            ],
+            "fast": "Hex",
+            "charged": "Ominous Wind +",
+            "dps": 80.76,
+            "tdo": 3129.0,
+            "avg_faints": 0,
+            "ttw": 7.4,
+            "estimator": 0.04
+          },
+          {
+            "name": "Houndoom (MEGA)",
+            "types": [
+              "Dark",
+              "Fire"
+            ],
+            "fast": "Snarl",
+            "charged": "Dark Pulse +",
+            "dps": 77.22,
+            "tdo": 3510.0,
+            "avg_faints": 0,
+            "ttw": 7.8,
+            "estimator": 0.04
+          },
+          {
+            "name": "Starmie (MEGA)",
+            "types": [
+              "Water",
+              "Psychic"
+            ],
+            "fast": "Psywave",
+            "charged": "Liquidation +",
+            "dps": 74.46,
+            "tdo": 3909.0,
+            "avg_faints": 0,
+            "ttw": 8.1,
+            "estimator": 0.05
+          },
+          {
+            "name": "Mewtwo (MEGA X)",
+            "types": [
+              "Psychic",
+              "Fighting"
+            ],
+            "fast": "Psycho Cut",
+            "charged": "Shadow Ball",
+            "dps": 66.45,
+            "tdo": 5168.0,
+            "avg_faints": 0,
+            "ttw": 9.0,
+            "estimator": 0.05
+          },
+          {
+            "name": "Swampert (MEGA)",
+            "types": [
+              "Water",
+              "Ground"
+            ],
+            "fast": "Water Gun",
+            "charged": "Hydro Cannon",
+            "dps": 63.71,
+            "tdo": 5817.0,
+            "avg_faints": 0,
+            "ttw": 9.4,
+            "estimator": 0.05
+          },
+          {
+            "name": "Tyranitar (MEGA)",
+            "types": [
+              "Rock",
+              "Dark"
+            ],
+            "fast": "Bite",
+            "charged": "Brutal Swing",
+            "dps": 63.61,
+            "tdo": 5430.0,
+            "avg_faints": 0,
+            "ttw": 9.4,
+            "estimator": 0.05
+          },
+          {
+            "name": "Salamence (MEGA)",
+            "types": [
+              "Dragon",
+              "Flying"
+            ],
+            "fast": "Bite",
+            "charged": "Brutal Swing",
+            "dps": 52.9,
+            "tdo": 9258.0,
+            "avg_faints": 0,
+            "ttw": 11.3,
+            "estimator": 0.06
+          },
+          {
+            "name": "Gyarados (MEGA)",
+            "types": [
+              "Water",
+              "Dark"
+            ],
+            "fast": "Waterfall",
+            "charged": "Hydro Pump",
+            "dps": 56.04,
+            "tdo": 6611.0,
+            "avg_faints": 0,
+            "ttw": 10.7,
+            "estimator": 0.06
+          },
+          {
+            "name": "Dragonite (MEGA)",
+            "types": [
+              "Dragon",
+              "Flying"
+            ],
+            "fast": "Dragon Tail",
+            "charged": "Outrage +",
+            "dps": 49.46,
+            "tdo": 8656.0,
+            "avg_faints": 0,
+            "ttw": 12.1,
+            "estimator": 0.07
+          },
+          {
+            "name": "Blastoise (MEGA)",
+            "types": [
+              "Water"
+            ],
+            "fast": "Water Gun",
+            "charged": "Hydro Cannon",
+            "dps": 58.9,
+            "tdo": 4832.0,
+            "avg_faints": 0,
+            "ttw": 10.2,
+            "estimator": 0.06
+          },
+          {
+            "name": "Absol (MEGA)",
+            "types": [
+              "Dark"
+            ],
+            "fast": "Snarl",
+            "charged": "Brutal Swing",
+            "dps": 68.39,
+            "tdo": 3030.0,
+            "avg_faints": 0,
+            "ttw": 8.8,
+            "estimator": 0.05
+          },
+          {
+            "name": "Gengar (MEGA)",
+            "types": [
+              "Ghost",
+              "Poison"
+            ],
+            "fast": "Lick",
+            "charged": "Shadow Ball",
+            "dps": 72.41,
+            "tdo": 2517.0,
+            "avg_faints": 0,
+            "ttw": 8.3,
+            "estimator": 0.05
+          },
+          {
+            "name": "Venusaur (MEGA)",
+            "types": [
+              "Grass",
+              "Poison"
+            ],
+            "fast": "Vine Whip",
+            "charged": "Frenzy Plant",
+            "dps": 56.52,
+            "tdo": 4945.0,
+            "avg_faints": 0,
+            "ttw": 10.6,
+            "estimator": 0.06
+          },
+          {
+            "name": "Staraptor (MEGA)",
+            "types": [
+              "Fighting",
+              "Flying"
+            ],
+            "fast": "Sand Attack",
+            "charged": "Brave Bird +",
+            "dps": 49.49,
+            "tdo": 7118.0,
+            "avg_faints": 0,
+            "ttw": 12.1,
+            "estimator": 0.07
+          },
+          {
+            "name": "Groudon (PRIMAL)",
+            "types": [
+              "Ground",
+              "Fire"
+            ],
+            "fast": "Mud Shot",
+            "charged": "Solar Beam",
+            "dps": 54.44,
+            "tdo": 3942.0,
+            "avg_faints": 0,
+            "ttw": 11.0,
+            "estimator": 0.06
+          },
+          {
+            "name": "Gardevoir (MEGA)",
+            "types": [
+              "Psychic",
+              "Fairy"
+            ],
+            "fast": "Magical Leaf",
+            "charged": "Shadow Ball",
+            "dps": 57.75,
+            "tdo": 3225.0,
+            "avg_faints": 0,
+            "ttw": 10.4,
+            "estimator": 0.06
+          },
+          {
+            "name": "Banette (MEGA)",
+            "types": [
+              "Ghost"
+            ],
+            "fast": "Shadow Claw",
+            "charged": "Shadow Ball",
+            "dps": 62.68,
+            "tdo": 2484.0,
+            "avg_faints": 0,
+            "ttw": 9.6,
+            "estimator": 0.05
+          },
+          {
+            "name": "Abomasnow (MEGA)",
+            "types": [
+              "Grass",
+              "Ice"
+            ],
+            "fast": "Leafage",
+            "charged": "Weather Ball Ice",
+            "dps": 49.75,
+            "tdo": 4749.0,
+            "avg_faints": 0,
+            "ttw": 12.1,
+            "estimator": 0.07
+          },
+          {
+            "name": "Aerodactyl (MEGA)",
+            "types": [
+              "Rock",
+              "Flying"
+            ],
+            "fast": "Bite",
+            "charged": "Brutal Swing",
+            "dps": 49.85,
+            "tdo": 4632.0,
+            "avg_faints": 0,
+            "ttw": 12.0,
+            "estimator": 0.07
+          },
+          {
+            "name": "Victreebel (MEGA)",
+            "types": [
+              "Grass",
+              "Poison"
+            ],
+            "fast": "Magical Leaf",
+            "charged": "Solar Beam",
+            "dps": 55.81,
+            "tdo": 3274.0,
+            "avg_faints": 0,
+            "ttw": 10.8,
+            "estimator": 0.06
+          },
+          {
+            "name": "Alakazam (MEGA)",
+            "types": [
+              "Psychic"
+            ],
+            "fast": "Psycho Cut",
+            "charged": "Shadow Ball",
+            "dps": 59.3,
+            "tdo": 2684.0,
+            "avg_faints": 0,
+            "ttw": 10.1,
+            "estimator": 0.06
+          },
+          {
+            "name": "Garchomp (MEGA)",
+            "types": [
+              "Dragon",
+              "Ground"
+            ],
+            "fast": "Dragon Tail",
+            "charged": "Breaking Swipe",
+            "dps": 46.59,
+            "tdo": 4659.0,
+            "avg_faints": 0,
+            "ttw": 12.9,
+            "estimator": 0.07
+          },
+          {
+            "name": "Sharpedo (MEGA)",
+            "types": [
+              "Water",
+              "Dark"
+            ],
+            "fast": "Waterfall",
+            "charged": "Hydro Pump",
+            "dps": 54.96,
+            "tdo": 2788.0,
+            "avg_faints": 0,
+            "ttw": 10.9,
+            "estimator": 0.06
+          },
+          {
+            "name": "Skarmory (MEGA)",
+            "types": [
+              "Steel",
+              "Flying"
+            ],
+            "fast": "Steel Wing",
+            "charged": "Drill Peck +",
+            "dps": 46.98,
+            "tdo": 4111.0,
+            "avg_faints": 0,
+            "ttw": 12.8,
+            "estimator": 0.07
+          }
+        ],
+        "shadows": [
+          {
+            "name": "Shadow Darkrai",
+            "types": [
+              "Dark"
+            ],
+            "fast": "Snarl",
+            "charged": "Foul Play",
+            "dps": 69.96,
+            "tdo": 3928.0,
+            "avg_faints": 0,
+            "ttw": 8.6,
+            "estimator": 0.05
+          },
+          {
+            "name": "Shadow Kyogre",
+            "types": [
+              "Water"
+            ],
+            "fast": "Waterfall",
+            "charged": "Origin Pulse",
+            "dps": 66.78,
+            "tdo": 4495.0,
+            "avg_faints": 0,
+            "ttw": 9.0,
+            "estimator": 0.05
+          },
+          {
+            "name": "Shadow Salamence",
+            "types": [
+              "Dragon",
+              "Flying"
+            ],
+            "fast": "Bite",
+            "charged": "Brutal Swing",
+            "dps": 56.91,
+            "tdo": 6036.0,
+            "avg_faints": 0,
+            "ttw": 10.5,
+            "estimator": 0.06
+          },
+          {
+            "name": "Shadow Hydreigon",
+            "types": [
+              "Dark",
+              "Dragon"
+            ],
+            "fast": "Bite",
+            "charged": "Brutal Swing",
+            "dps": 63.87,
+            "tdo": 4166.0,
+            "avg_faints": 0,
+            "ttw": 9.4,
+            "estimator": 0.05
+          },
+          {
+            "name": "Shadow Gyarados",
+            "types": [
+              "Water",
+              "Flying"
+            ],
+            "fast": "Waterfall",
+            "charged": "Hydro Pump",
+            "dps": 55.09,
+            "tdo": 5963.0,
+            "avg_faints": 0,
+            "ttw": 10.9,
+            "estimator": 0.06
+          },
+          {
+            "name": "Shadow Honchkrow",
+            "types": [
+              "Dark",
+              "Flying"
+            ],
+            "fast": "Snarl",
+            "charged": "Dark Pulse",
+            "dps": 56.83,
+            "tdo": 4736.0,
+            "avg_faints": 0,
+            "ttw": 10.6,
+            "estimator": 0.06
+          },
+          {
+            "name": "Shadow Tyranitar",
+            "types": [
+              "Rock",
+              "Dark"
+            ],
+            "fast": "Bite",
+            "charged": "Brutal Swing",
+            "dps": 63.45,
+            "tdo": 3348.0,
+            "avg_faints": 0,
+            "ttw": 9.5,
+            "estimator": 0.05
+          },
+          {
+            "name": "Shadow Chesnaught",
+            "types": [
+              "Grass",
+              "Fighting"
+            ],
+            "fast": "Vine Whip",
+            "charged": "Frenzy Plant",
+            "dps": 56.93,
+            "tdo": 4634.0,
+            "avg_faints": 0,
+            "ttw": 10.5,
+            "estimator": 0.06
+          },
+          {
+            "name": "Shadow Tangrowth",
+            "types": [
+              "Grass"
+            ],
+            "fast": "Vine Whip",
+            "charged": "Power Whip",
+            "dps": 56.08,
+            "tdo": 4674.0,
+            "avg_faints": 0,
+            "ttw": 10.7,
+            "estimator": 0.06
+          },
+          {
+            "name": "Shadow Tornadus (Incarnate)",
+            "types": [
+              "Flying"
+            ],
+            "fast": "Bite",
+            "charged": "Grass Knot",
+            "dps": 55.71,
+            "tdo": 4535.0,
+            "avg_faints": 0,
+            "ttw": 10.8,
+            "estimator": 0.06
+          },
+          {
+            "name": "Shadow Greninja",
+            "types": [
+              "Water",
+              "Dark"
+            ],
+            "fast": "Water Shuriken",
+            "charged": "Hydro Cannon",
+            "dps": 64.66,
+            "tdo": 2889.0,
+            "avg_faints": 0,
+            "ttw": 9.3,
+            "estimator": 0.05
+          },
+          {
+            "name": "Shadow Weavile",
+            "types": [
+              "Dark",
+              "Ice"
+            ],
+            "fast": "Snarl",
+            "charged": "Avalanche",
+            "dps": 62.99,
+            "tdo": 3048.0,
+            "avg_faints": 0,
+            "ttw": 9.5,
+            "estimator": 0.05
+          },
+          {
+            "name": "Shadow Torterra",
+            "types": [
+              "Grass",
+              "Ground"
+            ],
+            "fast": "Razor Leaf",
+            "charged": "Frenzy Plant",
+            "dps": 54.33,
+            "tdo": 4601.0,
+            "avg_faints": 0,
+            "ttw": 11.0,
+            "estimator": 0.06
+          },
+          {
+            "name": "Shadow Golisopod",
+            "types": [
+              "Bug",
+              "Water"
+            ],
+            "fast": "Waterfall",
+            "charged": "Razor Shell",
+            "dps": 54.06,
+            "tdo": 4541.0,
+            "avg_faints": 0,
+            "ttw": 11.1,
+            "estimator": 0.06
+          },
+          {
+            "name": "Shadow Sceptile",
+            "types": [
+              "Grass"
+            ],
+            "fast": "Bullet Seed",
+            "charged": "Frenzy Plant",
+            "dps": 58.06,
+            "tdo": 3503.0,
+            "avg_faints": 0,
+            "ttw": 10.3,
+            "estimator": 0.06
+          },
+          {
+            "name": "Shadow Mewtwo",
+            "types": [
+              "Psychic"
+            ],
+            "fast": "Psycho Cut",
+            "charged": "Shadow Ball",
+            "dps": 60.34,
+            "tdo": 3075.0,
+            "avg_faints": 0,
+            "ttw": 9.9,
+            "estimator": 0.06
+          },
+          {
+            "name": "Shadow Mamoswine",
+            "types": [
+              "Ice",
+              "Ground"
+            ],
+            "fast": "Powder Snow",
+            "charged": "Avalanche",
+            "dps": 59.35,
+            "tdo": 3164.0,
+            "avg_faints": 0,
+            "ttw": 10.1,
+            "estimator": 0.06
+          },
+          {
+            "name": "Shadow Crawdaunt",
+            "types": [
+              "Water",
+              "Dark"
+            ],
+            "fast": "Snarl",
+            "charged": "Crabhammer",
+            "dps": 63.08,
+            "tdo": 2567.0,
+            "avg_faints": 0,
+            "ttw": 9.5,
+            "estimator": 0.05
+          },
+          {
+            "name": "Shadow Kingler",
+            "types": [
+              "Water"
+            ],
+            "fast": "Bubble",
+            "charged": "Crabhammer",
+            "dps": 63.3,
+            "tdo": 2462.0,
+            "avg_faints": 0,
+            "ttw": 9.5,
+            "estimator": 0.05
+          },
+          {
+            "name": "Shadow Articuno",
+            "types": [
+              "Ice",
+              "Flying"
+            ],
+            "fast": "Frost Breath",
+            "charged": "Triple Axel",
+            "dps": 45.52,
+            "tdo": 6547.0,
+            "avg_faints": 0,
+            "ttw": 13.2,
+            "estimator": 0.08
+          },
+          {
+            "name": "Shadow Swampert",
+            "types": [
+              "Water",
+              "Ground"
+            ],
+            "fast": "Water Gun",
+            "charged": "Hydro Cannon",
+            "dps": 57.27,
+            "tdo": 3233.0,
+            "avg_faints": 0,
+            "ttw": 10.5,
+            "estimator": 0.06
+          },
+          {
+            "name": "Shadow Exeggutor (Alola)",
+            "types": [
+              "Grass",
+              "Dragon"
+            ],
+            "fast": "Bullet Seed",
+            "charged": "Solar Beam",
+            "dps": 53.78,
+            "tdo": 3841.0,
+            "avg_faints": 0,
+            "ttw": 11.2,
+            "estimator": 0.06
+          },
+          {
+            "name": "Shadow Absol",
+            "types": [
+              "Dark"
+            ],
+            "fast": "Snarl",
+            "charged": "Brutal Swing",
+            "dps": 64.63,
+            "tdo": 2127.0,
+            "avg_faints": 0,
+            "ttw": 9.3,
+            "estimator": 0.05
+          },
+          {
+            "name": "Shadow Cacturne",
+            "types": [
+              "Grass",
+              "Dark"
+            ],
+            "fast": "Sucker Punch",
+            "charged": "Grass Knot",
+            "dps": 58.14,
+            "tdo": 2921.0,
+            "avg_faints": 0,
+            "ttw": 10.3,
+            "estimator": 0.06
+          },
+          {
+            "name": "Shadow Samurott",
+            "types": [
+              "Water"
+            ],
+            "fast": "Waterfall",
+            "charged": "Hydro Cannon",
+            "dps": 57.62,
+            "tdo": 2867.0,
+            "avg_faints": 0,
+            "ttw": 10.4,
+            "estimator": 0.06
+          },
+          {
+            "name": "Shadow Feraligatr",
+            "types": [
+              "Water"
+            ],
+            "fast": "Water Gun",
+            "charged": "Hydro Cannon",
+            "dps": 56.21,
+            "tdo": 2996.0,
+            "avg_faints": 0,
+            "ttw": 10.7,
+            "estimator": 0.06
+          },
+          {
+            "name": "Shadow Palkia",
+            "types": [
+              "Water",
+              "Dragon"
+            ],
+            "fast": "Dragon Tail",
+            "charged": "Hydro Pump",
+            "dps": 54.84,
+            "tdo": 3199.0,
+            "avg_faints": 0,
+            "ttw": 10.9,
+            "estimator": 0.06
+          },
+          {
+            "name": "Shadow Venusaur",
+            "types": [
+              "Grass",
+              "Poison"
+            ],
+            "fast": "Vine Whip",
+            "charged": "Frenzy Plant",
+            "dps": 56.23,
+            "tdo": 2866.0,
+            "avg_faints": 0,
+            "ttw": 10.7,
+            "estimator": 0.06
+          },
+          {
+            "name": "Shadow Toucannon",
+            "types": [
+              "Normal",
+              "Flying"
+            ],
+            "fast": "Bullet Seed",
+            "charged": "Beak Blast",
+            "dps": 46.13,
+            "tdo": 5099.0,
+            "avg_faints": 0,
+            "ttw": 13.0,
+            "estimator": 0.07
+          },
+          {
+            "name": "Shadow Giratina (Altered)",
+            "types": [
+              "Ghost",
+              "Dragon"
+            ],
+            "fast": "Shadow Claw",
+            "charged": "Shadow Force",
+            "dps": 50.01,
+            "tdo": 3978.0,
+            "avg_faints": 0,
+            "ttw": 12.0,
+            "estimator": 0.07
+          }
+        ],
+        "regulars": [
+          {
+            "name": "Kyurem (White)",
+            "types": [
+              "Dragon",
+              "Ice"
+            ],
+            "fast": "Ice Fang",
+            "charged": "Ice Burn",
+            "dps": 70.56,
+            "tdo": 5488.0,
+            "avg_faints": 0,
+            "ttw": 8.5,
+            "estimator": 0.05
+          },
+          {
+            "name": "Shaymin (Sky)",
+            "types": [
+              "Grass",
+              "Flying"
+            ],
+            "fast": "Magical Leaf",
+            "charged": "Grass Knot",
+            "dps": 57.44,
+            "tdo": 9727.0,
+            "avg_faints": 0,
+            "ttw": 10.4,
+            "estimator": 0.06
+          },
+          {
+            "name": "Kyurem (Black)",
+            "types": [
+              "Dragon",
+              "Ice"
+            ],
+            "fast": "Shadow Claw",
+            "charged": "Freeze Shock",
+            "dps": 68.85,
+            "tdo": 5277.0,
+            "avg_faints": 0,
+            "ttw": 8.7,
+            "estimator": 0.05
+          },
+          {
+            "name": "Necrozma (Dawn Wings)",
+            "types": [
+              "Psychic",
+              "Ghost"
+            ],
+            "fast": "Psycho Cut",
+            "charged": "Moongeist Beam",
+            "dps": 74.81,
+            "tdo": 3928.0,
+            "avg_faints": 0,
+            "ttw": 8.0,
+            "estimator": 0.05
+          },
+          {
+            "name": "Zarude",
+            "types": [
+              "Dark",
+              "Grass"
+            ],
+            "fast": "Vine Whip",
+            "charged": "Power Whip",
+            "dps": 53.43,
+            "tdo": 9197.0,
+            "avg_faints": 0,
+            "ttw": 11.2,
+            "estimator": 0.06
+          },
+          {
+            "name": "Yveltal",
+            "types": [
+              "Dark",
+              "Flying"
+            ],
+            "fast": "Snarl",
+            "charged": "Dark Pulse",
+            "dps": 48.71,
+            "tdo": 8524.0,
+            "avg_faints": 0,
+            "ttw": 12.3,
+            "estimator": 0.07
+          },
+          {
+            "name": "Kyogre",
+            "types": [
+              "Water"
+            ],
+            "fast": "Waterfall",
+            "charged": "Origin Pulse",
+            "dps": 55.71,
+            "tdo": 5223.0,
+            "avg_faints": 0,
+            "ttw": 10.8,
+            "estimator": 0.06
+          },
+          {
+            "name": "Darkrai",
+            "types": [
+              "Dark"
+            ],
+            "fast": "Snarl",
+            "charged": "Foul Play",
+            "dps": 58.28,
+            "tdo": 3873.0,
+            "avg_faints": 0,
+            "ttw": 10.3,
+            "estimator": 0.06
+          },
+          {
+            "name": "Rillaboom",
+            "types": [
+              "Grass"
+            ],
+            "fast": "Razor Leaf",
+            "charged": "Frenzy Plant",
+            "dps": 52.84,
+            "tdo": 4824.0,
+            "avg_faints": 0,
+            "ttw": 11.4,
+            "estimator": 0.06
+          },
+          {
+            "name": "Kartana",
+            "types": [
+              "Grass",
+              "Steel"
+            ],
+            "fast": "Razor Leaf",
+            "charged": "Leaf Blade",
+            "dps": 62.91,
+            "tdo": 2718.0,
+            "avg_faints": 0,
+            "ttw": 9.5,
+            "estimator": 0.05
+          },
+          {
+            "name": "Kingambit",
+            "types": [
+              "Dark",
+              "Steel"
+            ],
+            "fast": "Snarl",
+            "charged": "Kowtow Cleave",
+            "dps": 57.12,
+            "tdo": 3507.0,
+            "avg_faints": 0,
+            "ttw": 10.5,
+            "estimator": 0.06
+          },
+          {
+            "name": "Salamence",
+            "types": [
+              "Dragon",
+              "Flying"
+            ],
+            "fast": "Bite",
+            "charged": "Brutal Swing",
+            "dps": 47.35,
+            "tdo": 5990.0,
+            "avg_faints": 0,
+            "ttw": 12.7,
+            "estimator": 0.07
+          },
+          {
+            "name": "Meowscarada",
+            "types": [
+              "Grass",
+              "Dark"
+            ],
+            "fast": "Leafage",
+            "charged": "Frenzy Plant",
+            "dps": 52.2,
+            "tdo": 4420.0,
+            "avg_faints": 0,
+            "ttw": 11.5,
+            "estimator": 0.07
+          },
+          {
+            "name": "Gyarados",
+            "types": [
+              "Water",
+              "Flying"
+            ],
+            "fast": "Waterfall",
+            "charged": "Hydro Pump",
+            "dps": 46.41,
+            "tdo": 6168.0,
+            "avg_faints": 0,
+            "ttw": 12.9,
+            "estimator": 0.07
+          },
+          {
+            "name": "Shaymin (Land)",
+            "types": [
+              "Grass"
+            ],
+            "fast": "Magical Leaf",
+            "charged": "Grass Knot",
+            "dps": 46.83,
+            "tdo": 5925.0,
+            "avg_faints": 0,
+            "ttw": 12.8,
+            "estimator": 0.07
+          },
+          {
+            "name": "Hydreigon",
+            "types": [
+              "Dark",
+              "Dragon"
+            ],
+            "fast": "Bite",
+            "charged": "Brutal Swing",
+            "dps": 53.18,
+            "tdo": 3932.0,
+            "avg_faints": 0,
+            "ttw": 11.3,
+            "estimator": 0.06
+          },
+          {
+            "name": "Zamazenta (Crowned Shield)",
+            "types": [
+              "Fighting",
+              "Steel"
+            ],
+            "fast": "Ice Fang",
+            "charged": "Behemoth Bash",
+            "dps": 53.74,
+            "tdo": 3664.0,
+            "avg_faints": 0,
+            "ttw": 11.2,
+            "estimator": 0.06
+          },
+          {
+            "name": "Chesnaught",
+            "types": [
+              "Grass",
+              "Fighting"
+            ],
+            "fast": "Vine Whip",
+            "charged": "Frenzy Plant",
+            "dps": 48.45,
+            "tdo": 4988.0,
+            "avg_faints": 0,
+            "ttw": 12.4,
+            "estimator": 0.07
+          },
+          {
+            "name": "Tapu Bulu",
+            "types": [
+              "Grass",
+              "Fairy"
+            ],
+            "fast": "Bullet Seed",
+            "charged": "Grass Knot",
+            "dps": 49.68,
+            "tdo": 4536.0,
+            "avg_faints": 0,
+            "ttw": 12.1,
+            "estimator": 0.07
+          },
+          {
+            "name": "Lunala",
+            "types": [
+              "Psychic",
+              "Ghost"
+            ],
+            "fast": "Shadow Claw",
+            "charged": "Shadow Ball",
+            "dps": 54.62,
+            "tdo": 3393.0,
+            "avg_faints": 0,
+            "ttw": 11.0,
+            "estimator": 0.06
+          },
+          {
+            "name": "Inteleon",
+            "types": [
+              "Water"
+            ],
+            "fast": "Water Gun",
+            "charged": "Hydro Cannon",
+            "dps": 58.99,
+            "tdo": 2581.0,
+            "avg_faints": 0,
+            "ttw": 10.2,
+            "estimator": 0.06
+          },
+          {
+            "name": "Eternatus",
+            "types": [
+              "Poison",
+              "Dragon"
+            ],
+            "fast": "Dragon Tail",
+            "charged": "Dynamax Cannon",
+            "dps": 52.73,
+            "tdo": 3504.0,
+            "avg_faints": 0,
+            "ttw": 11.4,
+            "estimator": 0.07
+          },
+          {
+            "name": "Giratina (Origin)",
+            "types": [
+              "Ghost",
+              "Dragon"
+            ],
+            "fast": "Shadow Claw",
+            "charged": "Shadow Force",
+            "dps": 49.96,
+            "tdo": 4067.0,
+            "avg_faints": 0,
+            "ttw": 12.0,
+            "estimator": 0.07
+          },
+          {
+            "name": "Rayquaza",
+            "types": [
+              "Dragon",
+              "Flying"
+            ],
+            "fast": "Dragon Tail",
+            "charged": "Dragon Ascent",
+            "dps": 44.8,
+            "tdo": 5469.0,
+            "avg_faints": 0,
+            "ttw": 13.4,
+            "estimator": 0.08
+          },
+          {
+            "name": "Tyranitar",
+            "types": [
+              "Rock",
+              "Dark"
+            ],
+            "fast": "Bite",
+            "charged": "Brutal Swing",
+            "dps": 53.12,
+            "tdo": 3262.0,
+            "avg_faints": 0,
+            "ttw": 11.3,
+            "estimator": 0.06
+          },
+          {
+            "name": "Tornadus (Incarnate)",
+            "types": [
+              "Flying"
+            ],
+            "fast": "Bite",
+            "charged": "Grass Knot",
+            "dps": 46.31,
+            "tdo": 4814.0,
+            "avg_faints": 0,
+            "ttw": 13.0,
+            "estimator": 0.07
+          },
+          {
+            "name": "Tsareena",
+            "types": [
+              "Grass"
+            ],
+            "fast": "Magical Leaf",
+            "charged": "Grass Knot",
+            "dps": 48.71,
+            "tdo": 4124.0,
+            "avg_faints": 0,
+            "ttw": 12.3,
+            "estimator": 0.07
+          },
+          {
+            "name": "Baxcalibur",
+            "types": [
+              "Dragon",
+              "Ice"
+            ],
+            "fast": "Ice Fang",
+            "charged": "Avalanche",
+            "dps": 51.29,
+            "tdo": 3520.0,
+            "avg_faints": 0,
+            "ttw": 11.7,
+            "estimator": 0.07
+          },
+          {
+            "name": "Enamorus (Incarnate)",
+            "types": [
+              "Fairy",
+              "Flying"
+            ],
+            "fast": "Astonish",
+            "charged": "Grass Knot",
+            "dps": 46.66,
+            "tdo": 4579.0,
+            "avg_faints": 0,
+            "ttw": 12.9,
+            "estimator": 0.07
+          },
+          {
+            "name": "Tangrowth",
+            "types": [
+              "Grass"
+            ],
+            "fast": "Vine Whip",
+            "charged": "Power Whip",
+            "dps": 46.5,
+            "tdo": 4606.0,
+            "avg_faints": 0,
+            "ttw": 12.9,
+            "estimator": 0.07
           }
         ]
       }
@@ -47521,6 +52522,2504 @@
             "avg_faints": 14,
             "ttw": 644.2,
             "estimator": 2.18
+          }
+        ]
+      }
+    },
+    "Slowbro (MEGA)": {
+      "types": [
+        "Water",
+        "Psychic"
+      ],
+      "tier": "Mega",
+      "l40": {
+        "megas": [
+          {
+            "name": "Chandelure (MEGA)",
+            "types": [
+              "Ghost",
+              "Fire"
+            ],
+            "fast": "Hex",
+            "charged": "Ominous Wind +",
+            "dps": 27.09,
+            "tdo": 662.0,
+            "avg_faints": 14,
+            "ttw": 395.2,
+            "estimator": 1.34
+          },
+          {
+            "name": "Chesnaught (MEGA)",
+            "types": [
+              "Grass",
+              "Fighting"
+            ],
+            "fast": "Vine Whip",
+            "charged": "Seed Bomb +",
+            "dps": 24.12,
+            "tdo": 860.0,
+            "avg_faints": 10,
+            "ttw": 395.8,
+            "estimator": 1.34
+          },
+          {
+            "name": "Houndoom (MEGA)",
+            "types": [
+              "Dark",
+              "Fire"
+            ],
+            "fast": "Snarl",
+            "charged": "Dark Pulse +",
+            "dps": 25.78,
+            "tdo": 659.0,
+            "avg_faints": 14,
+            "ttw": 400.9,
+            "estimator": 1.36
+          },
+          {
+            "name": "Mewtwo (MEGA Y)",
+            "types": [
+              "Psychic"
+            ],
+            "fast": "Psycho Cut",
+            "charged": "Shadow Ball",
+            "dps": 22.66,
+            "tdo": 948.0,
+            "avg_faints": 9,
+            "ttw": 400.5,
+            "estimator": 1.36
+          },
+          {
+            "name": "Raichu (MEGA X)",
+            "types": [
+              "Electric"
+            ],
+            "fast": "Thunder Shock",
+            "charged": "Volt Tackle +",
+            "dps": 25.38,
+            "tdo": 607.0,
+            "avg_faints": 15,
+            "ttw": 401.7,
+            "estimator": 1.36
+          },
+          {
+            "name": "Raichu (MEGA Y)",
+            "types": [
+              "Electric"
+            ],
+            "fast": "Thunder Shock",
+            "charged": "Zap Cannon +",
+            "dps": 26.57,
+            "tdo": 517.0,
+            "avg_faints": 17,
+            "ttw": 399.3,
+            "estimator": 1.35
+          },
+          {
+            "name": "Tyranitar (MEGA)",
+            "types": [
+              "Rock",
+              "Dark"
+            ],
+            "fast": "Bite",
+            "charged": "Brutal Swing",
+            "dps": 22.32,
+            "tdo": 845.0,
+            "avg_faints": 11,
+            "ttw": 401.5,
+            "estimator": 1.36
+          },
+          {
+            "name": "Gengar (MEGA)",
+            "types": [
+              "Ghost",
+              "Poison"
+            ],
+            "fast": "Lick",
+            "charged": "Shadow Ball",
+            "dps": 24.93,
+            "tdo": 558.0,
+            "avg_faints": 16,
+            "ttw": 402.7,
+            "estimator": 1.36
+          },
+          {
+            "name": "Mewtwo (MEGA X)",
+            "types": [
+              "Psychic",
+              "Fighting"
+            ],
+            "fast": "Psycho Cut",
+            "charged": "Shadow Ball",
+            "dps": 22.05,
+            "tdo": 788.0,
+            "avg_faints": 11,
+            "ttw": 402.2,
+            "estimator": 1.36
+          },
+          {
+            "name": "Beedrill (MEGA)",
+            "types": [
+              "Bug",
+              "Poison"
+            ],
+            "fast": "Bug Bite",
+            "charged": "Fell Stinger +",
+            "dps": 26.33,
+            "tdo": 459.0,
+            "avg_faints": 20,
+            "ttw": 399.8,
+            "estimator": 1.36
+          },
+          {
+            "name": "Sceptile (MEGA)",
+            "types": [
+              "Grass",
+              "Dragon"
+            ],
+            "fast": "Fury Cutter",
+            "charged": "Frenzy Plant",
+            "dps": 24.27,
+            "tdo": 571.0,
+            "avg_faints": 16,
+            "ttw": 404.2,
+            "estimator": 1.37
+          },
+          {
+            "name": "Greninja (MEGA)",
+            "types": [
+              "Water",
+              "Dark"
+            ],
+            "fast": "Feint Attack",
+            "charged": "Brutal Swing",
+            "dps": 21.66,
+            "tdo": 741.0,
+            "avg_faints": 12,
+            "ttw": 403.3,
+            "estimator": 1.37
+          },
+          {
+            "name": "Rayquaza (MEGA)",
+            "types": [
+              "Dragon",
+              "Flying"
+            ],
+            "fast": "Dragon Tail",
+            "charged": "Dragon Ascent",
+            "dps": 20.63,
+            "tdo": 700.0,
+            "avg_faints": 13,
+            "ttw": 406.3,
+            "estimator": 1.38
+          },
+          {
+            "name": "Gyarados (MEGA)",
+            "types": [
+              "Water",
+              "Dark"
+            ],
+            "fast": "Bite",
+            "charged": "Crunch",
+            "dps": 18.16,
+            "tdo": 1020.0,
+            "avg_faints": 9,
+            "ttw": 422.9,
+            "estimator": 1.43
+          },
+          {
+            "name": "Heracross (MEGA)",
+            "types": [
+              "Bug",
+              "Fighting"
+            ],
+            "fast": "Fury Cutter",
+            "charged": "Megahorn",
+            "dps": 21.61,
+            "tdo": 574.0,
+            "avg_faints": 16,
+            "ttw": 411.1,
+            "estimator": 1.39
+          },
+          {
+            "name": "Gardevoir (MEGA)",
+            "types": [
+              "Psychic",
+              "Fairy"
+            ],
+            "fast": "Magical Leaf",
+            "charged": "Shadow Ball",
+            "dps": 19.66,
+            "tdo": 689.0,
+            "avg_faints": 13,
+            "ttw": 409.5,
+            "estimator": 1.39
+          },
+          {
+            "name": "Absol (MEGA)",
+            "types": [
+              "Dark"
+            ],
+            "fast": "Snarl",
+            "charged": "Brutal Swing",
+            "dps": 22.76,
+            "tdo": 438.0,
+            "avg_faints": 21,
+            "ttw": 407.9,
+            "estimator": 1.38
+          },
+          {
+            "name": "Scizor (MEGA)",
+            "types": [
+              "Bug",
+              "Steel"
+            ],
+            "fast": "Fury Cutter",
+            "charged": "X Scissor",
+            "dps": 18.85,
+            "tdo": 706.0,
+            "avg_faints": 13,
+            "ttw": 412.8,
+            "estimator": 1.4
+          },
+          {
+            "name": "Manectric (MEGA)",
+            "types": [
+              "Electric"
+            ],
+            "fast": "Thunder Fang",
+            "charged": "Wild Charge",
+            "dps": 21.23,
+            "tdo": 491.0,
+            "avg_faints": 18,
+            "ttw": 412.2,
+            "estimator": 1.4
+          },
+          {
+            "name": "Venusaur (MEGA)",
+            "types": [
+              "Grass",
+              "Poison"
+            ],
+            "fast": "Vine Whip",
+            "charged": "Frenzy Plant",
+            "dps": 19.64,
+            "tdo": 587.0,
+            "avg_faints": 15,
+            "ttw": 417.5,
+            "estimator": 1.42
+          },
+          {
+            "name": "Salamence (MEGA)",
+            "types": [
+              "Dragon",
+              "Flying"
+            ],
+            "fast": "Bite",
+            "charged": "Brutal Swing",
+            "dps": 18.63,
+            "tdo": 669.0,
+            "avg_faints": 13,
+            "ttw": 421.2,
+            "estimator": 1.43
+          },
+          {
+            "name": "Banette (MEGA)",
+            "types": [
+              "Ghost"
+            ],
+            "fast": "Shadow Claw",
+            "charged": "Shadow Ball",
+            "dps": 21.15,
+            "tdo": 451.0,
+            "avg_faints": 20,
+            "ttw": 412.4,
+            "estimator": 1.4
+          },
+          {
+            "name": "Alakazam (MEGA)",
+            "types": [
+              "Psychic"
+            ],
+            "fast": "Psycho Cut",
+            "charged": "Shadow Ball",
+            "dps": 19.61,
+            "tdo": 545.0,
+            "avg_faints": 17,
+            "ttw": 417.6,
+            "estimator": 1.42
+          },
+          {
+            "name": "Pinsir (MEGA)",
+            "types": [
+              "Bug",
+              "Flying"
+            ],
+            "fast": "Fury Cutter",
+            "charged": "X Scissor",
+            "dps": 19.74,
+            "tdo": 526.0,
+            "avg_faints": 17,
+            "ttw": 417.1,
+            "estimator": 1.41
+          },
+          {
+            "name": "Ampharos (MEGA)",
+            "types": [
+              "Electric",
+              "Dragon"
+            ],
+            "fast": "Volt Switch",
+            "charged": "Zap Cannon",
+            "dps": 18.86,
+            "tdo": 599.0,
+            "avg_faints": 15,
+            "ttw": 420.3,
+            "estimator": 1.42
+          },
+          {
+            "name": "Latios (MEGA)",
+            "types": [
+              "Dragon",
+              "Psychic"
+            ],
+            "fast": "Dragon Breath",
+            "charged": "Solar Beam",
+            "dps": 17.15,
+            "tdo": 760.0,
+            "avg_faints": 12,
+            "ttw": 421.8,
+            "estimator": 1.43
+          },
+          {
+            "name": "Dragonite (MEGA)",
+            "types": [
+              "Dragon",
+              "Flying"
+            ],
+            "fast": "Dragon Breath",
+            "charged": "Outrage +",
+            "dps": 17.36,
+            "tdo": 655.0,
+            "avg_faints": 14,
+            "ttw": 426.6,
+            "estimator": 1.45
+          },
+          {
+            "name": "Groudon (PRIMAL)",
+            "types": [
+              "Ground",
+              "Fire"
+            ],
+            "fast": "Mud Shot",
+            "charged": "Solar Beam",
+            "dps": 18.44,
+            "tdo": 499.0,
+            "avg_faints": 18,
+            "ttw": 422.0,
+            "estimator": 1.43
+          },
+          {
+            "name": "Sharpedo (MEGA)",
+            "types": [
+              "Water",
+              "Dark"
+            ],
+            "fast": "Bite",
+            "charged": "Crunch",
+            "dps": 17.98,
+            "tdo": 527.0,
+            "avg_faints": 17,
+            "ttw": 423.9,
+            "estimator": 1.44
+          },
+          {
+            "name": "Victreebel (MEGA)",
+            "types": [
+              "Grass",
+              "Poison"
+            ],
+            "fast": "Magical Leaf",
+            "charged": "Solar Beam",
+            "dps": 18.66,
+            "tdo": 458.0,
+            "avg_faints": 20,
+            "ttw": 421.1,
+            "estimator": 1.43
+          }
+        ],
+        "shadows": [
+          {
+            "name": "Shadow Zekrom",
+            "types": [
+              "Dragon",
+              "Electric"
+            ],
+            "fast": "Charge Beam",
+            "charged": "Fusion Bolt",
+            "dps": 23.88,
+            "tdo": 656.0,
+            "avg_faints": 14,
+            "ttw": 392.9,
+            "estimator": 1.33
+          },
+          {
+            "name": "Shadow Darkrai",
+            "types": [
+              "Dark"
+            ],
+            "fast": "Snarl",
+            "charged": "Foul Play",
+            "dps": 23.51,
+            "tdo": 606.0,
+            "avg_faints": 15,
+            "ttw": 398.8,
+            "estimator": 1.35
+          },
+          {
+            "name": "Shadow Hydreigon",
+            "types": [
+              "Dark",
+              "Dragon"
+            ],
+            "fast": "Bite",
+            "charged": "Brutal Swing",
+            "dps": 22.26,
+            "tdo": 658.0,
+            "avg_faints": 14,
+            "ttw": 420.4,
+            "estimator": 1.43
+          },
+          {
+            "name": "Shadow Tyranitar",
+            "types": [
+              "Rock",
+              "Dark"
+            ],
+            "fast": "Bite",
+            "charged": "Brutal Swing",
+            "dps": 22.23,
+            "tdo": 544.0,
+            "avg_faints": 17,
+            "ttw": 420.8,
+            "estimator": 1.43
+          },
+          {
+            "name": "Shadow Raikou",
+            "types": [
+              "Electric"
+            ],
+            "fast": "Thunder Shock",
+            "charged": "Wild Charge",
+            "dps": 21.99,
+            "tdo": 548.0,
+            "avg_faints": 16,
+            "ttw": 425.3,
+            "estimator": 1.44
+          },
+          {
+            "name": "Shadow Giratina (Altered)",
+            "types": [
+              "Ghost",
+              "Dragon"
+            ],
+            "fast": "Shadow Claw",
+            "charged": "Shadow Force",
+            "dps": 18.62,
+            "tdo": 791.0,
+            "avg_faints": 11,
+            "ttw": 491.4,
+            "estimator": 1.67
+          },
+          {
+            "name": "Shadow Mewtwo",
+            "types": [
+              "Psychic"
+            ],
+            "fast": "Psycho Cut",
+            "charged": "Shadow Ball",
+            "dps": 20.3,
+            "tdo": 587.0,
+            "avg_faints": 15,
+            "ttw": 459.2,
+            "estimator": 1.56
+          },
+          {
+            "name": "Shadow Magnezone",
+            "types": [
+              "Electric",
+              "Steel"
+            ],
+            "fast": "Volt Switch",
+            "charged": "Wild Charge",
+            "dps": 20.53,
+            "tdo": 519.0,
+            "avg_faints": 17,
+            "ttw": 454.3,
+            "estimator": 1.54
+          },
+          {
+            "name": "Shadow Sceptile",
+            "types": [
+              "Grass"
+            ],
+            "fast": "Fury Cutter",
+            "charged": "Frenzy Plant",
+            "dps": 21.45,
+            "tdo": 444.0,
+            "avg_faints": 20,
+            "ttw": 443.6,
+            "estimator": 1.5
+          },
+          {
+            "name": "Shadow Electivire",
+            "types": [
+              "Electric"
+            ],
+            "fast": "Thunder Shock",
+            "charged": "Wild Charge",
+            "dps": 21.85,
+            "tdo": 415.0,
+            "avg_faints": 22,
+            "ttw": 436.0,
+            "estimator": 1.48
+          },
+          {
+            "name": "Shadow Absol",
+            "types": [
+              "Dark"
+            ],
+            "fast": "Snarl",
+            "charged": "Brutal Swing",
+            "dps": 22.21,
+            "tdo": 381.0,
+            "avg_faints": 24,
+            "ttw": 437.2,
+            "estimator": 1.48
+          },
+          {
+            "name": "Shadow Zapdos",
+            "types": [
+              "Electric",
+              "Flying"
+            ],
+            "fast": "Thunder Shock",
+            "charged": "Thunderbolt",
+            "dps": 20.66,
+            "tdo": 470.0,
+            "avg_faints": 19,
+            "ttw": 459.7,
+            "estimator": 1.56
+          },
+          {
+            "name": "Shadow Tangrowth",
+            "types": [
+              "Grass"
+            ],
+            "fast": "Vine Whip",
+            "charged": "Power Whip",
+            "dps": 19.79,
+            "tdo": 526.0,
+            "avg_faints": 17,
+            "ttw": 470.7,
+            "estimator": 1.6
+          },
+          {
+            "name": "Shadow Chandelure",
+            "types": [
+              "Ghost",
+              "Fire"
+            ],
+            "fast": "Hex",
+            "charged": "Shadow Ball",
+            "dps": 21.53,
+            "tdo": 407.0,
+            "avg_faints": 22,
+            "ttw": 442.0,
+            "estimator": 1.5
+          },
+          {
+            "name": "Shadow Regigigas",
+            "types": [
+              "Normal"
+            ],
+            "fast": "Hidden Power",
+            "charged": "Crush Grip",
+            "dps": 19.6,
+            "tdo": 534.0,
+            "avg_faints": 17,
+            "ttw": 475.2,
+            "estimator": 1.61
+          },
+          {
+            "name": "Shadow Greninja",
+            "types": [
+              "Water",
+              "Dark"
+            ],
+            "fast": "Feint Attack",
+            "charged": "Brutal Swing",
+            "dps": 19.83,
+            "tdo": 507.0,
+            "avg_faints": 18,
+            "ttw": 478.0,
+            "estimator": 1.62
+          },
+          {
+            "name": "Shadow Chesnaught",
+            "types": [
+              "Grass",
+              "Fighting"
+            ],
+            "fast": "Vine Whip",
+            "charged": "Frenzy Plant",
+            "dps": 19.93,
+            "tdo": 467.0,
+            "avg_faints": 19,
+            "ttw": 475.7,
+            "estimator": 1.61
+          },
+          {
+            "name": "Shadow Weavile",
+            "types": [
+              "Dark",
+              "Ice"
+            ],
+            "fast": "Snarl",
+            "charged": "Foul Play",
+            "dps": 19.8,
+            "tdo": 436.0,
+            "avg_faints": 21,
+            "ttw": 478.4,
+            "estimator": 1.62
+          },
+          {
+            "name": "Shadow Luxray",
+            "types": [
+              "Electric"
+            ],
+            "fast": "Snarl",
+            "charged": "Wild Charge",
+            "dps": 20.41,
+            "tdo": 392.0,
+            "avg_faints": 23,
+            "ttw": 465.0,
+            "estimator": 1.58
+          },
+          {
+            "name": "Shadow Venusaur",
+            "types": [
+              "Grass",
+              "Poison"
+            ],
+            "fast": "Vine Whip",
+            "charged": "Frenzy Plant",
+            "dps": 19.67,
+            "tdo": 436.0,
+            "avg_faints": 21,
+            "ttw": 481.6,
+            "estimator": 1.63
+          },
+          {
+            "name": "Shadow Exeggutor",
+            "types": [
+              "Grass",
+              "Psychic"
+            ],
+            "fast": "Bullet Seed",
+            "charged": "Solar Beam",
+            "dps": 18.49,
+            "tdo": 514.0,
+            "avg_faints": 18,
+            "ttw": 510.9,
+            "estimator": 1.73
+          },
+          {
+            "name": "Shadow Muk (Alola)",
+            "types": [
+              "Poison",
+              "Dark"
+            ],
+            "fast": "Snarl",
+            "charged": "Brutal Swing",
+            "dps": 18.41,
+            "tdo": 519.0,
+            "avg_faints": 17,
+            "ttw": 504.9,
+            "estimator": 1.71
+          },
+          {
+            "name": "Shadow Vikavolt",
+            "types": [
+              "Bug",
+              "Electric"
+            ],
+            "fast": "Bug Bite",
+            "charged": "Discharge",
+            "dps": 20.11,
+            "tdo": 398.0,
+            "avg_faints": 23,
+            "ttw": 471.6,
+            "estimator": 1.6
+          },
+          {
+            "name": "Shadow Scizor",
+            "types": [
+              "Bug",
+              "Steel"
+            ],
+            "fast": "Fury Cutter",
+            "charged": "X Scissor",
+            "dps": 18.95,
+            "tdo": 459.0,
+            "avg_faints": 20,
+            "ttw": 498.9,
+            "estimator": 1.69
+          },
+          {
+            "name": "Shadow Escavalier",
+            "types": [
+              "Bug",
+              "Steel"
+            ],
+            "fast": "Bug Bite",
+            "charged": "Megahorn",
+            "dps": 18.62,
+            "tdo": 474.0,
+            "avg_faints": 19,
+            "ttw": 507.2,
+            "estimator": 1.72
+          },
+          {
+            "name": "Shadow Salamence",
+            "types": [
+              "Dragon",
+              "Flying"
+            ],
+            "fast": "Bite",
+            "charged": "Brutal Swing",
+            "dps": 19.78,
+            "tdo": 395.0,
+            "avg_faints": 23,
+            "ttw": 479.0,
+            "estimator": 1.62
+          },
+          {
+            "name": "Shadow Golisopod",
+            "types": [
+              "Bug",
+              "Water"
+            ],
+            "fast": "Fury Cutter",
+            "charged": "X Scissor",
+            "dps": 17.26,
+            "tdo": 568.0,
+            "avg_faints": 16,
+            "ttw": 537.5,
+            "estimator": 1.82
+          },
+          {
+            "name": "Shadow Latios",
+            "types": [
+              "Dragon",
+              "Psychic"
+            ],
+            "fast": "Dragon Breath",
+            "charged": "Solar Beam",
+            "dps": 16.91,
+            "tdo": 552.0,
+            "avg_faints": 16,
+            "ttw": 548.3,
+            "estimator": 1.86
+          },
+          {
+            "name": "Shadow Gengar",
+            "types": [
+              "Ghost",
+              "Poison"
+            ],
+            "fast": "Lick",
+            "charged": "Shadow Ball",
+            "dps": 20.48,
+            "tdo": 305.0,
+            "avg_faints": 30,
+            "ttw": 479.4,
+            "estimator": 1.63
+          },
+          {
+            "name": "Shadow Gardevoir",
+            "types": [
+              "Psychic",
+              "Fairy"
+            ],
+            "fast": "Magical Leaf",
+            "charged": "Shadow Ball",
+            "dps": 17.62,
+            "tdo": 463.0,
+            "avg_faints": 19,
+            "ttw": 534.8,
+            "estimator": 1.81
+          }
+        ],
+        "regulars": [
+          {
+            "name": "Necrozma (Dawn Wings)",
+            "types": [
+              "Psychic",
+              "Ghost"
+            ],
+            "fast": "Shadow Claw",
+            "charged": "Moongeist Beam",
+            "dps": 26.01,
+            "tdo": 1031.0,
+            "avg_faints": 9,
+            "ttw": 354.0,
+            "estimator": 1.2
+          },
+          {
+            "name": "Zarude",
+            "types": [
+              "Dark",
+              "Grass"
+            ],
+            "fast": "Vine Whip",
+            "charged": "Power Whip",
+            "dps": 19.35,
+            "tdo": 865.0,
+            "avg_faints": 10,
+            "ttw": 473.1,
+            "estimator": 1.6
+          },
+          {
+            "name": "Zeraora",
+            "types": [
+              "Electric"
+            ],
+            "fast": "Volt Switch",
+            "charged": "Plasma Fists",
+            "dps": 21.79,
+            "tdo": 586.0,
+            "avg_faints": 15,
+            "ttw": 429.1,
+            "estimator": 1.45
+          },
+          {
+            "name": "Kingambit",
+            "types": [
+              "Dark",
+              "Steel"
+            ],
+            "fast": "Snarl",
+            "charged": "Kowtow Cleave",
+            "dps": 19.66,
+            "tdo": 771.0,
+            "avg_faints": 12,
+            "ttw": 473.7,
+            "estimator": 1.61
+          },
+          {
+            "name": "Zekrom",
+            "types": [
+              "Dragon",
+              "Electric"
+            ],
+            "fast": "Charge Beam",
+            "charged": "Fusion Bolt",
+            "dps": 20.44,
+            "tdo": 666.0,
+            "avg_faints": 14,
+            "ttw": 456.3,
+            "estimator": 1.55
+          },
+          {
+            "name": "Lunala",
+            "types": [
+              "Psychic",
+              "Ghost"
+            ],
+            "fast": "Shadow Claw",
+            "charged": "Shadow Ball",
+            "dps": 18.9,
+            "tdo": 841.0,
+            "avg_faints": 11,
+            "ttw": 484.3,
+            "estimator": 1.64
+          },
+          {
+            "name": "Regieleki",
+            "types": [
+              "Electric"
+            ],
+            "fast": "Thunder Shock",
+            "charged": "Thunder Cage",
+            "dps": 23.02,
+            "tdo": 439.0,
+            "avg_faints": 21,
+            "ttw": 415.0,
+            "estimator": 1.41
+          },
+          {
+            "name": "Kartana",
+            "types": [
+              "Grass",
+              "Steel"
+            ],
+            "fast": "Razor Leaf",
+            "charged": "Leaf Blade",
+            "dps": 21.62,
+            "tdo": 520.0,
+            "avg_faints": 17,
+            "ttw": 432.3,
+            "estimator": 1.47
+          },
+          {
+            "name": "Giratina (Origin)",
+            "types": [
+              "Ghost",
+              "Dragon"
+            ],
+            "fast": "Shadow Claw",
+            "charged": "Shadow Force",
+            "dps": 18.58,
+            "tdo": 795.0,
+            "avg_faints": 11,
+            "ttw": 492.4,
+            "estimator": 1.67
+          },
+          {
+            "name": "Kyurem (Black)",
+            "types": [
+              "Dragon",
+              "Ice"
+            ],
+            "fast": "Shadow Claw",
+            "charged": "Fusion Bolt",
+            "dps": 19.4,
+            "tdo": 668.0,
+            "avg_faints": 13,
+            "ttw": 479.9,
+            "estimator": 1.63
+          },
+          {
+            "name": "Darkrai",
+            "types": [
+              "Dark"
+            ],
+            "fast": "Snarl",
+            "charged": "Foul Play",
+            "dps": 19.84,
+            "tdo": 582.0,
+            "avg_faints": 15,
+            "ttw": 469.6,
+            "estimator": 1.59
+          },
+          {
+            "name": "Shaymin (Sky)",
+            "types": [
+              "Grass",
+              "Flying"
+            ],
+            "fast": "Magical Leaf",
+            "charged": "Grass Knot",
+            "dps": 19.93,
+            "tdo": 557.0,
+            "avg_faints": 16,
+            "ttw": 467.5,
+            "estimator": 1.58
+          },
+          {
+            "name": "Xurkitree",
+            "types": [
+              "Electric"
+            ],
+            "fast": "Thunder Shock",
+            "charged": "Discharge",
+            "dps": 21.15,
+            "tdo": 453.0,
+            "avg_faints": 20,
+            "ttw": 449.5,
+            "estimator": 1.52
+          },
+          {
+            "name": "Thundurus (Therian)",
+            "types": [
+              "Electric",
+              "Flying"
+            ],
+            "fast": "Volt Switch",
+            "charged": "Wildbolt Storm",
+            "dps": 20.81,
+            "tdo": 468.0,
+            "avg_faints": 19,
+            "ttw": 456.5,
+            "estimator": 1.55
+          },
+          {
+            "name": "Eternatus",
+            "types": [
+              "Poison",
+              "Dragon"
+            ],
+            "fast": "Poison Jab",
+            "charged": "Dynamax Cannon",
+            "dps": 18.77,
+            "tdo": 635.0,
+            "avg_faints": 14,
+            "ttw": 495.4,
+            "estimator": 1.68
+          },
+          {
+            "name": "Hydreigon",
+            "types": [
+              "Dark",
+              "Dragon"
+            ],
+            "fast": "Bite",
+            "charged": "Brutal Swing",
+            "dps": 18.53,
+            "tdo": 612.0,
+            "avg_faints": 15,
+            "ttw": 501.7,
+            "estimator": 1.7
+          },
+          {
+            "name": "Gholdengo",
+            "types": [
+              "Steel",
+              "Ghost"
+            ],
+            "fast": "Hex",
+            "charged": "Shadow Ball",
+            "dps": 18.06,
+            "tdo": 653.0,
+            "avg_faints": 14,
+            "ttw": 514.5,
+            "estimator": 1.74
+          },
+          {
+            "name": "Tyranitar",
+            "types": [
+              "Rock",
+              "Dark"
+            ],
+            "fast": "Bite",
+            "charged": "Brutal Swing",
+            "dps": 18.71,
+            "tdo": 553.0,
+            "avg_faints": 16,
+            "ttw": 496.9,
+            "estimator": 1.68
+          },
+          {
+            "name": "Yveltal",
+            "types": [
+              "Dark",
+              "Flying"
+            ],
+            "fast": "Snarl",
+            "charged": "Dark Pulse",
+            "dps": 17.23,
+            "tdo": 651.0,
+            "avg_faints": 14,
+            "ttw": 538.4,
+            "estimator": 1.82
+          },
+          {
+            "name": "Dragapult",
+            "types": [
+              "Dragon",
+              "Ghost"
+            ],
+            "fast": "Astonish",
+            "charged": "Shadow Ball",
+            "dps": 18.24,
+            "tdo": 540.0,
+            "avg_faints": 17,
+            "ttw": 509.4,
+            "estimator": 1.73
+          },
+          {
+            "name": "Rillaboom",
+            "types": [
+              "Grass"
+            ],
+            "fast": "Razor Leaf",
+            "charged": "Frenzy Plant",
+            "dps": 18.39,
+            "tdo": 525.0,
+            "avg_faints": 17,
+            "ttw": 505.3,
+            "estimator": 1.71
+          },
+          {
+            "name": "Raikou",
+            "types": [
+              "Electric"
+            ],
+            "fast": "Thunder Shock",
+            "charged": "Wild Charge",
+            "dps": 18.18,
+            "tdo": 533.0,
+            "avg_faints": 17,
+            "ttw": 511.1,
+            "estimator": 1.73
+          },
+          {
+            "name": "Meowscarada",
+            "types": [
+              "Grass",
+              "Dark"
+            ],
+            "fast": "Leafage",
+            "charged": "Frenzy Plant",
+            "dps": 18.4,
+            "tdo": 505.0,
+            "avg_faints": 18,
+            "ttw": 513.2,
+            "estimator": 1.74
+          },
+          {
+            "name": "Hoopa (Unbound)",
+            "types": [
+              "Psychic",
+              "Dark"
+            ],
+            "fast": "Astonish",
+            "charged": "Shadow Ball",
+            "dps": 17.52,
+            "tdo": 579.0,
+            "avg_faints": 16,
+            "ttw": 529.7,
+            "estimator": 1.8
+          },
+          {
+            "name": "Hoopa",
+            "types": [
+              "Psychic",
+              "Ghost"
+            ],
+            "fast": "Astonish",
+            "charged": "Shadow Ball",
+            "dps": 17.64,
+            "tdo": 540.0,
+            "avg_faints": 17,
+            "ttw": 526.3,
+            "estimator": 1.78
+          },
+          {
+            "name": "Blacephalon",
+            "types": [
+              "Fire",
+              "Ghost"
+            ],
+            "fast": "Astonish",
+            "charged": "Shadow Ball",
+            "dps": 20.23,
+            "tdo": 356.0,
+            "avg_faints": 25,
+            "ttw": 476.9,
+            "estimator": 1.62
+          },
+          {
+            "name": "Giratina (Altered)",
+            "types": [
+              "Ghost",
+              "Dragon"
+            ],
+            "fast": "Shadow Claw",
+            "charged": "Shadow Force",
+            "dps": 15.47,
+            "tdo": 774.0,
+            "avg_faints": 12,
+            "ttw": 597.7,
+            "estimator": 2.03
+          },
+          {
+            "name": "Guzzlord",
+            "types": [
+              "Dark",
+              "Dragon"
+            ],
+            "fast": "Snarl",
+            "charged": "Brutal Swing",
+            "dps": 16.02,
+            "tdo": 667.0,
+            "avg_faints": 14,
+            "ttw": 577.8,
+            "estimator": 1.96
+          },
+          {
+            "name": "Celebi",
+            "types": [
+              "Psychic",
+              "Grass"
+            ],
+            "fast": "Magical Leaf",
+            "charged": "Leaf Storm",
+            "dps": 15.72,
+            "tdo": 705.0,
+            "avg_faints": 13,
+            "ttw": 588.4,
+            "estimator": 1.99
+          },
+          {
+            "name": "Salamence",
+            "types": [
+              "Dragon",
+              "Flying"
+            ],
+            "fast": "Bite",
+            "charged": "Brutal Swing",
+            "dps": 17.63,
+            "tdo": 490.0,
+            "avg_faints": 18,
+            "ttw": 534.5,
+            "estimator": 1.81
+          }
+        ]
+      },
+      "l50": {
+        "megas": [
+          {
+            "name": "Chandelure (MEGA)",
+            "types": [
+              "Ghost",
+              "Fire"
+            ],
+            "fast": "Hex",
+            "charged": "Ominous Wind +",
+            "dps": 29.65,
+            "tdo": 835.0,
+            "avg_faints": 11,
+            "ttw": 353.0,
+            "estimator": 1.2
+          },
+          {
+            "name": "Houndoom (MEGA)",
+            "types": [
+              "Dark",
+              "Fire"
+            ],
+            "fast": "Snarl",
+            "charged": "Dark Pulse +",
+            "dps": 28.42,
+            "tdo": 849.0,
+            "avg_faints": 11,
+            "ttw": 355.3,
+            "estimator": 1.2
+          },
+          {
+            "name": "Raichu (MEGA Y)",
+            "types": [
+              "Electric"
+            ],
+            "fast": "Thunder Shock",
+            "charged": "Zap Cannon +",
+            "dps": 30.14,
+            "tdo": 664.0,
+            "avg_faints": 14,
+            "ttw": 354.2,
+            "estimator": 1.2
+          },
+          {
+            "name": "Mewtwo (MEGA Y)",
+            "types": [
+              "Psychic"
+            ],
+            "fast": "Psycho Cut",
+            "charged": "Shadow Ball",
+            "dps": 24.14,
+            "tdo": 1206.0,
+            "avg_faints": 7,
+            "ttw": 367.3,
+            "estimator": 1.25
+          },
+          {
+            "name": "Sceptile (MEGA)",
+            "types": [
+              "Grass",
+              "Dragon"
+            ],
+            "fast": "Fury Cutter",
+            "charged": "Frenzy Plant",
+            "dps": 27.26,
+            "tdo": 796.0,
+            "avg_faints": 11,
+            "ttw": 358.1,
+            "estimator": 1.21
+          },
+          {
+            "name": "Chesnaught (MEGA)",
+            "types": [
+              "Grass",
+              "Fighting"
+            ],
+            "fast": "Vine Whip",
+            "charged": "Seed Bomb +",
+            "dps": 25.19,
+            "tdo": 1000.0,
+            "avg_faints": 9,
+            "ttw": 363.1,
+            "estimator": 1.23
+          },
+          {
+            "name": "Tyranitar (MEGA)",
+            "types": [
+              "Rock",
+              "Dark"
+            ],
+            "fast": "Bite",
+            "charged": "Brutal Swing",
+            "dps": 24.44,
+            "tdo": 1009.0,
+            "avg_faints": 9,
+            "ttw": 365.5,
+            "estimator": 1.24
+          },
+          {
+            "name": "Raichu (MEGA X)",
+            "types": [
+              "Electric"
+            ],
+            "fast": "Thunder Shock",
+            "charged": "Volt Tackle +",
+            "dps": 27.01,
+            "tdo": 718.0,
+            "avg_faints": 13,
+            "ttw": 359.0,
+            "estimator": 1.22
+          },
+          {
+            "name": "Mewtwo (MEGA X)",
+            "types": [
+              "Psychic",
+              "Fighting"
+            ],
+            "fast": "Psycho Cut",
+            "charged": "Shadow Ball",
+            "dps": 23.51,
+            "tdo": 966.0,
+            "avg_faints": 9,
+            "ttw": 368.5,
+            "estimator": 1.25
+          },
+          {
+            "name": "Beedrill (MEGA)",
+            "types": [
+              "Bug",
+              "Poison"
+            ],
+            "fast": "Bug Bite",
+            "charged": "Fell Stinger +",
+            "dps": 28.16,
+            "tdo": 557.0,
+            "avg_faints": 16,
+            "ttw": 358.1,
+            "estimator": 1.21
+          },
+          {
+            "name": "Gengar (MEGA)",
+            "types": [
+              "Ghost",
+              "Poison"
+            ],
+            "fast": "Shadow Claw",
+            "charged": "Shadow Ball",
+            "dps": 26.19,
+            "tdo": 630.0,
+            "avg_faints": 14,
+            "ttw": 360.9,
+            "estimator": 1.22
+          },
+          {
+            "name": "Greninja (MEGA)",
+            "types": [
+              "Water",
+              "Dark"
+            ],
+            "fast": "Feint Attack",
+            "charged": "Brutal Swing",
+            "dps": 22.9,
+            "tdo": 907.0,
+            "avg_faints": 10,
+            "ttw": 370.2,
+            "estimator": 1.25
+          },
+          {
+            "name": "Heracross (MEGA)",
+            "types": [
+              "Bug",
+              "Fighting"
+            ],
+            "fast": "Fury Cutter",
+            "charged": "Megahorn",
+            "dps": 23.87,
+            "tdo": 695.0,
+            "avg_faints": 13,
+            "ttw": 365.9,
+            "estimator": 1.24
+          },
+          {
+            "name": "Absol (MEGA)",
+            "types": [
+              "Dark"
+            ],
+            "fast": "Snarl",
+            "charged": "Brutal Swing",
+            "dps": 24.98,
+            "tdo": 555.0,
+            "avg_faints": 16,
+            "ttw": 363.1,
+            "estimator": 1.23
+          },
+          {
+            "name": "Gyarados (MEGA)",
+            "types": [
+              "Water",
+              "Dark"
+            ],
+            "fast": "Bite",
+            "charged": "Crunch",
+            "dps": 18.99,
+            "tdo": 1228.0,
+            "avg_faints": 7,
+            "ttw": 395.0,
+            "estimator": 1.34
+          },
+          {
+            "name": "Gardevoir (MEGA)",
+            "types": [
+              "Psychic",
+              "Fairy"
+            ],
+            "fast": "Magical Leaf",
+            "charged": "Shadow Ball",
+            "dps": 21.02,
+            "tdo": 847.0,
+            "avg_faints": 11,
+            "ttw": 376.3,
+            "estimator": 1.28
+          },
+          {
+            "name": "Rayquaza (MEGA)",
+            "types": [
+              "Dragon",
+              "Flying"
+            ],
+            "fast": "Dragon Tail",
+            "charged": "Dragon Ascent",
+            "dps": 21.48,
+            "tdo": 790.0,
+            "avg_faints": 11,
+            "ttw": 373.8,
+            "estimator": 1.27
+          },
+          {
+            "name": "Manectric (MEGA)",
+            "types": [
+              "Electric"
+            ],
+            "fast": "Thunder Fang",
+            "charged": "Wild Charge",
+            "dps": 23.0,
+            "tdo": 596.0,
+            "avg_faints": 15,
+            "ttw": 367.3,
+            "estimator": 1.25
+          },
+          {
+            "name": "Banette (MEGA)",
+            "types": [
+              "Ghost"
+            ],
+            "fast": "Shadow Claw",
+            "charged": "Shadow Ball",
+            "dps": 23.42,
+            "tdo": 559.0,
+            "avg_faints": 16,
+            "ttw": 366.1,
+            "estimator": 1.24
+          },
+          {
+            "name": "Salamence (MEGA)",
+            "types": [
+              "Dragon",
+              "Flying"
+            ],
+            "fast": "Bite",
+            "charged": "Brutal Swing",
+            "dps": 20.53,
+            "tdo": 786.0,
+            "avg_faints": 11,
+            "ttw": 377.1,
+            "estimator": 1.28
+          },
+          {
+            "name": "Venusaur (MEGA)",
+            "types": [
+              "Grass",
+              "Poison"
+            ],
+            "fast": "Vine Whip",
+            "charged": "Frenzy Plant",
+            "dps": 20.82,
+            "tdo": 715.0,
+            "avg_faints": 13,
+            "ttw": 374.8,
+            "estimator": 1.27
+          },
+          {
+            "name": "Scizor (MEGA)",
+            "types": [
+              "Bug",
+              "Steel"
+            ],
+            "fast": "Fury Cutter",
+            "charged": "X Scissor",
+            "dps": 19.8,
+            "tdo": 822.0,
+            "avg_faints": 11,
+            "ttw": 380.7,
+            "estimator": 1.29
+          },
+          {
+            "name": "Ampharos (MEGA)",
+            "types": [
+              "Electric",
+              "Dragon"
+            ],
+            "fast": "Volt Switch",
+            "charged": "Zap Cannon",
+            "dps": 19.93,
+            "tdo": 745.0,
+            "avg_faints": 12,
+            "ttw": 378.5,
+            "estimator": 1.28
+          },
+          {
+            "name": "Alakazam (MEGA)",
+            "types": [
+              "Psychic"
+            ],
+            "fast": "Psycho Cut",
+            "charged": "Shadow Ball",
+            "dps": 20.76,
+            "tdo": 622.0,
+            "avg_faints": 14,
+            "ttw": 373.3,
+            "estimator": 1.27
+          },
+          {
+            "name": "Pinsir (MEGA)",
+            "types": [
+              "Bug",
+              "Flying"
+            ],
+            "fast": "Fury Cutter",
+            "charged": "X Scissor",
+            "dps": 20.77,
+            "tdo": 617.0,
+            "avg_faints": 15,
+            "ttw": 373.2,
+            "estimator": 1.27
+          },
+          {
+            "name": "Latios (MEGA)",
+            "types": [
+              "Dragon",
+              "Psychic"
+            ],
+            "fast": "Dragon Breath",
+            "charged": "Solar Beam",
+            "dps": 17.98,
+            "tdo": 884.0,
+            "avg_faints": 10,
+            "ttw": 391.1,
+            "estimator": 1.33
+          },
+          {
+            "name": "Groudon (PRIMAL)",
+            "types": [
+              "Ground",
+              "Fire"
+            ],
+            "fast": "Mud Shot",
+            "charged": "Solar Beam",
+            "dps": 19.97,
+            "tdo": 624.0,
+            "avg_faints": 14,
+            "ttw": 375.8,
+            "estimator": 1.27
+          },
+          {
+            "name": "Dragonite (MEGA)",
+            "types": [
+              "Dragon",
+              "Flying"
+            ],
+            "fast": "Dragon Tail",
+            "charged": "Outrage +",
+            "dps": 18.47,
+            "tdo": 743.0,
+            "avg_faints": 12,
+            "ttw": 384.4,
+            "estimator": 1.3
+          },
+          {
+            "name": "Victreebel (MEGA)",
+            "types": [
+              "Grass",
+              "Poison"
+            ],
+            "fast": "Magical Leaf",
+            "charged": "Leaf Blade",
+            "dps": 20.09,
+            "tdo": 511.0,
+            "avg_faints": 18,
+            "ttw": 373.0,
+            "estimator": 1.26
+          },
+          {
+            "name": "Sharpedo (MEGA)",
+            "types": [
+              "Water",
+              "Dark"
+            ],
+            "fast": "Bite",
+            "charged": "Crunch",
+            "dps": 18.68,
+            "tdo": 607.0,
+            "avg_faints": 15,
+            "ttw": 379.6,
+            "estimator": 1.29
+          }
+        ],
+        "shadows": [
+          {
+            "name": "Shadow Zekrom",
+            "types": [
+              "Dragon",
+              "Electric"
+            ],
+            "fast": "Charge Beam",
+            "charged": "Fusion Bolt",
+            "dps": 26.16,
+            "tdo": 784.0,
+            "avg_faints": 11,
+            "ttw": 352.0,
+            "estimator": 1.19
+          },
+          {
+            "name": "Shadow Hydreigon",
+            "types": [
+              "Dark",
+              "Dragon"
+            ],
+            "fast": "Bite",
+            "charged": "Brutal Swing",
+            "dps": 24.2,
+            "tdo": 784.0,
+            "avg_faints": 11,
+            "ttw": 379.9,
+            "estimator": 1.29
+          },
+          {
+            "name": "Shadow Darkrai",
+            "types": [
+              "Dark"
+            ],
+            "fast": "Snarl",
+            "charged": "Foul Play",
+            "dps": 25.13,
+            "tdo": 700.0,
+            "avg_faints": 13,
+            "ttw": 374.2,
+            "estimator": 1.27
+          },
+          {
+            "name": "Shadow Tyranitar",
+            "types": [
+              "Rock",
+              "Dark"
+            ],
+            "fast": "Bite",
+            "charged": "Brutal Swing",
+            "dps": 24.54,
+            "tdo": 704.0,
+            "avg_faints": 13,
+            "ttw": 382.8,
+            "estimator": 1.3
+          },
+          {
+            "name": "Shadow Raikou",
+            "types": [
+              "Electric"
+            ],
+            "fast": "Thunder Shock",
+            "charged": "Wild Charge",
+            "dps": 23.19,
+            "tdo": 642.0,
+            "avg_faints": 14,
+            "ttw": 404.2,
+            "estimator": 1.37
+          },
+          {
+            "name": "Shadow Mewtwo",
+            "types": [
+              "Psychic"
+            ],
+            "fast": "Psycho Cut",
+            "charged": "Shadow Ball",
+            "dps": 21.53,
+            "tdo": 683.0,
+            "avg_faints": 13,
+            "ttw": 434.1,
+            "estimator": 1.47
+          },
+          {
+            "name": "Shadow Magnezone",
+            "types": [
+              "Electric",
+              "Steel"
+            ],
+            "fast": "Volt Switch",
+            "charged": "Wild Charge",
+            "dps": 22.01,
+            "tdo": 618.0,
+            "avg_faints": 15,
+            "ttw": 424.8,
+            "estimator": 1.44
+          },
+          {
+            "name": "Shadow Giratina (Altered)",
+            "types": [
+              "Ghost",
+              "Dragon"
+            ],
+            "fast": "Shadow Claw",
+            "charged": "Shadow Force",
+            "dps": 19.23,
+            "tdo": 895.0,
+            "avg_faints": 10,
+            "ttw": 476.1,
+            "estimator": 1.61
+          },
+          {
+            "name": "Shadow Electivire",
+            "types": [
+              "Electric"
+            ],
+            "fast": "Thunder Shock",
+            "charged": "Wild Charge",
+            "dps": 23.35,
+            "tdo": 500.0,
+            "avg_faints": 18,
+            "ttw": 409.5,
+            "estimator": 1.39
+          },
+          {
+            "name": "Shadow Regigigas",
+            "types": [
+              "Normal"
+            ],
+            "fast": "Hidden Power",
+            "charged": "Crush Grip",
+            "dps": 21.3,
+            "tdo": 645.0,
+            "avg_faints": 14,
+            "ttw": 438.5,
+            "estimator": 1.49
+          },
+          {
+            "name": "Shadow Chandelure",
+            "types": [
+              "Ghost",
+              "Fire"
+            ],
+            "fast": "Hex",
+            "charged": "Shadow Ball",
+            "dps": 23.43,
+            "tdo": 474.0,
+            "avg_faints": 19,
+            "ttw": 408.2,
+            "estimator": 1.38
+          },
+          {
+            "name": "Shadow Sceptile",
+            "types": [
+              "Grass"
+            ],
+            "fast": "Fury Cutter",
+            "charged": "Frenzy Plant",
+            "dps": 22.61,
+            "tdo": 505.0,
+            "avg_faints": 18,
+            "ttw": 422.0,
+            "estimator": 1.43
+          },
+          {
+            "name": "Shadow Salamence",
+            "types": [
+              "Dragon",
+              "Flying"
+            ],
+            "fast": "Bite",
+            "charged": "Brutal Swing",
+            "dps": 21.62,
+            "tdo": 553.0,
+            "avg_faints": 16,
+            "ttw": 432.2,
+            "estimator": 1.47
+          },
+          {
+            "name": "Shadow Zapdos",
+            "types": [
+              "Electric",
+              "Flying"
+            ],
+            "fast": "Thunder Shock",
+            "charged": "Thunderbolt",
+            "dps": 21.69,
+            "tdo": 540.0,
+            "avg_faints": 17,
+            "ttw": 430.9,
+            "estimator": 1.46
+          },
+          {
+            "name": "Shadow Greninja",
+            "types": [
+              "Water",
+              "Dark"
+            ],
+            "fast": "Feint Attack",
+            "charged": "Brutal Swing",
+            "dps": 20.85,
+            "tdo": 606.0,
+            "avg_faints": 15,
+            "ttw": 447.7,
+            "estimator": 1.52
+          },
+          {
+            "name": "Shadow Vikavolt",
+            "types": [
+              "Bug",
+              "Electric"
+            ],
+            "fast": "Bug Bite",
+            "charged": "Discharge",
+            "dps": 22.19,
+            "tdo": 488.0,
+            "avg_faints": 18,
+            "ttw": 429.7,
+            "estimator": 1.46
+          },
+          {
+            "name": "Shadow Tangrowth",
+            "types": [
+              "Grass"
+            ],
+            "fast": "Vine Whip",
+            "charged": "Power Whip",
+            "dps": 20.61,
+            "tdo": 593.0,
+            "avg_faints": 15,
+            "ttw": 452.7,
+            "estimator": 1.53
+          },
+          {
+            "name": "Shadow Weavile",
+            "types": [
+              "Dark",
+              "Ice"
+            ],
+            "fast": "Snarl",
+            "charged": "Foul Play",
+            "dps": 21.44,
+            "tdo": 522.0,
+            "avg_faints": 17,
+            "ttw": 435.9,
+            "estimator": 1.48
+          },
+          {
+            "name": "Shadow Luxray",
+            "types": [
+              "Electric"
+            ],
+            "fast": "Snarl",
+            "charged": "Wild Charge",
+            "dps": 22.03,
+            "tdo": 477.0,
+            "avg_faints": 19,
+            "ttw": 432.6,
+            "estimator": 1.47
+          },
+          {
+            "name": "Shadow Absol",
+            "types": [
+              "Dark"
+            ],
+            "fast": "Snarl",
+            "charged": "Brutal Swing",
+            "dps": 23.05,
+            "tdo": 411.0,
+            "avg_faints": 22,
+            "ttw": 414.5,
+            "estimator": 1.41
+          },
+          {
+            "name": "Shadow Muk (Alola)",
+            "types": [
+              "Poison",
+              "Dark"
+            ],
+            "fast": "Snarl",
+            "charged": "Brutal Swing",
+            "dps": 19.74,
+            "tdo": 615.0,
+            "avg_faints": 15,
+            "ttw": 471.9,
+            "estimator": 1.6
+          },
+          {
+            "name": "Shadow Golisopod",
+            "types": [
+              "Bug",
+              "Water"
+            ],
+            "fast": "Fury Cutter",
+            "charged": "X Scissor",
+            "dps": 18.96,
+            "tdo": 692.0,
+            "avg_faints": 13,
+            "ttw": 490.7,
+            "estimator": 1.66
+          },
+          {
+            "name": "Shadow Chesnaught",
+            "types": [
+              "Grass",
+              "Fighting"
+            ],
+            "fast": "Vine Whip",
+            "charged": "Frenzy Plant",
+            "dps": 20.71,
+            "tdo": 509.0,
+            "avg_faints": 18,
+            "ttw": 458.5,
+            "estimator": 1.55
+          },
+          {
+            "name": "Shadow Exeggutor",
+            "types": [
+              "Grass",
+              "Psychic"
+            ],
+            "fast": "Bullet Seed",
+            "charged": "Solar Beam",
+            "dps": 19.59,
+            "tdo": 594.0,
+            "avg_faints": 15,
+            "ttw": 475.4,
+            "estimator": 1.61
+          },
+          {
+            "name": "Shadow Venusaur",
+            "types": [
+              "Grass",
+              "Poison"
+            ],
+            "fast": "Vine Whip",
+            "charged": "Frenzy Plant",
+            "dps": 20.77,
+            "tdo": 489.0,
+            "avg_faints": 18,
+            "ttw": 457.4,
+            "estimator": 1.55
+          },
+          {
+            "name": "Shadow Scizor",
+            "types": [
+              "Bug",
+              "Steel"
+            ],
+            "fast": "Fury Cutter",
+            "charged": "X Scissor",
+            "dps": 19.97,
+            "tdo": 542.0,
+            "avg_faints": 17,
+            "ttw": 466.6,
+            "estimator": 1.58
+          },
+          {
+            "name": "Shadow Gengar",
+            "types": [
+              "Ghost",
+              "Poison"
+            ],
+            "fast": "Lick",
+            "charged": "Shadow Ball",
+            "dps": 22.76,
+            "tdo": 357.0,
+            "avg_faints": 25,
+            "ttw": 427.4,
+            "estimator": 1.45
+          },
+          {
+            "name": "Shadow Torterra",
+            "types": [
+              "Grass",
+              "Ground"
+            ],
+            "fast": "Razor Leaf",
+            "charged": "Frenzy Plant",
+            "dps": 20.36,
+            "tdo": 493.0,
+            "avg_faints": 18,
+            "ttw": 466.0,
+            "estimator": 1.58
+          },
+          {
+            "name": "Shadow Tornadus (Incarnate)",
+            "types": [
+              "Flying"
+            ],
+            "fast": "Bite",
+            "charged": "Grass Knot",
+            "dps": 20.83,
+            "tdo": 444.0,
+            "avg_faints": 20,
+            "ttw": 456.0,
+            "estimator": 1.55
+          },
+          {
+            "name": "Shadow Escavalier",
+            "types": [
+              "Bug",
+              "Steel"
+            ],
+            "fast": "Bug Bite",
+            "charged": "Megahorn",
+            "dps": 19.37,
+            "tdo": 546.0,
+            "avg_faints": 16,
+            "ttw": 480.7,
+            "estimator": 1.63
+          }
+        ],
+        "regulars": [
+          {
+            "name": "Necrozma (Dawn Wings)",
+            "types": [
+              "Psychic",
+              "Ghost"
+            ],
+            "fast": "Shadow Claw",
+            "charged": "Moongeist Beam",
+            "dps": 26.94,
+            "tdo": 1202.0,
+            "avg_faints": 7,
+            "ttw": 342.0,
+            "estimator": 1.16
+          },
+          {
+            "name": "Lunala",
+            "types": [
+              "Psychic",
+              "Ghost"
+            ],
+            "fast": "Shadow Claw",
+            "charged": "Shadow Ball",
+            "dps": 20.98,
+            "tdo": 1091.0,
+            "avg_faints": 8,
+            "ttw": 437.0,
+            "estimator": 1.48
+          },
+          {
+            "name": "Regieleki",
+            "types": [
+              "Electric"
+            ],
+            "fast": "Lock On",
+            "charged": "Thunder Cage",
+            "dps": 25.75,
+            "tdo": 544.0,
+            "avg_faints": 17,
+            "ttw": 365.5,
+            "estimator": 1.24
+          },
+          {
+            "name": "Kyurem (Black)",
+            "types": [
+              "Dragon",
+              "Ice"
+            ],
+            "fast": "Shadow Claw",
+            "charged": "Fusion Bolt",
+            "dps": 21.87,
+            "tdo": 852.0,
+            "avg_faints": 11,
+            "ttw": 419.5,
+            "estimator": 1.42
+          },
+          {
+            "name": "Kartana",
+            "types": [
+              "Grass",
+              "Steel"
+            ],
+            "fast": "Fury Cutter",
+            "charged": "Leaf Blade",
+            "dps": 23.85,
+            "tdo": 643.0,
+            "avg_faints": 14,
+            "ttw": 393.4,
+            "estimator": 1.33
+          },
+          {
+            "name": "Kingambit",
+            "types": [
+              "Dark",
+              "Steel"
+            ],
+            "fast": "Snarl",
+            "charged": "Kowtow Cleave",
+            "dps": 21.25,
+            "tdo": 907.0,
+            "avg_faints": 10,
+            "ttw": 431.4,
+            "estimator": 1.46
+          },
+          {
+            "name": "Zeraora",
+            "types": [
+              "Electric"
+            ],
+            "fast": "Volt Switch",
+            "charged": "Plasma Fists",
+            "dps": 23.16,
+            "tdo": 700.0,
+            "avg_faints": 13,
+            "ttw": 404.5,
+            "estimator": 1.37
+          },
+          {
+            "name": "Zekrom",
+            "types": [
+              "Dragon",
+              "Electric"
+            ],
+            "fast": "Charge Beam",
+            "charged": "Fusion Bolt",
+            "dps": 21.39,
+            "tdo": 803.0,
+            "avg_faints": 11,
+            "ttw": 428.8,
+            "estimator": 1.45
+          },
+          {
+            "name": "Zarude",
+            "types": [
+              "Dark",
+              "Grass"
+            ],
+            "fast": "Vine Whip",
+            "charged": "Power Whip",
+            "dps": 20.1,
+            "tdo": 964.0,
+            "avg_faints": 9,
+            "ttw": 455.8,
+            "estimator": 1.55
+          },
+          {
+            "name": "Hydreigon",
+            "types": [
+              "Dark",
+              "Dragon"
+            ],
+            "fast": "Bite",
+            "charged": "Brutal Swing",
+            "dps": 20.72,
+            "tdo": 832.0,
+            "avg_faints": 11,
+            "ttw": 442.3,
+            "estimator": 1.5
+          },
+          {
+            "name": "Darkrai",
+            "types": [
+              "Dark"
+            ],
+            "fast": "Snarl",
+            "charged": "Foul Play",
+            "dps": 21.48,
+            "tdo": 701.0,
+            "avg_faints": 13,
+            "ttw": 434.9,
+            "estimator": 1.47
+          },
+          {
+            "name": "Xurkitree",
+            "types": [
+              "Electric"
+            ],
+            "fast": "Thunder Shock",
+            "charged": "Power Whip",
+            "dps": 23.21,
+            "tdo": 552.0,
+            "avg_faints": 16,
+            "ttw": 403.8,
+            "estimator": 1.37
+          },
+          {
+            "name": "Thundurus (Therian)",
+            "types": [
+              "Electric",
+              "Flying"
+            ],
+            "fast": "Volt Switch",
+            "charged": "Wildbolt Storm",
+            "dps": 22.65,
+            "tdo": 566.0,
+            "avg_faints": 16,
+            "ttw": 413.4,
+            "estimator": 1.4
+          },
+          {
+            "name": "Shaymin (Sky)",
+            "types": [
+              "Grass",
+              "Flying"
+            ],
+            "fast": "Magical Leaf",
+            "charged": "Grass Knot",
+            "dps": 21.3,
+            "tdo": 654.0,
+            "avg_faints": 14,
+            "ttw": 438.5,
+            "estimator": 1.49
+          },
+          {
+            "name": "Giratina (Origin)",
+            "types": [
+              "Ghost",
+              "Dragon"
+            ],
+            "fast": "Shadow Claw",
+            "charged": "Shadow Force",
+            "dps": 19.14,
+            "tdo": 891.0,
+            "avg_faints": 10,
+            "ttw": 478.2,
+            "estimator": 1.62
+          },
+          {
+            "name": "Eternatus",
+            "types": [
+              "Poison",
+              "Dragon"
+            ],
+            "fast": "Poison Jab",
+            "charged": "Dynamax Cannon",
+            "dps": 19.8,
+            "tdo": 748.0,
+            "avg_faints": 12,
+            "ttw": 470.5,
+            "estimator": 1.59
+          },
+          {
+            "name": "Gholdengo",
+            "types": [
+              "Steel",
+              "Ghost"
+            ],
+            "fast": "Hex",
+            "charged": "Shadow Ball",
+            "dps": 19.1,
+            "tdo": 781.0,
+            "avg_faints": 12,
+            "ttw": 487.1,
+            "estimator": 1.65
+          },
+          {
+            "name": "Rillaboom",
+            "types": [
+              "Grass"
+            ],
+            "fast": "Razor Leaf",
+            "charged": "Frenzy Plant",
+            "dps": 20.01,
+            "tdo": 644.0,
+            "avg_faints": 14,
+            "ttw": 465.8,
+            "estimator": 1.58
+          },
+          {
+            "name": "Hoopa (Unbound)",
+            "types": [
+              "Psychic",
+              "Dark"
+            ],
+            "fast": "Astonish",
+            "charged": "Shadow Ball",
+            "dps": 19.05,
+            "tdo": 687.0,
+            "avg_faints": 13,
+            "ttw": 488.5,
+            "estimator": 1.66
+          },
+          {
+            "name": "Dragapult",
+            "types": [
+              "Dragon",
+              "Ghost"
+            ],
+            "fast": "Astonish",
+            "charged": "Shadow Ball",
+            "dps": 19.59,
+            "tdo": 622.0,
+            "avg_faints": 14,
+            "ttw": 475.4,
+            "estimator": 1.61
+          },
+          {
+            "name": "Hoopa",
+            "types": [
+              "Psychic",
+              "Ghost"
+            ],
+            "fast": "Astonish",
+            "charged": "Shadow Ball",
+            "dps": 19.17,
+            "tdo": 653.0,
+            "avg_faints": 14,
+            "ttw": 485.5,
+            "estimator": 1.65
+          },
+          {
+            "name": "Tyranitar",
+            "types": [
+              "Rock",
+              "Dark"
+            ],
+            "fast": "Bite",
+            "charged": "Brutal Swing",
+            "dps": 19.52,
+            "tdo": 616.0,
+            "avg_faints": 15,
+            "ttw": 477.2,
+            "estimator": 1.62
+          },
+          {
+            "name": "Raikou",
+            "types": [
+              "Electric"
+            ],
+            "fast": "Thunder Shock",
+            "charged": "Wild Charge",
+            "dps": 19.15,
+            "tdo": 618.0,
+            "avg_faints": 15,
+            "ttw": 485.9,
+            "estimator": 1.65
+          },
+          {
+            "name": "Yveltal",
+            "types": [
+              "Dark",
+              "Flying"
+            ],
+            "fast": "Snarl",
+            "charged": "Dark Pulse",
+            "dps": 17.97,
+            "tdo": 748.0,
+            "avg_faints": 12,
+            "ttw": 516.9,
+            "estimator": 1.75
+          },
+          {
+            "name": "Urshifu (Single Strike)",
+            "types": [
+              "Fighting",
+              "Dark"
+            ],
+            "fast": "Sucker Punch",
+            "charged": "Payback",
+            "dps": 18.61,
+            "tdo": 650.0,
+            "avg_faints": 14,
+            "ttw": 499.6,
+            "estimator": 1.69
+          },
+          {
+            "name": "Volcarona",
+            "types": [
+              "Bug",
+              "Fire"
+            ],
+            "fast": "Bug Bite",
+            "charged": "Bug Buzz",
+            "dps": 19.53,
+            "tdo": 554.0,
+            "avg_faints": 16,
+            "ttw": 476.9,
+            "estimator": 1.62
+          },
+          {
+            "name": "Guzzlord",
+            "types": [
+              "Dark",
+              "Dragon"
+            ],
+            "fast": "Snarl",
+            "charged": "Brutal Swing",
+            "dps": 17.25,
+            "tdo": 798.0,
+            "avg_faints": 11,
+            "ttw": 529.6,
+            "estimator": 1.8
+          },
+          {
+            "name": "Blacephalon",
+            "types": [
+              "Fire",
+              "Ghost"
+            ],
+            "fast": "Astonish",
+            "charged": "Shadow Ball",
+            "dps": 21.44,
+            "tdo": 413.0,
+            "avg_faints": 22,
+            "ttw": 443.9,
+            "estimator": 1.5
+          },
+          {
+            "name": "Magnezone",
+            "types": [
+              "Electric",
+              "Steel"
+            ],
+            "fast": "Volt Switch",
+            "charged": "Wild Charge",
+            "dps": 18.65,
+            "tdo": 622.0,
+            "avg_faints": 14,
+            "ttw": 498.6,
+            "estimator": 1.69
+          },
+          {
+            "name": "Meowscarada",
+            "types": [
+              "Grass",
+              "Dark"
+            ],
+            "fast": "Leafage",
+            "charged": "Frenzy Plant",
+            "dps": 19.19,
+            "tdo": 564.0,
+            "avg_faints": 16,
+            "ttw": 484.9,
+            "estimator": 1.64
           }
         ]
       }
