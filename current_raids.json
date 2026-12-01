@@ -1,14 +1,13 @@
 {
   "bosses": [
     {
-      "name": "Beedrill (MEGA)",
-      "tier": "Mega",
+      "name": "Clefable",
+      "tier": "T3",
       "types": [
-        "Bug",
-        "Poison"
+        "Fairy"
       ],
-      "cp20": 1054,
-      "cp25": 1318
+      "cp20": 1392,
+      "cp25": 1740
     },
     {
       "name": "Deoxys (Attack)",
@@ -57,32 +56,42 @@
       "cp25": 486
     },
     {
-      "name": "Espeon",
+      "name": "Drampa",
       "tier": "T3",
+      "types": [
+        "Normal",
+        "Dragon"
+      ],
+      "cp20": 1665,
+      "cp25": 2081
+    },
+    {
+      "name": "Frillish",
+      "tier": "T1",
+      "types": [
+        "Water",
+        "Ghost"
+      ],
+      "cp20": 718,
+      "cp25": 898
+    },
+    {
+      "name": "Gothita",
+      "tier": "T1",
       "types": [
         "Psychic"
       ],
-      "cp20": 1811,
-      "cp25": 2264
+      "cp20": 543,
+      "cp25": 679
     },
     {
-      "name": "Houndoom (MEGA)",
-      "tier": "Mega",
+      "name": "Komala",
+      "tier": "T1",
       "types": [
-        "Dark",
-        "Fire"
+        "Normal"
       ],
-      "cp20": 1505,
-      "cp25": 1882
-    },
-    {
-      "name": "Manectric (MEGA)",
-      "tier": "Mega",
-      "types": [
-        "Electric"
-      ],
-      "cp20": 1337,
-      "cp25": 1671
+      "cp20": 1475,
+      "cp25": 1844
     },
     {
       "name": "Metagross (MEGA)",
@@ -95,13 +104,22 @@
       "cp25": 2708
     },
     {
-      "name": "Pikachu",
+      "name": "Munna",
       "tier": "T1",
       "types": [
-        "Electric"
+        "Psychic"
       ],
-      "cp20": 536,
-      "cp25": 669
+      "cp20": 654,
+      "cp25": 818
+    },
+    {
+      "name": "Pyukumuku",
+      "tier": "T3",
+      "types": [
+        "Water"
+      ],
+      "cp20": 784,
+      "cp25": 980
     },
     {
       "name": "Regidrago",
@@ -111,16 +129,6 @@
       ],
       "cp20": 1699,
       "cp25": 2123
-    },
-    {
-      "name": "Sableye (MEGA)",
-      "tier": "Mega",
-      "types": [
-        "Dark",
-        "Ghost"
-      ],
-      "cp20": 843,
-      "cp25": 1054
     },
     {
       "name": "Sandygast",
@@ -227,13 +235,23 @@
       "cp25": 1817
     },
     {
-      "name": "Umbreon",
+      "name": "Staryu",
+      "tier": "T1",
+      "types": [
+        "Water"
+      ],
+      "cp20": 661,
+      "cp25": 826
+    },
+    {
+      "name": "Wyrdeer",
       "tier": "T3",
       "types": [
-        "Dark"
+        "Normal",
+        "Psychic"
       ],
-      "cp20": 1221,
-      "cp25": 1526
+      "cp20": 1561,
+      "cp25": 1951
     }
   ]
 }
