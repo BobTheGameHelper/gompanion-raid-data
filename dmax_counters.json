@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-01T11:27:52.456178Z",
+  "generated_at": "2026-12-02T04:03:19.831244Z",
   "bosses": {
     "Bulbasaur": {
       "types": [
@@ -89,10 +89,10 @@
             "survivalRate": 100.0
           },
           {
-            "name": "Hatterene",
+            "name": "Gallade",
             "types": [
               "Psychic",
-              "Fairy"
+              "Fighting"
             ],
             "fast": "Psycho Cut",
             "charged": "Psychic",
@@ -105,10 +105,10 @@
             "survivalRate": 100.0
           },
           {
-            "name": "Gallade",
+            "name": "Hatterene",
             "types": [
               "Psychic",
-              "Fighting"
+              "Fairy"
             ],
             "fast": "Psycho Cut",
             "charged": "Psychic",
@@ -452,7 +452,7 @@
             "types": [
               "Fire"
             ],
-            "fast": "Fire Spin",
+            "fast": "Fire Fang",
             "charged": "Overheat",
             "maxMove": "Max Flare",
             "role": "attacker",
@@ -673,10 +673,10 @@
             "survivalRate": 100.0
           },
           {
-            "name": "Gallade",
+            "name": "Hatterene",
             "types": [
               "Psychic",
-              "Fighting"
+              "Fairy"
             ],
             "fast": "Psycho Cut",
             "charged": "Psychic",
@@ -689,10 +689,10 @@
             "survivalRate": 100.0
           },
           {
-            "name": "Hatterene",
+            "name": "Gallade",
             "types": [
               "Psychic",
-              "Fairy"
+              "Fighting"
             ],
             "fast": "Psycho Cut",
             "charged": "Psychic",
@@ -1181,12 +1181,12 @@
               "Rock"
             ],
             "fast": "Lock On",
-            "charged": "Stone Edge",
+            "charged": "Meteor Beam",
             "maxMove": "Max Guard",
             "role": "tank",
-            "dps": 105.3,
-            "tdo": 2126.0,
-            "ttw": 20.2,
+            "dps": 121.6,
+            "tdo": 2338.0,
+            "ttw": 19.2,
             "faints": 0,
             "survivalRate": 100.0
           },
@@ -1413,12 +1413,12 @@
               "Rock"
             ],
             "fast": "Lock On",
-            "charged": "Stone Edge",
+            "charged": "Meteor Beam",
             "maxMove": "Max Guard",
             "role": "tank",
-            "dps": 122.5,
-            "tdo": 2115.0,
-            "ttw": 17.3,
+            "dps": 144.0,
+            "tdo": 2327.0,
+            "ttw": 16.2,
             "faints": 0,
             "survivalRate": 100.0
           },
@@ -1616,10 +1616,10 @@
               ],
               "role": "tank",
               "fast": "Lock On",
-              "charged": "Stone Edge",
+              "charged": "Meteor Beam",
               "maxMove": "Max Guard",
-              "dps": 105.3,
-              "tdo": 2126.0
+              "dps": 121.6,
+              "tdo": 2338.0
             },
             "slot3": {
               "name": "Blissey",
@@ -1657,10 +1657,10 @@
               ],
               "role": "tank",
               "fast": "Lock On",
-              "charged": "Stone Edge",
+              "charged": "Meteor Beam",
               "maxMove": "Max Guard",
-              "dps": 122.5,
-              "tdo": 2115.0
+              "dps": 144.0,
+              "tdo": 2327.0
             },
             "slot3": {
               "name": "Blissey",
@@ -1732,12 +1732,12 @@
               "Rock"
             ],
             "fast": "Lock On",
-            "charged": "Stone Edge",
+            "charged": "Meteor Beam",
             "maxMove": "Max Guard",
             "role": "tank",
-            "dps": 112.6,
-            "tdo": 2257.0,
-            "ttw": 20.0,
+            "dps": 130.0,
+            "tdo": 2481.0,
+            "ttw": 19.1,
             "faints": 0,
             "survivalRate": 100.0
           },
@@ -1964,12 +1964,12 @@
               "Rock"
             ],
             "fast": "Lock On",
-            "charged": "Stone Edge",
+            "charged": "Meteor Beam",
             "maxMove": "Max Guard",
             "role": "tank",
-            "dps": 131.1,
-            "tdo": 2246.0,
-            "ttw": 17.1,
+            "dps": 154.2,
+            "tdo": 2470.0,
+            "ttw": 16.0,
             "faints": 0,
             "survivalRate": 100.0
           },
@@ -2166,10 +2166,10 @@
               ],
               "role": "tank",
               "fast": "Lock On",
-              "charged": "Stone Edge",
+              "charged": "Meteor Beam",
               "maxMove": "Max Guard",
-              "dps": 112.6,
-              "tdo": 2257.0
+              "dps": 130.0,
+              "tdo": 2481.0
             },
             "slot3": {
               "name": "Blissey",
@@ -2207,10 +2207,10 @@
               ],
               "role": "tank",
               "fast": "Lock On",
-              "charged": "Stone Edge",
+              "charged": "Meteor Beam",
               "maxMove": "Max Guard",
-              "dps": 131.1,
-              "tdo": 2246.0
+              "dps": 154.2,
+              "tdo": 2470.0
             },
             "slot3": {
               "name": "Blissey",
@@ -11331,14 +11331,14 @@
               "Rock"
             ],
             "fast": "Rock Throw",
-            "charged": "Stone Edge",
+            "charged": "Meteor Beam",
             "maxMove": "Max Rockfall",
             "role": "attacker",
-            "dps": 37.3,
-            "tdo": 8194.0,
-            "ttw": 241.7,
+            "dps": 39.6,
+            "tdo": 8572.0,
+            "ttw": 226.5,
             "faints": 2,
-            "survivalRate": 74.0
+            "survivalRate": 82.0
           },
           {
             "name": "Regice",
@@ -11559,20 +11559,19 @@
             "survivalRate": 100.0
           },
           {
-            "name": "Dialga",
+            "name": "Regirock",
             "types": [
-              "Steel",
-              "Dragon"
+              "Rock"
             ],
-            "fast": "Metal Claw",
-            "charged": "Iron Head",
-            "maxMove": "Max Steelspike",
+            "fast": "Rock Throw",
+            "charged": "Meteor Beam",
+            "maxMove": "Max Rockfall",
             "role": "attacker",
-            "dps": 33.4,
-            "tdo": 8783.0,
-            "ttw": 263.5,
+            "dps": 34.2,
+            "tdo": 8824.0,
+            "ttw": 257.7,
             "faints": 1,
-            "survivalRate": 96.0
+            "survivalRate": 98.0
           },
           {
             "name": "Regice",
@@ -11605,17 +11604,18 @@
             "survivalRate": 60.0
           },
           {
-            "name": "Regirock",
+            "name": "Dialga",
             "types": [
-              "Rock"
+              "Steel",
+              "Dragon"
             ],
-            "fast": "Rock Throw",
-            "charged": "Stone Edge",
-            "maxMove": "Max Rockfall",
+            "fast": "Metal Claw",
+            "charged": "Iron Head",
+            "maxMove": "Max Steelspike",
             "role": "attacker",
-            "dps": 31.2,
-            "tdo": 8800.0,
-            "ttw": 284.6,
+            "dps": 33.4,
+            "tdo": 8783.0,
+            "ttw": 263.5,
             "faints": 1,
             "survivalRate": 96.0
           },
@@ -11885,14 +11885,14 @@
               "Rock"
             ],
             "fast": "Rock Throw",
-            "charged": "Stone Edge",
+            "charged": "Meteor Beam",
             "maxMove": "Max Rockfall",
             "role": "attacker",
-            "dps": 39.8,
-            "tdo": 8741.0,
-            "ttw": 224.7,
+            "dps": 42.3,
+            "tdo": 8735.0,
+            "ttw": 209.4,
             "faints": 1,
-            "survivalRate": 84.0
+            "survivalRate": 92.0
           },
           {
             "name": "Registeel",
@@ -12022,19 +12022,19 @@
             "survivalRate": 16.0
           },
           {
-            "name": "Registeel",
+            "name": "Regirock",
             "types": [
-              "Steel"
+              "Rock"
             ],
-            "fast": "Metal Claw",
-            "charged": "Flash Cannon",
-            "maxMove": "Max Steelspike / Max Guard",
+            "fast": "Lock On",
+            "charged": "Meteor Beam",
+            "maxMove": "Max Guard",
             "role": "tank",
-            "dps": 26.4,
-            "tdo": 15501.0,
-            "ttw": 680.4,
+            "dps": 36.0,
+            "tdo": 16218.0,
+            "ttw": 484.3,
             "faints": 2,
-            "survivalRate": 46.0
+            "survivalRate": 60.0
           },
           {
             "name": "Blissey",
@@ -12114,34 +12114,35 @@
             "survivalRate": 0.0
           },
           {
-            "name": "Regirock",
+            "name": "Dialga",
             "types": [
-              "Rock"
+              "Steel",
+              "Dragon"
             ],
-            "fast": "Rock Throw",
-            "charged": "Stone Edge",
-            "maxMove": "Max Rockfall",
+            "fast": "Metal Claw",
+            "charged": "Iron Head",
+            "maxMove": "Max Steelspike",
             "role": "attacker",
-            "dps": 27.4,
-            "tdo": 10673.0,
-            "ttw": 683.0,
+            "dps": 27.1,
+            "tdo": 9928.0,
+            "ttw": 691.5,
             "faints": 3,
             "survivalRate": 0.0
           },
           {
-            "name": "Regice",
+            "name": "Registeel",
             "types": [
-              "Ice"
+              "Steel"
             ],
-            "fast": "Lock On",
-            "charged": "Thunder",
-            "maxMove": "Max Guard",
+            "fast": "Metal Claw",
+            "charged": "Flash Cannon",
+            "maxMove": "Max Steelspike / Max Guard",
             "role": "tank",
-            "dps": 23.6,
-            "tdo": 13734.0,
-            "ttw": 769.0,
-            "faints": 3,
-            "survivalRate": 28.0
+            "dps": 26.4,
+            "tdo": 15501.0,
+            "ttw": 680.4,
+            "faints": 2,
+            "survivalRate": 46.0
           },
           {
             "name": "Chansey",
@@ -12155,22 +12156,6 @@
             "dps": 11.3,
             "tdo": 4441.0,
             "ttw": 1591.3,
-            "faints": 3,
-            "survivalRate": 0.0
-          },
-          {
-            "name": "Dialga",
-            "types": [
-              "Steel",
-              "Dragon"
-            ],
-            "fast": "Metal Claw",
-            "charged": "Iron Head",
-            "maxMove": "Max Steelspike",
-            "role": "attacker",
-            "dps": 27.1,
-            "tdo": 9928.0,
-            "ttw": 691.5,
             "faints": 3,
             "survivalRate": 0.0
           },
@@ -12201,6 +12186,21 @@
             "dps": 19.1,
             "tdo": 8543.0,
             "ttw": 963.2,
+            "faints": 3,
+            "survivalRate": 0.0
+          },
+          {
+            "name": "Raikou",
+            "types": [
+              "Electric"
+            ],
+            "fast": "Thunder Shock",
+            "charged": "Wild Charge",
+            "maxMove": "Max Lightning",
+            "role": "attacker",
+            "dps": 25.1,
+            "tdo": 8433.0,
+            "ttw": 743.4,
             "faints": 3,
             "survivalRate": 0.0
           }
@@ -12265,16 +12265,16 @@
               "tdo": 16974.0
             },
             "slot2": {
-              "name": "Registeel",
+              "name": "Regirock",
               "types": [
-                "Steel"
+                "Rock"
               ],
               "role": "tank",
-              "fast": "Metal Claw",
-              "charged": "Flash Cannon",
-              "maxMove": "Max Steelspike / Max Guard",
-              "dps": 26.4,
-              "tdo": 15501.0
+              "fast": "Lock On",
+              "charged": "Meteor Beam",
+              "maxMove": "Max Guard",
+              "dps": 36.0,
+              "tdo": 16218.0
             },
             "slot3": {
               "name": "Blissey",
@@ -12325,14 +12325,14 @@
               "Rock"
             ],
             "fast": "Rock Throw",
-            "charged": "Stone Edge",
+            "charged": "Meteor Beam",
             "maxMove": "Max Rockfall",
             "role": "attacker",
-            "dps": 28.1,
-            "tdo": 6623.0,
-            "ttw": 330.4,
+            "dps": 31.0,
+            "tdo": 7041.0,
+            "ttw": 299.8,
             "faints": 2,
-            "survivalRate": 42.0
+            "survivalRate": 48.0
           },
           {
             "name": "Gigalith",
@@ -12572,14 +12572,14 @@
               "Rock"
             ],
             "fast": "Rock Throw",
-            "charged": "Stone Edge",
+            "charged": "Meteor Beam",
             "maxMove": "Max Rockfall",
             "role": "attacker",
-            "dps": 23.2,
-            "tdo": 7867.0,
-            "ttw": 385.6,
+            "dps": 26.1,
+            "tdo": 8122.0,
+            "ttw": 341.7,
             "faints": 2,
-            "survivalRate": 50.0
+            "survivalRate": 72.0
           },
           {
             "name": "Zamazenta (Crowned Shield)",
@@ -12892,14 +12892,14 @@
               "Rock"
             ],
             "fast": "Rock Throw",
-            "charged": "Stone Edge",
+            "charged": "Meteor Beam",
             "maxMove": "Max Rockfall",
             "role": "attacker",
-            "dps": 30.8,
-            "tdo": 7350.0,
-            "ttw": 297.1,
+            "dps": 32.7,
+            "tdo": 7845.0,
+            "ttw": 279.8,
             "faints": 2,
-            "survivalRate": 52.0
+            "survivalRate": 58.0
           },
           {
             "name": "Zamazenta (Crowned Shield)",
@@ -13140,12 +13140,12 @@
               "Rock"
             ],
             "fast": "Lock On",
-            "charged": "Stone Edge",
+            "charged": "Meteor Beam",
             "maxMove": "Max Guard",
             "role": "tank",
-            "dps": 33.9,
-            "tdo": 8873.0,
-            "ttw": 261.8,
+            "dps": 40.4,
+            "tdo": 8822.0,
+            "ttw": 218.2,
             "faints": 0,
             "survivalRate": 100.0
           },
@@ -13386,10 +13386,10 @@
               ],
               "role": "tank",
               "fast": "Lock On",
-              "charged": "Stone Edge",
+              "charged": "Meteor Beam",
               "maxMove": "Max Guard",
-              "dps": 33.9,
-              "tdo": 8873.0
+              "dps": 40.4,
+              "tdo": 8822.0
             },
             "slot3": {
               "name": "Blissey",
@@ -13450,35 +13450,34 @@
             "survivalRate": 76.0
           },
           {
-            "name": "Omastar",
-            "types": [
-              "Rock",
-              "Water"
-            ],
-            "fast": "Rock Throw",
-            "charged": "Rock Slide",
-            "maxMove": "Max Rockfall",
-            "role": "attacker",
-            "dps": 50.8,
-            "tdo": 8283.0,
-            "ttw": 178.5,
-            "faints": 2,
-            "survivalRate": 68.0
-          },
-          {
             "name": "Regirock",
             "types": [
               "Rock"
             ],
-            "fast": "Lock On",
-            "charged": "Stone Edge",
-            "maxMove": "Max Guard",
+            "fast": "Rock Throw",
+            "charged": "Meteor Beam",
+            "maxMove": "Max Rockfall",
+            "role": "attacker",
+            "dps": 52.5,
+            "tdo": 8854.0,
+            "ttw": 172.0,
+            "faints": 1,
+            "survivalRate": 92.0
+          },
+          {
+            "name": "Blastoise",
+            "types": [
+              "Water"
+            ],
+            "fast": "Water Gun",
+            "charged": "Hydro Cannon",
+            "maxMove": "G-Max Cannonade / Max Guard",
             "role": "tank",
-            "dps": 50.1,
-            "tdo": 8834.0,
-            "ttw": 176.5,
-            "faints": 0,
-            "survivalRate": 100.0
+            "dps": 46.4,
+            "tdo": 9093.0,
+            "ttw": 198.3,
+            "faints": 1,
+            "survivalRate": 94.0
           },
           {
             "name": "Blissey",
@@ -13494,6 +13493,22 @@
             "ttw": 215.2,
             "faints": 2,
             "survivalRate": 64.0
+          },
+          {
+            "name": "Omastar",
+            "types": [
+              "Rock",
+              "Water"
+            ],
+            "fast": "Rock Throw",
+            "charged": "Rock Slide",
+            "maxMove": "Max Rockfall",
+            "role": "attacker",
+            "dps": 50.8,
+            "tdo": 8283.0,
+            "ttw": 178.5,
+            "faints": 2,
+            "survivalRate": 68.0
           },
           {
             "name": "Suicune",
@@ -13556,34 +13571,20 @@
             "survivalRate": 40.0
           },
           {
-            "name": "Melmetal",
+            "name": "Zamazenta (Crowned Shield)",
             "types": [
+              "Fighting",
               "Steel"
             ],
-            "fast": "Thunder Shock",
-            "charged": "Thunderbolt",
-            "maxMove": "Max Lightning",
-            "role": "attacker",
-            "dps": 34.4,
-            "tdo": 5294.0,
-            "ttw": 271.1,
-            "faints": 2,
-            "survivalRate": 40.0
-          },
-          {
-            "name": "Blastoise",
-            "types": [
-              "Water"
-            ],
-            "fast": "Water Gun",
-            "charged": "Hydro Cannon",
-            "maxMove": "G-Max Cannonade / Max Guard",
+            "fast": "Metal Claw",
+            "charged": "Behemoth Bash",
+            "maxMove": "Max Guard",
             "role": "tank",
-            "dps": 46.4,
-            "tdo": 9093.0,
-            "ttw": 198.3,
-            "faints": 1,
-            "survivalRate": 94.0
+            "dps": 48.6,
+            "tdo": 7906.0,
+            "ttw": 191.2,
+            "faints": 2,
+            "survivalRate": 60.0
           },
           {
             "name": "Chansey",
@@ -13599,6 +13600,21 @@
             "ttw": 242.6,
             "faints": 2,
             "survivalRate": 38.0
+          },
+          {
+            "name": "Melmetal",
+            "types": [
+              "Steel"
+            ],
+            "fast": "Thunder Shock",
+            "charged": "Thunderbolt",
+            "maxMove": "Max Lightning",
+            "role": "attacker",
+            "dps": 34.4,
+            "tdo": 5294.0,
+            "ttw": 271.1,
+            "faints": 2,
+            "survivalRate": 40.0
           },
           {
             "name": "Blastoise (G-Max)",
@@ -13630,22 +13646,6 @@
             "ttw": 236.7,
             "faints": 2,
             "survivalRate": 30.0
-          },
-          {
-            "name": "Zapdos",
-            "types": [
-              "Electric",
-              "Flying"
-            ],
-            "fast": "Thunder Shock",
-            "charged": "Zap Cannon",
-            "maxMove": "Max Lightning",
-            "role": "attacker",
-            "dps": 48.1,
-            "tdo": 6563.0,
-            "ttw": 211.2,
-            "faints": 3,
-            "survivalRate": 22.0
           }
         ],
         "dodging": [
@@ -13681,33 +13681,32 @@
             "survivalRate": 96.0
           },
           {
-            "name": "Omastar",
-            "types": [
-              "Rock",
-              "Water"
-            ],
-            "fast": "Rock Throw",
-            "charged": "Rock Blast",
-            "maxMove": "Max Rockfall",
-            "role": "attacker",
-            "dps": 44.1,
-            "tdo": 8862.0,
-            "ttw": 200.8,
-            "faints": 2,
-            "survivalRate": 98.0
-          },
-          {
             "name": "Regirock",
             "types": [
               "Rock"
             ],
-            "fast": "Lock On",
-            "charged": "Stone Edge",
-            "maxMove": "Max Guard",
+            "fast": "Rock Throw",
+            "charged": "Meteor Beam",
+            "maxMove": "Max Rockfall",
+            "role": "attacker",
+            "dps": 46.2,
+            "tdo": 8881.0,
+            "ttw": 192.1,
+            "faints": 1,
+            "survivalRate": 100.0
+          },
+          {
+            "name": "Blastoise",
+            "types": [
+              "Water"
+            ],
+            "fast": "Water Gun",
+            "charged": "Hydro Cannon",
+            "maxMove": "G-Max Cannonade / Max Guard",
             "role": "tank",
-            "dps": 51.3,
-            "tdo": 8899.0,
-            "ttw": 173.6,
+            "dps": 42.8,
+            "tdo": 8866.0,
+            "ttw": 207.3,
             "faints": 0,
             "survivalRate": 100.0
           },
@@ -13725,6 +13724,22 @@
             "ttw": 332.0,
             "faints": 2,
             "survivalRate": 56.0
+          },
+          {
+            "name": "Omastar",
+            "types": [
+              "Rock",
+              "Water"
+            ],
+            "fast": "Rock Throw",
+            "charged": "Rock Blast",
+            "maxMove": "Max Rockfall",
+            "role": "attacker",
+            "dps": 44.1,
+            "tdo": 8862.0,
+            "ttw": 200.8,
+            "faints": 2,
+            "survivalRate": 98.0
           },
           {
             "name": "Inteleon (G-Max)",
@@ -13787,21 +13802,6 @@
             "survivalRate": 86.0
           },
           {
-            "name": "Suicune",
-            "types": [
-              "Water"
-            ],
-            "fast": "Water Gun",
-            "charged": "Hydro Pump",
-            "maxMove": "Max Geyser",
-            "role": "attacker",
-            "dps": 27.8,
-            "tdo": 8841.0,
-            "ttw": 318.3,
-            "faints": 2,
-            "survivalRate": 100.0
-          },
-          {
             "name": "Zamazenta (Crowned Shield)",
             "types": [
               "Fighting",
@@ -13818,34 +13818,19 @@
             "survivalRate": 68.0
           },
           {
-            "name": "Chansey",
-            "types": [
-              "Normal"
-            ],
-            "fast": "Pound",
-            "charged": "Hyper Beam",
-            "maxMove": "Max Spirit",
-            "role": "healer",
-            "dps": 19.6,
-            "tdo": 5592.0,
-            "ttw": 446.9,
-            "faints": 2,
-            "survivalRate": 20.0
-          },
-          {
-            "name": "Blastoise",
+            "name": "Suicune",
             "types": [
               "Water"
             ],
             "fast": "Water Gun",
-            "charged": "Hydro Cannon",
-            "maxMove": "Max Geyser",
-            "role": "attacker",
-            "dps": 27.0,
-            "tdo": 8539.0,
-            "ttw": 325.9,
-            "faints": 2,
-            "survivalRate": 76.0
+            "charged": "Hydro Pump",
+            "maxMove": "Max Geyser / Max Spirit",
+            "role": "healer",
+            "dps": 27.9,
+            "tdo": 8711.0,
+            "ttw": 303.1,
+            "faints": 1,
+            "survivalRate": 80.0
           },
           {
             "name": "Milotic",
@@ -13876,6 +13861,22 @@
             "ttw": 242.4,
             "faints": 3,
             "survivalRate": 46.0
+          },
+          {
+            "name": "Zapdos",
+            "types": [
+              "Electric",
+              "Flying"
+            ],
+            "fast": "Thunder Shock",
+            "charged": "Zap Cannon",
+            "maxMove": "Max Lightning",
+            "role": "attacker",
+            "dps": 37.7,
+            "tdo": 7171.0,
+            "ttw": 249.5,
+            "faints": 2,
+            "survivalRate": 46.0
           }
         ],
         "team_composition": {
@@ -13896,16 +13897,16 @@
               "tdo": 8768.0
             },
             "slot2": {
-              "name": "Regirock",
+              "name": "Blastoise",
               "types": [
-                "Rock"
+                "Water"
               ],
               "role": "tank",
-              "fast": "Lock On",
-              "charged": "Stone Edge",
-              "maxMove": "Max Guard",
-              "dps": 50.1,
-              "tdo": 8834.0
+              "fast": "Water Gun",
+              "charged": "Hydro Cannon",
+              "maxMove": "G-Max Cannonade / Max Guard",
+              "dps": 46.4,
+              "tdo": 9093.0
             },
             "slot3": {
               "name": "Blissey",
@@ -13936,16 +13937,16 @@
               "tdo": 8841.0
             },
             "slot2": {
-              "name": "Regirock",
+              "name": "Blastoise",
               "types": [
-                "Rock"
+                "Water"
               ],
               "role": "tank",
-              "fast": "Lock On",
-              "charged": "Stone Edge",
-              "maxMove": "Max Guard",
-              "dps": 51.3,
-              "tdo": 8899.0
+              "fast": "Water Gun",
+              "charged": "Hydro Cannon",
+              "maxMove": "G-Max Cannonade / Max Guard",
+              "dps": 42.8,
+              "tdo": 8866.0
             },
             "slot3": {
               "name": "Blissey",
@@ -14017,12 +14018,12 @@
               "Rock"
             ],
             "fast": "Lock On",
-            "charged": "Stone Edge",
+            "charged": "Meteor Beam",
             "maxMove": "Max Guard",
             "role": "tank",
-            "dps": 52.3,
-            "tdo": 8850.0,
-            "ttw": 169.3,
+            "dps": 58.0,
+            "tdo": 8952.0,
+            "ttw": 154.3,
             "faints": 0,
             "survivalRate": 100.0
           },
@@ -14248,12 +14249,12 @@
               "Rock"
             ],
             "fast": "Lock On",
-            "charged": "Stone Edge",
+            "charged": "Meteor Beam",
             "maxMove": "Max Guard",
             "role": "tank",
-            "dps": 58.9,
-            "tdo": 9248.0,
-            "ttw": 157.0,
+            "dps": 69.1,
+            "tdo": 8884.0,
+            "ttw": 128.5,
             "faints": 0,
             "survivalRate": 100.0
           },
@@ -14449,10 +14450,10 @@
               ],
               "role": "tank",
               "fast": "Lock On",
-              "charged": "Stone Edge",
+              "charged": "Meteor Beam",
               "maxMove": "Max Guard",
-              "dps": 52.3,
-              "tdo": 8850.0
+              "dps": 58.0,
+              "tdo": 8952.0
             },
             "slot3": {
               "name": "Blissey",
@@ -14490,10 +14491,10 @@
               ],
               "role": "tank",
               "fast": "Lock On",
-              "charged": "Stone Edge",
+              "charged": "Meteor Beam",
               "maxMove": "Max Guard",
-              "dps": 58.9,
-              "tdo": 9248.0
+              "dps": 69.1,
+              "tdo": 8884.0
             },
             "slot3": {
               "name": "Blissey",
@@ -14901,7 +14902,7 @@
             "types": [
               "Fire"
             ],
-            "fast": "Fire Fang",
+            "fast": "Fire Spin",
             "charged": "Overheat",
             "maxMove": "Max Flare",
             "role": "attacker",
@@ -15538,7 +15539,7 @@
             "types": [
               "Fire"
             ],
-            "fast": "Fire Fang",
+            "fast": "Fire Spin",
             "charged": "Overheat",
             "maxMove": "Max Flare",
             "role": "attacker",
@@ -16834,12 +16835,12 @@
               "Rock"
             ],
             "fast": "Lock On",
-            "charged": "Stone Edge",
+            "charged": "Meteor Beam",
             "maxMove": "Max Guard",
             "role": "tank",
-            "dps": 81.8,
-            "tdo": 22736.0,
-            "ttw": 277.8,
+            "dps": 91.0,
+            "tdo": 22927.0,
+            "ttw": 251.8,
             "faints": 0,
             "survivalRate": 100.0
           },
@@ -17065,12 +17066,12 @@
               "Rock"
             ],
             "fast": "Lock On",
-            "charged": "Stone Edge",
+            "charged": "Meteor Beam",
             "maxMove": "Max Guard",
             "role": "tank",
-            "dps": 83.1,
-            "tdo": 22817.0,
-            "ttw": 274.5,
+            "dps": 93.2,
+            "tdo": 22780.0,
+            "ttw": 244.5,
             "faints": 0,
             "survivalRate": 100.0
           },
@@ -17267,10 +17268,10 @@
               ],
               "role": "tank",
               "fast": "Lock On",
-              "charged": "Stone Edge",
+              "charged": "Meteor Beam",
               "maxMove": "Max Guard",
-              "dps": 81.8,
-              "tdo": 22736.0
+              "dps": 91.0,
+              "tdo": 22927.0
             },
             "slot3": {
               "name": "Blissey",
@@ -17307,10 +17308,10 @@
               ],
               "role": "tank",
               "fast": "Lock On",
-              "charged": "Stone Edge",
+              "charged": "Meteor Beam",
               "maxMove": "Max Guard",
-              "dps": 83.1,
-              "tdo": 22817.0
+              "dps": 93.2,
+              "tdo": 22780.0
             },
             "slot3": {
               "name": "Blissey",
@@ -17361,34 +17362,34 @@
             "survivalRate": 46.0
           },
           {
-            "name": "Inteleon (G-Max)",
-            "types": [
-              "Water"
-            ],
-            "fast": "Water Gun",
-            "charged": "Hydro Cannon",
-            "maxMove": "G-Max Hydrosnipe",
-            "role": "attacker",
-            "dps": 77.2,
-            "tdo": 19873.0,
-            "ttw": 417.0,
-            "faints": 3,
-            "survivalRate": 18.0
-          },
-          {
             "name": "Regirock",
             "types": [
               "Rock"
             ],
+            "fast": "Rock Throw",
+            "charged": "Meteor Beam",
+            "maxMove": "Max Rockfall",
+            "role": "attacker",
+            "dps": 65.7,
+            "tdo": 25525.0,
+            "ttw": 479.8,
+            "faints": 3,
+            "survivalRate": 22.0
+          },
+          {
+            "name": "Registeel",
+            "types": [
+              "Steel"
+            ],
             "fast": "Lock On",
-            "charged": "Stone Edge",
+            "charged": "Zap Cannon",
             "maxMove": "Max Guard",
             "role": "tank",
-            "dps": 75.6,
-            "tdo": 30028.0,
-            "ttw": 396.4,
-            "faints": 1,
-            "survivalRate": 80.0
+            "dps": 65.2,
+            "tdo": 20575.0,
+            "ttw": 460.6,
+            "faints": 2,
+            "survivalRate": 50.0
           },
           {
             "name": "Blissey",
@@ -17404,6 +17405,21 @@
             "ttw": 428.0,
             "faints": 2,
             "survivalRate": 50.0
+          },
+          {
+            "name": "Inteleon (G-Max)",
+            "types": [
+              "Water"
+            ],
+            "fast": "Water Gun",
+            "charged": "Hydro Cannon",
+            "maxMove": "G-Max Hydrosnipe",
+            "role": "attacker",
+            "dps": 77.2,
+            "tdo": 19873.0,
+            "ttw": 417.0,
+            "faints": 3,
+            "survivalRate": 18.0
           },
           {
             "name": "Zapdos",
@@ -17468,32 +17484,18 @@
             "survivalRate": 2.0
           },
           {
-            "name": "Blastoise (G-Max)",
+            "name": "Zamazenta (Crowned Shield)",
             "types": [
-              "Water"
-            ],
-            "fast": "Water Gun",
-            "charged": "Hydro Cannon",
-            "maxMove": "G-Max Cannonade",
-            "role": "attacker",
-            "dps": 52.0,
-            "tdo": 18876.0,
-            "ttw": 622.3,
-            "faints": 3,
-            "survivalRate": 0.0
-          },
-          {
-            "name": "Registeel",
-            "types": [
+              "Fighting",
               "Steel"
             ],
-            "fast": "Lock On",
-            "charged": "Zap Cannon",
+            "fast": "Metal Claw",
+            "charged": "Behemoth Bash",
             "maxMove": "Max Guard",
             "role": "tank",
-            "dps": 65.2,
-            "tdo": 20575.0,
-            "ttw": 460.6,
+            "dps": 76.7,
+            "tdo": 22020.0,
+            "ttw": 390.4,
             "faints": 2,
             "survivalRate": 50.0
           },
@@ -17511,6 +17513,21 @@
             "ttw": 412.6,
             "faints": 2,
             "survivalRate": 52.0
+          },
+          {
+            "name": "Blastoise (G-Max)",
+            "types": [
+              "Water"
+            ],
+            "fast": "Water Gun",
+            "charged": "Hydro Cannon",
+            "maxMove": "G-Max Cannonade",
+            "role": "attacker",
+            "dps": 52.0,
+            "tdo": 18876.0,
+            "ttw": 622.3,
+            "faints": 3,
+            "survivalRate": 0.0
           },
           {
             "name": "Vaporeon",
@@ -17540,21 +17557,6 @@
             "dps": 65.2,
             "tdo": 16843.0,
             "ttw": 505.3,
-            "faints": 3,
-            "survivalRate": 0.0
-          },
-          {
-            "name": "Electivire",
-            "types": [
-              "Electric"
-            ],
-            "fast": "Thunder Shock",
-            "charged": "Wild Charge",
-            "maxMove": "Max Lightning",
-            "role": "attacker",
-            "dps": 63.5,
-            "tdo": 16753.0,
-            "ttw": 517.7,
             "faints": 3,
             "survivalRate": 0.0
           }
@@ -17597,14 +17599,14 @@
               "Rock"
             ],
             "fast": "Rock Throw",
-            "charged": "Stone Edge",
+            "charged": "Meteor Beam",
             "maxMove": "Max Rockfall",
             "role": "attacker",
-            "dps": 53.5,
-            "tdo": 24477.0,
-            "ttw": 586.8,
+            "dps": 58.7,
+            "tdo": 25655.0,
+            "ttw": 521.9,
             "faints": 3,
-            "survivalRate": 24.0
+            "survivalRate": 38.0
           },
           {
             "name": "Blastoise",
@@ -17808,16 +17810,16 @@
               "tdo": 26681.0
             },
             "slot2": {
-              "name": "Regirock",
+              "name": "Registeel",
               "types": [
-                "Rock"
+                "Steel"
               ],
               "role": "tank",
               "fast": "Lock On",
-              "charged": "Stone Edge",
+              "charged": "Zap Cannon",
               "maxMove": "Max Guard",
-              "dps": 75.6,
-              "tdo": 30028.0
+              "dps": 65.2,
+              "tdo": 20575.0
             },
             "slot3": {
               "name": "Blissey",
@@ -18335,17 +18337,17 @@
             "survivalRate": 12.0
           },
           {
-            "name": "Raichu",
+            "name": "Electabuzz",
             "types": [
               "Electric"
             ],
-            "fast": "Spark",
+            "fast": "Thunder Shock",
             "charged": "Wild Charge",
             "maxMove": "Max Lightning",
             "role": "attacker",
-            "dps": 35.7,
-            "tdo": 12932.0,
-            "ttw": 546.5,
+            "dps": 35.9,
+            "tdo": 13098.0,
+            "ttw": 543.6,
             "faints": 3,
             "survivalRate": 2.0
           }
@@ -21318,14 +21320,14 @@
               "Rock"
             ],
             "fast": "Lock On",
-            "charged": "Stone Edge",
+            "charged": "Meteor Beam",
             "maxMove": "Max Guard",
             "role": "tank",
-            "dps": 72.3,
-            "tdo": 21918.0,
-            "ttw": 312.6,
-            "faints": 1,
-            "survivalRate": 90.0
+            "dps": 78.0,
+            "tdo": 22633.0,
+            "ttw": 290.6,
+            "faints": 0,
+            "survivalRate": 98.0
           },
           {
             "name": "Blissey",
@@ -21550,14 +21552,14 @@
               "Rock"
             ],
             "fast": "Lock On",
-            "charged": "Stone Edge",
+            "charged": "Meteor Beam",
             "maxMove": "Max Guard",
             "role": "tank",
-            "dps": 78.3,
-            "tdo": 22709.0,
-            "ttw": 288.0,
+            "dps": 87.6,
+            "tdo": 22636.0,
+            "ttw": 258.5,
             "faints": 0,
-            "survivalRate": 98.0
+            "survivalRate": 100.0
           },
           {
             "name": "Blissey",
@@ -21751,10 +21753,10 @@
               ],
               "role": "tank",
               "fast": "Lock On",
-              "charged": "Stone Edge",
+              "charged": "Meteor Beam",
               "maxMove": "Max Guard",
-              "dps": 72.3,
-              "tdo": 21918.0
+              "dps": 78.0,
+              "tdo": 22633.0
             },
             "slot3": {
               "name": "Blissey",
@@ -21791,10 +21793,10 @@
               ],
               "role": "tank",
               "fast": "Lock On",
-              "charged": "Stone Edge",
+              "charged": "Meteor Beam",
               "maxMove": "Max Guard",
-              "dps": 78.3,
-              "tdo": 22709.0
+              "dps": 87.6,
+              "tdo": 22636.0
             },
             "slot3": {
               "name": "Blissey",
@@ -21864,14 +21866,14 @@
               "Rock"
             ],
             "fast": "Lock On",
-            "charged": "Stone Edge",
+            "charged": "Meteor Beam",
             "maxMove": "Max Guard",
             "role": "tank",
-            "dps": 76.6,
-            "tdo": 22789.0,
-            "ttw": 297.4,
+            "dps": 82.5,
+            "tdo": 22731.0,
+            "ttw": 275.8,
             "faints": 0,
-            "survivalRate": 96.0
+            "survivalRate": 98.0
           },
           {
             "name": "Blissey",
@@ -22096,12 +22098,12 @@
               "Rock"
             ],
             "fast": "Lock On",
-            "charged": "Stone Edge",
+            "charged": "Meteor Beam",
             "maxMove": "Max Guard",
             "role": "tank",
-            "dps": 83.8,
-            "tdo": 22877.0,
-            "ttw": 272.9,
+            "dps": 94.5,
+            "tdo": 22828.0,
+            "ttw": 241.7,
             "faints": 0,
             "survivalRate": 100.0
           },
@@ -22298,10 +22300,10 @@
               ],
               "role": "tank",
               "fast": "Lock On",
-              "charged": "Stone Edge",
+              "charged": "Meteor Beam",
               "maxMove": "Max Guard",
-              "dps": 76.6,
-              "tdo": 22789.0
+              "dps": 82.5,
+              "tdo": 22731.0
             },
             "slot3": {
               "name": "Blissey",
@@ -22338,10 +22340,10 @@
               ],
               "role": "tank",
               "fast": "Lock On",
-              "charged": "Stone Edge",
+              "charged": "Meteor Beam",
               "maxMove": "Max Guard",
-              "dps": 83.8,
-              "tdo": 22877.0
+              "dps": 94.5,
+              "tdo": 22828.0
             },
             "slot3": {
               "name": "Blissey",
