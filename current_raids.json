@@ -1,51 +1,6 @@
 {
   "bosses": [
     {
-      "name": "Clefable",
-      "tier": "T3",
-      "types": [
-        "Fairy"
-      ],
-      "cp20": 1392,
-      "cp25": 1740
-    },
-    {
-      "name": "Deoxys (Attack)",
-      "tier": "T5",
-      "types": [
-        "Psychic"
-      ],
-      "cp20": 1474,
-      "cp25": 1842
-    },
-    {
-      "name": "Deoxys (Defense)",
-      "tier": "T5",
-      "types": [
-        "Psychic"
-      ],
-      "cp20": 1299,
-      "cp25": 1624
-    },
-    {
-      "name": "Deoxys (Normal)",
-      "tier": "T5",
-      "types": [
-        "Psychic"
-      ],
-      "cp20": 1806,
-      "cp25": 2257
-    },
-    {
-      "name": "Deoxys (Speed)",
-      "tier": "T5",
-      "types": [
-        "Psychic"
-      ],
-      "cp20": 1645,
-      "cp25": 2056
-    },
-    {
       "name": "Diglett (Alola)",
       "tier": "T1",
       "types": [
@@ -56,16 +11,6 @@
       "cp25": 486
     },
     {
-      "name": "Drampa",
-      "tier": "T3",
-      "types": [
-        "Normal",
-        "Dragon"
-      ],
-      "cp20": 1665,
-      "cp25": 2081
-    },
-    {
       "name": "Frillish",
       "tier": "T1",
       "types": [
@@ -74,43 +19,6 @@
       ],
       "cp20": 718,
       "cp25": 898
-    },
-    {
-      "name": "Gothita",
-      "tier": "T1",
-      "types": [
-        "Psychic"
-      ],
-      "cp20": 543,
-      "cp25": 679
-    },
-    {
-      "name": "Komala",
-      "tier": "T1",
-      "types": [
-        "Normal"
-      ],
-      "cp20": 1475,
-      "cp25": 1844
-    },
-    {
-      "name": "Metagross (MEGA)",
-      "tier": "Mega",
-      "types": [
-        "Steel",
-        "Psychic"
-      ],
-      "cp20": 2166,
-      "cp25": 2708
-    },
-    {
-      "name": "Munna",
-      "tier": "T1",
-      "types": [
-        "Psychic"
-      ],
-      "cp20": 654,
-      "cp25": 818
     },
     {
       "name": "Pyukumuku",
@@ -141,13 +49,13 @@
       "cp25": 881
     },
     {
-      "name": "Shadow Cranidos",
+      "name": "Shadow Cacnea",
       "tier": "Shadow T1",
       "types": [
-        "Rock"
+        "Grass"
       ],
-      "cp20": 1040,
-      "cp25": 1300
+      "cp20": 709,
+      "cp25": 887
     },
     {
       "name": "Shadow Dialga",
@@ -160,69 +68,52 @@
       "cp25": 2884
     },
     {
-      "name": "Shadow Larvitar",
+      "name": "Shadow Dratini",
       "tier": "Shadow T1",
+      "types": [
+        "Dragon"
+      ],
+      "cp20": 574,
+      "cp25": 717
+    },
+    {
+      "name": "Shadow Inkay",
+      "tier": "Shadow T1",
+      "types": [
+        "Dark",
+        "Psychic"
+      ],
+      "cp20": 529,
+      "cp25": 662
+    },
+    {
+      "name": "Shadow Lapras",
+      "tier": "Shadow T3",
+      "types": [
+        "Water",
+        "Ice"
+      ],
+      "cp20": 1509,
+      "cp25": 1886
+    },
+    {
+      "name": "Shadow Onix",
+      "tier": "Shadow T3",
       "types": [
         "Rock",
         "Ground"
       ],
-      "cp20": 594,
-      "cp25": 743
+      "cp20": 629,
+      "cp25": 786
     },
     {
-      "name": "Shadow Makuhita",
-      "tier": "Shadow T1",
-      "types": [
-        "Fighting"
-      ],
-      "cp20": 467,
-      "cp25": 583
-    },
-    {
-      "name": "Shadow Mudkip",
-      "tier": "Shadow T1",
-      "types": [
-        "Water"
-      ],
-      "cp20": 644,
-      "cp25": 805
-    },
-    {
-      "name": "Shadow Piloswine",
+      "name": "Shadow Stantler",
       "tier": "Shadow T3",
       "types": [
-        "Ice",
-        "Ground"
+        "Normal"
       ],
-      "cp20": 1340,
-      "cp25": 1675
-    },
-    {
-      "name": "Shadow Poliwhirl",
-      "tier": "Shadow T3",
-      "types": [
-        "Water"
-      ],
-      "cp20": 811,
-      "cp25": 1013
-    },
-    {
-      "name": "Shadow Prinplup",
-      "tier": "Shadow T3",
-      "types": [
-        "Water"
-      ],
-      "cp20": 972,
-      "cp25": 1215
-    },
-    {
-      "name": "Shadow Tornadus (Incarnate)",
-      "tier": "Shadow T5",
-      "types": [
-        "Flying"
-      ],
-      "cp20": 1911,
-      "cp25": 2389
+      "cp20": 1236,
+      "cp25": 1546
     },
     {
       "name": "Slowbro (MEGA)",
@@ -233,25 +124,6 @@
       ],
       "cp20": 1454,
       "cp25": 1817
-    },
-    {
-      "name": "Staryu",
-      "tier": "T1",
-      "types": [
-        "Water"
-      ],
-      "cp20": 661,
-      "cp25": 826
-    },
-    {
-      "name": "Wyrdeer",
-      "tier": "T3",
-      "types": [
-        "Normal",
-        "Psychic"
-      ],
-      "cp20": 1561,
-      "cp25": 1951
     }
   ]
 }
