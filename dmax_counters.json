@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-05T09:42:35.401835Z",
+  "generated_at": "2026-12-06T04:01:34.360874Z",
   "bosses": {
     "Bulbasaur": {
       "types": [
@@ -25789,6 +25789,1139 @@
               "maxMove": "Max Spirit",
               "dps": 23.8,
               "tdo": 8855.0
+            }
+          }
+        }
+      }
+    },
+    "Deino": {
+      "types": [
+        "Dark",
+        "Dragon"
+      ],
+      "tier": "D-Max T1",
+      "cpStandard": 606,
+      "cpBoosted": 758,
+      "strategy_guide": "Deino is a Dark/Dragon-type Max Battle boss. Build a team of strong Max Attackers with super-effective Max Moves. Coordinate Max Meter charging with fast attacks, swap to a defensive tank when targeted, and unleash Max Phase attacks.",
+      "l40": {
+        "standard": [
+          {
+            "name": "Eternatus",
+            "types": [
+              "Poison",
+              "Dragon"
+            ],
+            "fast": "Dragon Tail",
+            "charged": "Dragon Pulse",
+            "maxMove": "Dynamax Cannon",
+            "role": "attacker",
+            "dps": 332.2,
+            "tdo": 2926.0,
+            "ttw": 8.8,
+            "faints": 0,
+            "survivalRate": 100.0
+          },
+          {
+            "name": "Hatterene (G-Max)",
+            "types": [
+              "Psychic",
+              "Fairy"
+            ],
+            "fast": "Charm",
+            "charged": "Dazzling Gleam",
+            "maxMove": "G-Max Smite",
+            "role": "attacker",
+            "dps": 464.5,
+            "tdo": 4093.0,
+            "ttw": 8.8,
+            "faints": 0,
+            "survivalRate": 100.0
+          },
+          {
+            "name": "Hatterene (D-Max)",
+            "types": [
+              "Psychic",
+              "Fairy"
+            ],
+            "fast": "Charm",
+            "charged": "Dazzling Gleam",
+            "maxMove": "Max Starfall",
+            "role": "attacker",
+            "dps": 389.3,
+            "tdo": 3464.0,
+            "ttw": 8.9,
+            "faints": 0,
+            "survivalRate": 100.0
+          },
+          {
+            "name": "Zamazenta (Crowned Shield)",
+            "types": [
+              "Fighting",
+              "Steel"
+            ],
+            "fast": "Metal Claw",
+            "charged": "Behemoth Bash",
+            "maxMove": "Max Guard",
+            "role": "tank",
+            "dps": 178.6,
+            "tdo": 3053.0,
+            "ttw": 17.1,
+            "faints": 0,
+            "survivalRate": 100.0
+          },
+          {
+            "name": "Blissey (D-Max)",
+            "types": [
+              "Normal"
+            ],
+            "fast": "Pound",
+            "charged": "Dazzling Gleam",
+            "maxMove": "Max Spirit",
+            "role": "healer",
+            "dps": 154.4,
+            "tdo": 2861.0,
+            "ttw": 18.5,
+            "faints": 0,
+            "survivalRate": 100.0
+          },
+          {
+            "name": "Gardevoir (D-Max)",
+            "types": [
+              "Psychic",
+              "Fairy"
+            ],
+            "fast": "Charm",
+            "charged": "Dazzling Gleam",
+            "maxMove": "Max Starfall",
+            "role": "attacker",
+            "dps": 389.3,
+            "tdo": 3464.0,
+            "ttw": 8.9,
+            "faints": 0,
+            "survivalRate": 100.0
+          },
+          {
+            "name": "Sylveon (D-Max)",
+            "types": [
+              "Fairy"
+            ],
+            "fast": "Charm",
+            "charged": "Dazzling Gleam",
+            "maxMove": "Max Starfall",
+            "role": "attacker",
+            "dps": 327.8,
+            "tdo": 2996.0,
+            "ttw": 9.1,
+            "faints": 0,
+            "survivalRate": 100.0
+          },
+          {
+            "name": "Latias (D-Max)",
+            "types": [
+              "Dragon",
+              "Psychic"
+            ],
+            "fast": "Charm",
+            "charged": "Outrage",
+            "maxMove": "Max Starfall",
+            "role": "attacker",
+            "dps": 288.0,
+            "tdo": 2699.0,
+            "ttw": 9.4,
+            "faints": 0,
+            "survivalRate": 100.0
+          },
+          {
+            "name": "Whimsicott (D-Max)",
+            "types": [
+              "Grass",
+              "Fairy"
+            ],
+            "fast": "Fairy Wind",
+            "charged": "Moonblast",
+            "maxMove": "Max Starfall",
+            "role": "attacker",
+            "dps": 247.3,
+            "tdo": 2475.0,
+            "ttw": 10.0,
+            "faints": 0,
+            "survivalRate": 100.0
+          },
+          {
+            "name": "Gallade (D-Max)",
+            "types": [
+              "Psychic",
+              "Fighting"
+            ],
+            "fast": "Charm",
+            "charged": "Sacred Sword",
+            "maxMove": "Max Starfall",
+            "role": "attacker",
+            "dps": 240.3,
+            "tdo": 2845.0,
+            "ttw": 11.8,
+            "faints": 0,
+            "survivalRate": 100.0
+          },
+          {
+            "name": "Registeel (D-Max)",
+            "types": [
+              "Steel"
+            ],
+            "fast": "Metal Claw",
+            "charged": "Focus Blast",
+            "maxMove": "Max Guard",
+            "role": "tank",
+            "dps": 97.3,
+            "tdo": 2824.0,
+            "ttw": 29.0,
+            "faints": 0,
+            "survivalRate": 100.0
+          },
+          {
+            "name": "Chansey (D-Max)",
+            "types": [
+              "Normal"
+            ],
+            "fast": "Pound",
+            "charged": "Dazzling Gleam",
+            "maxMove": "Max Spirit",
+            "role": "healer",
+            "dps": 96.6,
+            "tdo": 2684.0,
+            "ttw": 27.8,
+            "faints": 0,
+            "survivalRate": 100.0
+          },
+          {
+            "name": "Tsareena (D-Max)",
+            "types": [
+              "Grass"
+            ],
+            "fast": "Charm",
+            "charged": "Draining Kiss",
+            "maxMove": "Max Starfall",
+            "role": "attacker",
+            "dps": 217.2,
+            "tdo": 2613.0,
+            "ttw": 12.0,
+            "faints": 0,
+            "survivalRate": 100.0
+          },
+          {
+            "name": "Latios (D-Max)",
+            "types": [
+              "Dragon",
+              "Psychic"
+            ],
+            "fast": "Dragon Breath",
+            "charged": "Dragon Claw",
+            "maxMove": "Max Wyrmwind",
+            "role": "attacker",
+            "dps": 186.8,
+            "tdo": 2388.0,
+            "ttw": 12.8,
+            "faints": 0,
+            "survivalRate": 100.0
+          },
+          {
+            "name": "Urshifu (Single Strike D-Max)",
+            "types": [
+              "Fighting",
+              "Dark"
+            ],
+            "fast": "Counter",
+            "charged": "Dynamic Punch",
+            "maxMove": "Max Knuckle",
+            "role": "attacker",
+            "dps": 179.8,
+            "tdo": 2309.0,
+            "ttw": 12.8,
+            "faints": 0,
+            "survivalRate": 100.0
+          }
+        ],
+        "dodging": [
+          {
+            "name": "Eternatus",
+            "types": [
+              "Poison",
+              "Dragon"
+            ],
+            "fast": "Dragon Tail",
+            "charged": "Dragon Pulse",
+            "maxMove": "Dynamax Cannon",
+            "role": "attacker",
+            "dps": 332.2,
+            "tdo": 2926.0,
+            "ttw": 8.8,
+            "faints": 0,
+            "survivalRate": 100.0
+          },
+          {
+            "name": "Hatterene (G-Max)",
+            "types": [
+              "Psychic",
+              "Fairy"
+            ],
+            "fast": "Charm",
+            "charged": "Dazzling Gleam",
+            "maxMove": "G-Max Smite",
+            "role": "attacker",
+            "dps": 464.5,
+            "tdo": 4093.0,
+            "ttw": 8.8,
+            "faints": 0,
+            "survivalRate": 100.0
+          },
+          {
+            "name": "Gardevoir (D-Max)",
+            "types": [
+              "Psychic",
+              "Fairy"
+            ],
+            "fast": "Charm",
+            "charged": "Dazzling Gleam",
+            "maxMove": "Max Starfall",
+            "role": "attacker",
+            "dps": 389.3,
+            "tdo": 3464.0,
+            "ttw": 8.9,
+            "faints": 0,
+            "survivalRate": 100.0
+          },
+          {
+            "name": "Zamazenta (Crowned Shield)",
+            "types": [
+              "Fighting",
+              "Steel"
+            ],
+            "fast": "Metal Claw",
+            "charged": "Behemoth Bash",
+            "maxMove": "Max Guard",
+            "role": "tank",
+            "dps": 198.4,
+            "tdo": 3027.0,
+            "ttw": 15.3,
+            "faints": 0,
+            "survivalRate": 100.0
+          },
+          {
+            "name": "Blissey (D-Max)",
+            "types": [
+              "Normal"
+            ],
+            "fast": "Pound",
+            "charged": "Dazzling Gleam",
+            "maxMove": "Max Spirit",
+            "role": "healer",
+            "dps": 183.0,
+            "tdo": 2836.0,
+            "ttw": 15.5,
+            "faints": 0,
+            "survivalRate": 100.0
+          },
+          {
+            "name": "Hatterene (D-Max)",
+            "types": [
+              "Psychic",
+              "Fairy"
+            ],
+            "fast": "Charm",
+            "charged": "Dazzling Gleam",
+            "maxMove": "Max Starfall",
+            "role": "attacker",
+            "dps": 389.3,
+            "tdo": 3464.0,
+            "ttw": 8.9,
+            "faints": 0,
+            "survivalRate": 100.0
+          },
+          {
+            "name": "Sylveon (D-Max)",
+            "types": [
+              "Fairy"
+            ],
+            "fast": "Charm",
+            "charged": "Dazzling Gleam",
+            "maxMove": "Max Starfall",
+            "role": "attacker",
+            "dps": 327.8,
+            "tdo": 2996.0,
+            "ttw": 9.1,
+            "faints": 0,
+            "survivalRate": 100.0
+          },
+          {
+            "name": "Latias (D-Max)",
+            "types": [
+              "Dragon",
+              "Psychic"
+            ],
+            "fast": "Charm",
+            "charged": "Outrage",
+            "maxMove": "Max Starfall",
+            "role": "attacker",
+            "dps": 288.0,
+            "tdo": 2699.0,
+            "ttw": 9.4,
+            "faints": 0,
+            "survivalRate": 100.0
+          },
+          {
+            "name": "Whimsicott (D-Max)",
+            "types": [
+              "Grass",
+              "Fairy"
+            ],
+            "fast": "Fairy Wind",
+            "charged": "Moonblast",
+            "maxMove": "Max Starfall",
+            "role": "attacker",
+            "dps": 247.3,
+            "tdo": 2475.0,
+            "ttw": 10.0,
+            "faints": 0,
+            "survivalRate": 100.0
+          },
+          {
+            "name": "Gallade (D-Max)",
+            "types": [
+              "Psychic",
+              "Fighting"
+            ],
+            "fast": "Charm",
+            "charged": "Sacred Sword",
+            "maxMove": "Max Starfall",
+            "role": "attacker",
+            "dps": 243.7,
+            "tdo": 2860.0,
+            "ttw": 11.7,
+            "faints": 0,
+            "survivalRate": 100.0
+          },
+          {
+            "name": "Registeel (D-Max)",
+            "types": [
+              "Steel"
+            ],
+            "fast": "Metal Claw",
+            "charged": "Focus Blast",
+            "maxMove": "Max Guard",
+            "role": "tank",
+            "dps": 108.5,
+            "tdo": 2939.0,
+            "ttw": 27.1,
+            "faints": 0,
+            "survivalRate": 100.0
+          },
+          {
+            "name": "Chansey (D-Max)",
+            "types": [
+              "Normal"
+            ],
+            "fast": "Pound",
+            "charged": "Dazzling Gleam",
+            "maxMove": "Max Spirit",
+            "role": "healer",
+            "dps": 101.7,
+            "tdo": 2679.0,
+            "ttw": 26.3,
+            "faints": 0,
+            "survivalRate": 100.0
+          },
+          {
+            "name": "Tsareena (D-Max)",
+            "types": [
+              "Grass"
+            ],
+            "fast": "Charm",
+            "charged": "Draining Kiss",
+            "maxMove": "Max Starfall",
+            "role": "attacker",
+            "dps": 219.2,
+            "tdo": 2617.0,
+            "ttw": 11.9,
+            "faints": 0,
+            "survivalRate": 100.0
+          },
+          {
+            "name": "Latios (D-Max)",
+            "types": [
+              "Dragon",
+              "Psychic"
+            ],
+            "fast": "Dragon Breath",
+            "charged": "Dragon Claw",
+            "maxMove": "Max Wyrmwind",
+            "role": "attacker",
+            "dps": 198.8,
+            "tdo": 2404.0,
+            "ttw": 12.1,
+            "faints": 0,
+            "survivalRate": 100.0
+          },
+          {
+            "name": "Machamp (G-Max)",
+            "types": [
+              "Fighting"
+            ],
+            "fast": "Karate Chop",
+            "charged": "Dynamic Punch",
+            "maxMove": "G-Max Chi Strike",
+            "role": "attacker",
+            "dps": 220.9,
+            "tdo": 2724.0,
+            "ttw": 12.3,
+            "faints": 0,
+            "survivalRate": 100.0
+          }
+        ],
+        "team_composition": {
+          "standard": {
+            "min_players_needed": 1,
+            "strategy_label": "1 Attacker + 1 Tank + 1 Healer",
+            "slot1": {
+              "name": "Eternatus",
+              "types": [
+                "Poison",
+                "Dragon"
+              ],
+              "role": "attacker",
+              "fast": "Dragon Tail",
+              "charged": "Dragon Pulse",
+              "maxMove": "Dynamax Cannon",
+              "dps": 332.2,
+              "tdo": 2926.0
+            },
+            "slot2": {
+              "name": "Zamazenta (Crowned Shield)",
+              "types": [
+                "Fighting",
+                "Steel"
+              ],
+              "role": "tank",
+              "fast": "Metal Claw",
+              "charged": "Behemoth Bash",
+              "maxMove": "Max Guard",
+              "dps": 178.6,
+              "tdo": 3053.0
+            },
+            "slot3": {
+              "name": "Blissey (D-Max)",
+              "types": [
+                "Normal"
+              ],
+              "role": "healer",
+              "fast": "Pound",
+              "charged": "Dazzling Gleam",
+              "maxMove": "Max Spirit",
+              "dps": 154.4,
+              "tdo": 2861.0
+            }
+          },
+          "dodging": {
+            "min_players_needed": 1,
+            "strategy_label": "1 Attacker + 1 Tank + 1 Healer",
+            "slot1": {
+              "name": "Eternatus",
+              "types": [
+                "Poison",
+                "Dragon"
+              ],
+              "role": "attacker",
+              "fast": "Dragon Tail",
+              "charged": "Dragon Pulse",
+              "maxMove": "Dynamax Cannon",
+              "dps": 332.2,
+              "tdo": 2926.0
+            },
+            "slot2": {
+              "name": "Zamazenta (Crowned Shield)",
+              "types": [
+                "Fighting",
+                "Steel"
+              ],
+              "role": "tank",
+              "fast": "Metal Claw",
+              "charged": "Behemoth Bash",
+              "maxMove": "Max Guard",
+              "dps": 198.4,
+              "tdo": 3027.0
+            },
+            "slot3": {
+              "name": "Blissey (D-Max)",
+              "types": [
+                "Normal"
+              ],
+              "role": "healer",
+              "fast": "Pound",
+              "charged": "Dazzling Gleam",
+              "maxMove": "Max Spirit",
+              "dps": 183.0,
+              "tdo": 2836.0
+            }
+          }
+        }
+      },
+      "l50": {
+        "standard": [
+          {
+            "name": "Eternatus",
+            "types": [
+              "Poison",
+              "Dragon"
+            ],
+            "fast": "Dragon Tail",
+            "charged": "Dragon Pulse",
+            "maxMove": "Dynamax Cannon",
+            "role": "attacker",
+            "dps": 357.0,
+            "tdo": 3110.0,
+            "ttw": 8.7,
+            "faints": 0,
+            "survivalRate": 100.0
+          },
+          {
+            "name": "Hatterene (G-Max)",
+            "types": [
+              "Psychic",
+              "Fairy"
+            ],
+            "fast": "Charm",
+            "charged": "Dazzling Gleam",
+            "maxMove": "G-Max Smite",
+            "role": "attacker",
+            "dps": 498.0,
+            "tdo": 4352.0,
+            "ttw": 8.7,
+            "faints": 0,
+            "survivalRate": 100.0
+          },
+          {
+            "name": "Hatterene (D-Max)",
+            "types": [
+              "Psychic",
+              "Fairy"
+            ],
+            "fast": "Charm",
+            "charged": "Dazzling Gleam",
+            "maxMove": "Max Starfall",
+            "role": "attacker",
+            "dps": 418.2,
+            "tdo": 3683.0,
+            "ttw": 8.8,
+            "faints": 0,
+            "survivalRate": 100.0
+          },
+          {
+            "name": "Zamazenta (Crowned Shield)",
+            "types": [
+              "Fighting",
+              "Steel"
+            ],
+            "fast": "Metal Claw",
+            "charged": "Behemoth Bash",
+            "maxMove": "Max Guard",
+            "role": "tank",
+            "dps": 190.9,
+            "tdo": 3244.0,
+            "ttw": 17.0,
+            "faints": 0,
+            "survivalRate": 100.0
+          },
+          {
+            "name": "Blissey (D-Max)",
+            "types": [
+              "Normal"
+            ],
+            "fast": "Pound",
+            "charged": "Dazzling Gleam",
+            "maxMove": "Max Spirit",
+            "role": "healer",
+            "dps": 164.8,
+            "tdo": 3029.0,
+            "ttw": 18.4,
+            "faints": 0,
+            "survivalRate": 100.0
+          },
+          {
+            "name": "Gardevoir (D-Max)",
+            "types": [
+              "Psychic",
+              "Fairy"
+            ],
+            "fast": "Charm",
+            "charged": "Dazzling Gleam",
+            "maxMove": "Max Starfall",
+            "role": "attacker",
+            "dps": 418.2,
+            "tdo": 3683.0,
+            "ttw": 8.8,
+            "faints": 0,
+            "survivalRate": 100.0
+          },
+          {
+            "name": "Sylveon (D-Max)",
+            "types": [
+              "Fairy"
+            ],
+            "fast": "Charm",
+            "charged": "Dazzling Gleam",
+            "maxMove": "Max Starfall",
+            "role": "attacker",
+            "dps": 352.7,
+            "tdo": 3186.0,
+            "ttw": 9.0,
+            "faints": 0,
+            "survivalRate": 100.0
+          },
+          {
+            "name": "Latias (D-Max)",
+            "types": [
+              "Dragon",
+              "Psychic"
+            ],
+            "fast": "Charm",
+            "charged": "Outrage",
+            "maxMove": "Max Starfall",
+            "role": "attacker",
+            "dps": 309.6,
+            "tdo": 2867.0,
+            "ttw": 9.3,
+            "faints": 0,
+            "survivalRate": 100.0
+          },
+          {
+            "name": "Whimsicott (D-Max)",
+            "types": [
+              "Grass",
+              "Fairy"
+            ],
+            "fast": "Fairy Wind",
+            "charged": "Moonblast",
+            "maxMove": "Max Starfall",
+            "role": "attacker",
+            "dps": 265.6,
+            "tdo": 2626.0,
+            "ttw": 9.9,
+            "faints": 0,
+            "survivalRate": 100.0
+          },
+          {
+            "name": "Gallade (D-Max)",
+            "types": [
+              "Psychic",
+              "Fighting"
+            ],
+            "fast": "Charm",
+            "charged": "Sacred Sword",
+            "maxMove": "Max Starfall",
+            "role": "attacker",
+            "dps": 274.1,
+            "tdo": 2834.0,
+            "ttw": 10.3,
+            "faints": 0,
+            "survivalRate": 100.0
+          },
+          {
+            "name": "Registeel (D-Max)",
+            "types": [
+              "Steel"
+            ],
+            "fast": "Metal Claw",
+            "charged": "Focus Blast",
+            "maxMove": "Max Guard",
+            "role": "tank",
+            "dps": 103.9,
+            "tdo": 2950.0,
+            "ttw": 28.4,
+            "faints": 0,
+            "survivalRate": 100.0
+          },
+          {
+            "name": "Chansey (D-Max)",
+            "types": [
+              "Normal"
+            ],
+            "fast": "Pound",
+            "charged": "Dazzling Gleam",
+            "maxMove": "Max Spirit",
+            "role": "healer",
+            "dps": 103.7,
+            "tdo": 2838.0,
+            "ttw": 27.4,
+            "faints": 0,
+            "survivalRate": 100.0
+          },
+          {
+            "name": "Urshifu (Rapid Strike D-Max)",
+            "types": [
+              "Fighting",
+              "Water"
+            ],
+            "fast": "Counter",
+            "charged": "Dynamic Punch",
+            "maxMove": "Max Knuckle",
+            "role": "attacker",
+            "dps": 205.7,
+            "tdo": 2413.0,
+            "ttw": 11.7,
+            "faints": 0,
+            "survivalRate": 100.0
+          },
+          {
+            "name": "Urshifu (Single Strike D-Max)",
+            "types": [
+              "Fighting",
+              "Dark"
+            ],
+            "fast": "Counter",
+            "charged": "Dynamic Punch",
+            "maxMove": "Max Knuckle",
+            "role": "attacker",
+            "dps": 205.7,
+            "tdo": 2413.0,
+            "ttw": 11.7,
+            "faints": 0,
+            "survivalRate": 100.0
+          },
+          {
+            "name": "Tsareena (D-Max)",
+            "types": [
+              "Grass"
+            ],
+            "fast": "Charm",
+            "charged": "Draining Kiss",
+            "maxMove": "Max Starfall",
+            "role": "attacker",
+            "dps": 233.1,
+            "tdo": 2777.0,
+            "ttw": 11.9,
+            "faints": 0,
+            "survivalRate": 100.0
+          }
+        ],
+        "dodging": [
+          {
+            "name": "Eternatus",
+            "types": [
+              "Poison",
+              "Dragon"
+            ],
+            "fast": "Dragon Tail",
+            "charged": "Dragon Pulse",
+            "maxMove": "Dynamax Cannon",
+            "role": "attacker",
+            "dps": 357.0,
+            "tdo": 3110.0,
+            "ttw": 8.7,
+            "faints": 0,
+            "survivalRate": 100.0
+          },
+          {
+            "name": "Hatterene (G-Max)",
+            "types": [
+              "Psychic",
+              "Fairy"
+            ],
+            "fast": "Charm",
+            "charged": "Dazzling Gleam",
+            "maxMove": "G-Max Smite",
+            "role": "attacker",
+            "dps": 498.0,
+            "tdo": 4352.0,
+            "ttw": 8.7,
+            "faints": 0,
+            "survivalRate": 100.0
+          },
+          {
+            "name": "Gardevoir (D-Max)",
+            "types": [
+              "Psychic",
+              "Fairy"
+            ],
+            "fast": "Charm",
+            "charged": "Dazzling Gleam",
+            "maxMove": "Max Starfall",
+            "role": "attacker",
+            "dps": 418.2,
+            "tdo": 3683.0,
+            "ttw": 8.8,
+            "faints": 0,
+            "survivalRate": 100.0
+          },
+          {
+            "name": "Zamazenta (Crowned Shield)",
+            "types": [
+              "Fighting",
+              "Steel"
+            ],
+            "fast": "Metal Claw",
+            "charged": "Behemoth Bash",
+            "maxMove": "Max Guard",
+            "role": "tank",
+            "dps": 212.2,
+            "tdo": 3217.0,
+            "ttw": 15.2,
+            "faints": 0,
+            "survivalRate": 100.0
+          },
+          {
+            "name": "Blissey (D-Max)",
+            "types": [
+              "Normal"
+            ],
+            "fast": "Pound",
+            "charged": "Dazzling Gleam",
+            "maxMove": "Max Spirit",
+            "role": "healer",
+            "dps": 195.9,
+            "tdo": 3004.0,
+            "ttw": 15.3,
+            "faints": 0,
+            "survivalRate": 100.0
+          },
+          {
+            "name": "Hatterene (D-Max)",
+            "types": [
+              "Psychic",
+              "Fairy"
+            ],
+            "fast": "Charm",
+            "charged": "Dazzling Gleam",
+            "maxMove": "Max Starfall",
+            "role": "attacker",
+            "dps": 418.2,
+            "tdo": 3683.0,
+            "ttw": 8.8,
+            "faints": 0,
+            "survivalRate": 100.0
+          },
+          {
+            "name": "Sylveon (D-Max)",
+            "types": [
+              "Fairy"
+            ],
+            "fast": "Charm",
+            "charged": "Dazzling Gleam",
+            "maxMove": "Max Starfall",
+            "role": "attacker",
+            "dps": 352.7,
+            "tdo": 3186.0,
+            "ttw": 9.0,
+            "faints": 0,
+            "survivalRate": 100.0
+          },
+          {
+            "name": "Latias (D-Max)",
+            "types": [
+              "Dragon",
+              "Psychic"
+            ],
+            "fast": "Charm",
+            "charged": "Outrage",
+            "maxMove": "Max Starfall",
+            "role": "attacker",
+            "dps": 309.6,
+            "tdo": 2867.0,
+            "ttw": 9.3,
+            "faints": 0,
+            "survivalRate": 100.0
+          },
+          {
+            "name": "Whimsicott (D-Max)",
+            "types": [
+              "Grass",
+              "Fairy"
+            ],
+            "fast": "Fairy Wind",
+            "charged": "Moonblast",
+            "maxMove": "Max Starfall",
+            "role": "attacker",
+            "dps": 265.6,
+            "tdo": 2626.0,
+            "ttw": 9.9,
+            "faints": 0,
+            "survivalRate": 100.0
+          },
+          {
+            "name": "Gallade (D-Max)",
+            "types": [
+              "Psychic",
+              "Fighting"
+            ],
+            "fast": "Charm",
+            "charged": "Sacred Sword",
+            "maxMove": "Max Starfall",
+            "role": "attacker",
+            "dps": 274.1,
+            "tdo": 2834.0,
+            "ttw": 10.3,
+            "faints": 0,
+            "survivalRate": 100.0
+          },
+          {
+            "name": "Registeel (D-Max)",
+            "types": [
+              "Steel"
+            ],
+            "fast": "Metal Claw",
+            "charged": "Focus Blast",
+            "maxMove": "Max Guard",
+            "role": "tank",
+            "dps": 114.1,
+            "tdo": 3058.0,
+            "ttw": 26.8,
+            "faints": 0,
+            "survivalRate": 100.0
+          },
+          {
+            "name": "Chansey (D-Max)",
+            "types": [
+              "Normal"
+            ],
+            "fast": "Pound",
+            "charged": "Dazzling Gleam",
+            "maxMove": "Max Spirit",
+            "role": "healer",
+            "dps": 108.4,
+            "tdo": 2835.0,
+            "ttw": 26.2,
+            "faints": 0,
+            "survivalRate": 100.0
+          },
+          {
+            "name": "Urshifu (Rapid Strike D-Max)",
+            "types": [
+              "Fighting",
+              "Water"
+            ],
+            "fast": "Counter",
+            "charged": "Dynamic Punch",
+            "maxMove": "Max Knuckle",
+            "role": "attacker",
+            "dps": 208.5,
+            "tdo": 2415.0,
+            "ttw": 11.6,
+            "faints": 0,
+            "survivalRate": 100.0
+          },
+          {
+            "name": "Urshifu (Single Strike D-Max)",
+            "types": [
+              "Fighting",
+              "Dark"
+            ],
+            "fast": "Counter",
+            "charged": "Dynamic Punch",
+            "maxMove": "Max Knuckle",
+            "role": "attacker",
+            "dps": 208.5,
+            "tdo": 2415.0,
+            "ttw": 11.6,
+            "faints": 0,
+            "survivalRate": 100.0
+          },
+          {
+            "name": "Tsareena (D-Max)",
+            "types": [
+              "Grass"
+            ],
+            "fast": "Charm",
+            "charged": "Draining Kiss",
+            "maxMove": "Max Starfall",
+            "role": "attacker",
+            "dps": 235.2,
+            "tdo": 2781.0,
+            "ttw": 11.8,
+            "faints": 0,
+            "survivalRate": 100.0
+          }
+        ],
+        "team_composition": {
+          "standard": {
+            "min_players_needed": 1,
+            "strategy_label": "1 Attacker + 1 Tank + 1 Healer",
+            "slot1": {
+              "name": "Eternatus",
+              "types": [
+                "Poison",
+                "Dragon"
+              ],
+              "role": "attacker",
+              "fast": "Dragon Tail",
+              "charged": "Dragon Pulse",
+              "maxMove": "Dynamax Cannon",
+              "dps": 357.0,
+              "tdo": 3110.0
+            },
+            "slot2": {
+              "name": "Zamazenta (Crowned Shield)",
+              "types": [
+                "Fighting",
+                "Steel"
+              ],
+              "role": "tank",
+              "fast": "Metal Claw",
+              "charged": "Behemoth Bash",
+              "maxMove": "Max Guard",
+              "dps": 190.9,
+              "tdo": 3244.0
+            },
+            "slot3": {
+              "name": "Blissey (D-Max)",
+              "types": [
+                "Normal"
+              ],
+              "role": "healer",
+              "fast": "Pound",
+              "charged": "Dazzling Gleam",
+              "maxMove": "Max Spirit",
+              "dps": 164.8,
+              "tdo": 3029.0
+            }
+          },
+          "dodging": {
+            "min_players_needed": 1,
+            "strategy_label": "1 Attacker + 1 Tank + 1 Healer",
+            "slot1": {
+              "name": "Eternatus",
+              "types": [
+                "Poison",
+                "Dragon"
+              ],
+              "role": "attacker",
+              "fast": "Dragon Tail",
+              "charged": "Dragon Pulse",
+              "maxMove": "Dynamax Cannon",
+              "dps": 357.0,
+              "tdo": 3110.0
+            },
+            "slot2": {
+              "name": "Zamazenta (Crowned Shield)",
+              "types": [
+                "Fighting",
+                "Steel"
+              ],
+              "role": "tank",
+              "fast": "Metal Claw",
+              "charged": "Behemoth Bash",
+              "maxMove": "Max Guard",
+              "dps": 212.2,
+              "tdo": 3217.0
+            },
+            "slot3": {
+              "name": "Blissey (D-Max)",
+              "types": [
+                "Normal"
+              ],
+              "role": "healer",
+              "fast": "Pound",
+              "charged": "Dazzling Gleam",
+              "maxMove": "Max Spirit",
+              "dps": 195.9,
+              "tdo": 3004.0
             }
           }
         }
