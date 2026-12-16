@@ -1,34 +1,23 @@
 {
   "bosses": [
     {
-      "name": "Cobalion",
-      "tier": "T5",
+      "name": "Braviary (Hisuian)",
+      "tier": "T3",
       "types": [
-        "Steel",
-        "Fighting"
+        "Psychic",
+        "Flying"
       ],
-      "cp20": 1727,
-      "cp25": 2158
+      "cp20": 1608,
+      "cp25": 2010
     },
     {
-      "name": "Gengar (MEGA)",
-      "tier": "Mega",
+      "name": "Chimecho",
+      "tier": "T3",
       "types": [
-        "Ghost",
-        "Poison"
+        "Psychic"
       ],
-      "cp20": 1644,
-      "cp25": 2055
-    },
-    {
-      "name": "Heatran",
-      "tier": "T5",
-      "types": [
-        "Fire",
-        "Steel"
-      ],
-      "cp20": 2145,
-      "cp25": 2681
+      "cp20": 1291,
+      "cp25": 1613
     },
     {
       "name": "Ho-Oh",
@@ -41,42 +30,24 @@
       "cp25": 2759
     },
     {
-      "name": "Latias",
-      "tier": "T5",
+      "name": "Meditite",
+      "tier": "T1",
       "types": [
-        "Dragon",
+        "Fighting",
         "Psychic"
       ],
-      "cp20": 2006,
-      "cp25": 2507
+      "cp20": 396,
+      "cp25": 495
     },
     {
-      "name": "Latios",
-      "tier": "T5",
+      "name": "Sableye",
+      "tier": "T1",
       "types": [
-        "Dragon",
-        "Psychic"
+        "Dark",
+        "Ghost"
       ],
-      "cp20": 2178,
-      "cp25": 2723
-    },
-    {
-      "name": "Regidrago",
-      "tier": "T5",
-      "types": [
-        "Dragon"
-      ],
-      "cp20": 1699,
-      "cp25": 2123
-    },
-    {
-      "name": "Regieleki",
-      "tier": "T5",
-      "types": [
-        "Electric"
-      ],
-      "cp20": 1602,
-      "cp25": 2002
+      "cp20": 843,
+      "cp25": 1054
     },
     {
       "name": "Shadow Cacnea",
@@ -156,24 +127,31 @@
       "cp25": 1506
     },
     {
-      "name": "Terrakion",
-      "tier": "T5",
+      "name": "Timburr",
+      "tier": "T1",
       "types": [
-        "Rock",
         "Fighting"
       ],
-      "cp20": 2113,
-      "cp25": 2641
+      "cp20": 751,
+      "cp25": 939
     },
     {
-      "name": "Virizion",
-      "tier": "T5",
+      "name": "Wobbuffet",
+      "tier": "T3",
       "types": [
-        "Grass",
-        "Fighting"
+        "Psychic"
       ],
-      "cp20": 1727,
-      "cp25": 2158
+      "cp20": 586,
+      "cp25": 733
+    },
+    {
+      "name": "Yamask",
+      "tier": "T1",
+      "types": [
+        "Ghost"
+      ],
+      "cp20": 561,
+      "cp25": 701
     }
   ]
 }
