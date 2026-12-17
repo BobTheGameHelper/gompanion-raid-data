@@ -1,23 +1,54 @@
 {
   "bosses": [
     {
-      "name": "Braviary (Hisuian)",
-      "tier": "T3",
+      "name": "Bronzor",
+      "tier": "T1",
       "types": [
-        "Psychic",
-        "Flying"
-      ],
-      "cp20": 1608,
-      "cp25": 2010
-    },
-    {
-      "name": "Chimecho",
-      "tier": "T3",
-      "types": [
+        "Steel",
         "Psychic"
       ],
-      "cp20": 1291,
-      "cp25": 1613
+      "cp20": 344,
+      "cp25": 430
+    },
+    {
+      "name": "Dedenne",
+      "tier": "T1",
+      "types": [
+        "Electric",
+        "Fairy"
+      ],
+      "cp20": 1051,
+      "cp25": 1314
+    },
+    {
+      "name": "Golem (Alola)",
+      "tier": "T3",
+      "types": [
+        "Rock",
+        "Electric"
+      ],
+      "cp20": 1685,
+      "cp25": 2106
+    },
+    {
+      "name": "Growlithe (Hisuian)",
+      "tier": "T1",
+      "types": [
+        "Fire",
+        "Rock"
+      ],
+      "cp20": 755,
+      "cp25": 944
+    },
+    {
+      "name": "Helioptile",
+      "tier": "T1",
+      "types": [
+        "Electric",
+        "Normal"
+      ],
+      "cp20": 533,
+      "cp25": 666
     },
     {
       "name": "Ho-Oh",
@@ -30,24 +61,24 @@
       "cp25": 2759
     },
     {
-      "name": "Meditite",
-      "tier": "T1",
+      "name": "Magneton",
+      "tier": "T3",
       "types": [
-        "Fighting",
-        "Psychic"
+        "Electric",
+        "Steel"
       ],
-      "cp20": 396,
-      "cp25": 495
+      "cp20": 1420,
+      "cp25": 1775
     },
     {
-      "name": "Sableye",
-      "tier": "T1",
+      "name": "Marowak (Alola)",
+      "tier": "T3",
       "types": [
-        "Dark",
+        "Fire",
         "Ghost"
       ],
-      "cp20": 843,
-      "cp25": 1054
+      "cp20": 1048,
+      "cp25": 1311
     },
     {
       "name": "Shadow Cacnea",
@@ -125,33 +156,6 @@
       ],
       "cp20": 1204,
       "cp25": 1506
-    },
-    {
-      "name": "Timburr",
-      "tier": "T1",
-      "types": [
-        "Fighting"
-      ],
-      "cp20": 751,
-      "cp25": 939
-    },
-    {
-      "name": "Wobbuffet",
-      "tier": "T3",
-      "types": [
-        "Psychic"
-      ],
-      "cp20": 586,
-      "cp25": 733
-    },
-    {
-      "name": "Yamask",
-      "tier": "T1",
-      "types": [
-        "Ghost"
-      ],
-      "cp20": 561,
-      "cp25": 701
     }
   ]
 }
