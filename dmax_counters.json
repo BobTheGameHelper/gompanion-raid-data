@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T12:01:58.755691Z",
+  "generated_at": "2026-12-20T04:02:02.409225Z",
   "bosses": {
     "Bulbasaur": {
       "types": [
@@ -7952,22 +7952,6 @@
             "survivalRate": 100.0
           },
           {
-            "name": "Gardevoir (D-Max)",
-            "types": [
-              "Psychic",
-              "Fairy"
-            ],
-            "fast": "Confusion",
-            "charged": "Psychic",
-            "maxMove": "Max Mindstorm",
-            "role": "attacker",
-            "dps": 342.4,
-            "tdo": 2703.0,
-            "ttw": 7.9,
-            "faints": 0,
-            "survivalRate": 100.0
-          },
-          {
             "name": "Gallade (D-Max)",
             "types": [
               "Psychic",
@@ -7985,6 +7969,22 @@
           },
           {
             "name": "Hatterene (D-Max)",
+            "types": [
+              "Psychic",
+              "Fairy"
+            ],
+            "fast": "Confusion",
+            "charged": "Psychic",
+            "maxMove": "Max Mindstorm",
+            "role": "attacker",
+            "dps": 342.4,
+            "tdo": 2703.0,
+            "ttw": 7.9,
+            "faints": 0,
+            "survivalRate": 100.0
+          },
+          {
+            "name": "Gardevoir (D-Max)",
             "types": [
               "Psychic",
               "Fairy"
@@ -8189,22 +8189,6 @@
             "survivalRate": 100.0
           },
           {
-            "name": "Gardevoir (D-Max)",
-            "types": [
-              "Psychic",
-              "Fairy"
-            ],
-            "fast": "Confusion",
-            "charged": "Psychic",
-            "maxMove": "Max Mindstorm",
-            "role": "attacker",
-            "dps": 342.4,
-            "tdo": 2703.0,
-            "ttw": 7.9,
-            "faints": 0,
-            "survivalRate": 100.0
-          },
-          {
             "name": "Gallade (D-Max)",
             "types": [
               "Psychic",
@@ -8222,6 +8206,22 @@
           },
           {
             "name": "Hatterene (D-Max)",
+            "types": [
+              "Psychic",
+              "Fairy"
+            ],
+            "fast": "Confusion",
+            "charged": "Psychic",
+            "maxMove": "Max Mindstorm",
+            "role": "attacker",
+            "dps": 342.4,
+            "tdo": 2703.0,
+            "ttw": 7.9,
+            "faints": 0,
+            "survivalRate": 100.0
+          },
+          {
+            "name": "Gardevoir (D-Max)",
             "types": [
               "Psychic",
               "Fairy"
@@ -8590,7 +8590,7 @@
             "survivalRate": 100.0
           },
           {
-            "name": "Gardevoir (D-Max)",
+            "name": "Hatterene (D-Max)",
             "types": [
               "Psychic",
               "Fairy"
@@ -8606,7 +8606,7 @@
             "survivalRate": 100.0
           },
           {
-            "name": "Hatterene (D-Max)",
+            "name": "Gardevoir (D-Max)",
             "types": [
               "Psychic",
               "Fairy"
@@ -8781,10 +8781,10 @@
             "survivalRate": 100.0
           },
           {
-            "name": "Hatterene (D-Max)",
+            "name": "Gallade (D-Max)",
             "types": [
               "Psychic",
-              "Fairy"
+              "Fighting"
             ],
             "fast": "Confusion",
             "charged": "Psychic",
@@ -8827,10 +8827,10 @@
             "survivalRate": 100.0
           },
           {
-            "name": "Gallade (D-Max)",
+            "name": "Hatterene (D-Max)",
             "types": [
               "Psychic",
-              "Fighting"
+              "Fairy"
             ],
             "fast": "Confusion",
             "charged": "Psychic",
@@ -10295,20 +10295,19 @@
             "survivalRate": 68.0
           },
           {
-            "name": "Rhydon (D-Max)",
+            "name": "Sandslash (D-Max)",
             "types": [
-              "Ground",
-              "Rock"
+              "Ground"
             ],
-            "fast": "Mud Slap",
+            "fast": "Mud Shot",
             "charged": "Earthquake",
             "maxMove": "Max Quake",
             "role": "attacker",
-            "dps": 47.8,
-            "tdo": 8343.0,
-            "ttw": 220.3,
+            "dps": 49.1,
+            "tdo": 8484.0,
+            "ttw": 217.8,
             "faints": 2,
-            "survivalRate": 60.0
+            "survivalRate": 50.0
           }
         ],
         "dodging": [
@@ -10852,20 +10851,19 @@
             "survivalRate": 66.0
           },
           {
-            "name": "Rhydon (D-Max)",
+            "name": "Sandslash (D-Max)",
             "types": [
-              "Ground",
-              "Rock"
+              "Ground"
             ],
-            "fast": "Mud Slap",
+            "fast": "Mud Shot",
             "charged": "Earthquake",
             "maxMove": "Max Quake",
             "role": "attacker",
-            "dps": 54.3,
-            "tdo": 9469.0,
-            "ttw": 189.1,
-            "faints": 1,
-            "survivalRate": 70.0
+            "dps": 56.8,
+            "tdo": 9525.0,
+            "ttw": 182.5,
+            "faints": 2,
+            "survivalRate": 72.0
           }
         ],
         "dodging": [
@@ -11087,19 +11085,19 @@
             "survivalRate": 72.0
           },
           {
-            "name": "Passimian (D-Max)",
+            "name": "Sandslash (D-Max)",
             "types": [
-              "Fighting"
+              "Ground"
             ],
-            "fast": "Counter",
-            "charged": "Super Power",
-            "maxMove": "Max Knuckle",
+            "fast": "Sand Attack",
+            "charged": "Earthquake",
+            "maxMove": "Max Quake",
             "role": "attacker",
-            "dps": 45.8,
-            "tdo": 10001.0,
-            "ttw": 220.7,
+            "dps": 46.5,
+            "tdo": 10128.0,
+            "ttw": 218.0,
             "faints": 1,
-            "survivalRate": 90.0
+            "survivalRate": 98.0
           }
         ],
         "team_composition": {
@@ -14630,7 +14628,7 @@
             "types": [
               "Fire"
             ],
-            "fast": "Fire Fang",
+            "fast": "Fire Spin",
             "charged": "Overheat",
             "maxMove": "Max Flare",
             "role": "attacker",
@@ -15563,7 +15561,7 @@
             "types": [
               "Fire"
             ],
-            "fast": "Fire Fang",
+            "fast": "Fire Spin",
             "charged": "Overheat",
             "maxMove": "Max Flare",
             "role": "attacker",
@@ -20204,20 +20202,19 @@
             "survivalRate": 98.0
           },
           {
-            "name": "Rhyperior (D-Max)",
+            "name": "Sandslash (D-Max)",
             "types": [
-              "Ground",
-              "Rock"
+              "Ground"
             ],
-            "fast": "Mud Slap",
+            "fast": "Sand Attack",
             "charged": "Earthquake",
             "maxMove": "Max Quake",
             "role": "attacker",
-            "dps": 89.5,
-            "tdo": 29437.0,
-            "ttw": 334.3,
+            "dps": 92.4,
+            "tdo": 30003.0,
+            "ttw": 323.8,
             "faints": 1,
-            "survivalRate": 88.0
+            "survivalRate": 90.0
           },
           {
             "name": "Latias (D-Max)",
@@ -20249,6 +20246,22 @@
             "ttw": 362.1,
             "faints": 1,
             "survivalRate": 84.0
+          },
+          {
+            "name": "Rhyperior (D-Max)",
+            "types": [
+              "Ground",
+              "Rock"
+            ],
+            "fast": "Mud Slap",
+            "charged": "Earthquake",
+            "maxMove": "Max Quake",
+            "role": "attacker",
+            "dps": 89.5,
+            "tdo": 29437.0,
+            "ttw": 334.3,
+            "faints": 1,
+            "survivalRate": 88.0
           },
           {
             "name": "Rhydon (D-Max)",
@@ -20314,21 +20327,6 @@
             "survivalRate": 32.0
           },
           {
-            "name": "Kingler (D-Max)",
-            "types": [
-              "Water"
-            ],
-            "fast": "Mud Shot",
-            "charged": "Crabhammer",
-            "maxMove": "Max Quake",
-            "role": "attacker",
-            "dps": 82.4,
-            "tdo": 21407.0,
-            "ttw": 377.2,
-            "faints": 3,
-            "survivalRate": 30.0
-          },
-          {
             "name": "Regirock (D-Max)",
             "types": [
               "Rock"
@@ -20357,6 +20355,21 @@
             "ttw": 335.8,
             "faints": 0,
             "survivalRate": 94.0
+          },
+          {
+            "name": "Kingler (D-Max)",
+            "types": [
+              "Water"
+            ],
+            "fast": "Mud Shot",
+            "charged": "Crabhammer",
+            "maxMove": "Max Quake",
+            "role": "attacker",
+            "dps": 82.4,
+            "tdo": 21407.0,
+            "ttw": 377.2,
+            "faints": 3,
+            "survivalRate": 30.0
           },
           {
             "name": "Lugia (D-Max)",
@@ -20389,22 +20402,6 @@
             "ttw": 480.5,
             "faints": 3,
             "survivalRate": 24.0
-          },
-          {
-            "name": "Corviknight (D-Max)",
-            "types": [
-              "Flying",
-              "Steel"
-            ],
-            "fast": "Sand Attack",
-            "charged": "Payback",
-            "maxMove": "Max Quake",
-            "role": "attacker",
-            "dps": 62.7,
-            "tdo": 20269.0,
-            "ttw": 498.3,
-            "faints": 3,
-            "survivalRate": 20.0
           }
         ],
         "dodging": [
@@ -20441,20 +20438,19 @@
             "survivalRate": 92.0
           },
           {
-            "name": "Rhyperior (D-Max)",
+            "name": "Sandslash (D-Max)",
             "types": [
-              "Ground",
-              "Rock"
+              "Ground"
             ],
-            "fast": "Mud Slap",
+            "fast": "Sand Attack",
             "charged": "Earthquake",
             "maxMove": "Max Quake",
             "role": "attacker",
-            "dps": 75.3,
-            "tdo": 29344.0,
-            "ttw": 397.1,
+            "dps": 79.6,
+            "tdo": 29596.0,
+            "ttw": 370.2,
             "faints": 1,
-            "survivalRate": 80.0
+            "survivalRate": 74.0
           },
           {
             "name": "Latias (D-Max)",
@@ -20486,6 +20482,22 @@
             "ttw": 362.3,
             "faints": 1,
             "survivalRate": 82.0
+          },
+          {
+            "name": "Rhyperior (D-Max)",
+            "types": [
+              "Ground",
+              "Rock"
+            ],
+            "fast": "Mud Slap",
+            "charged": "Earthquake",
+            "maxMove": "Max Quake",
+            "role": "attacker",
+            "dps": 75.3,
+            "tdo": 29344.0,
+            "ttw": 397.1,
+            "faints": 1,
+            "survivalRate": 80.0
           },
           {
             "name": "Rhydon (D-Max)",
@@ -20551,21 +20563,6 @@
             "survivalRate": 30.0
           },
           {
-            "name": "Kingler (D-Max)",
-            "types": [
-              "Water"
-            ],
-            "fast": "Mud Shot",
-            "charged": "Crabhammer",
-            "maxMove": "Max Quake",
-            "role": "attacker",
-            "dps": 67.7,
-            "tdo": 22085.0,
-            "ttw": 450.3,
-            "faints": 2,
-            "survivalRate": 26.0
-          },
-          {
             "name": "Regirock (D-Max)",
             "types": [
               "Rock"
@@ -20594,6 +20591,21 @@
             "ttw": 348.9,
             "faints": 1,
             "survivalRate": 84.0
+          },
+          {
+            "name": "Kingler (D-Max)",
+            "types": [
+              "Water"
+            ],
+            "fast": "Mud Shot",
+            "charged": "Crabhammer",
+            "maxMove": "Max Quake",
+            "role": "attacker",
+            "dps": 67.7,
+            "tdo": 22085.0,
+            "ttw": 450.3,
+            "faints": 2,
+            "survivalRate": 26.0
           },
           {
             "name": "Kabutops (D-Max)",
@@ -20625,22 +20637,6 @@
             "tdo": 22338.0,
             "ttw": 510.8,
             "faints": 2,
-            "survivalRate": 24.0
-          },
-          {
-            "name": "Latios (D-Max)",
-            "types": [
-              "Dragon",
-              "Psychic"
-            ],
-            "fast": "Zen Headbutt",
-            "charged": "Luster Purge",
-            "maxMove": "Max Mindstorm",
-            "role": "attacker",
-            "dps": 55.7,
-            "tdo": 24809.0,
-            "ttw": 558.6,
-            "faints": 3,
             "survivalRate": 24.0
           }
         ],
@@ -20766,20 +20762,19 @@
             "survivalRate": 98.0
           },
           {
-            "name": "Rhyperior (D-Max)",
+            "name": "Sandslash (D-Max)",
             "types": [
-              "Ground",
-              "Rock"
+              "Ground"
             ],
-            "fast": "Mud Slap",
+            "fast": "Sand Attack",
             "charged": "Earthquake",
             "maxMove": "Max Quake",
             "role": "attacker",
-            "dps": 93.6,
-            "tdo": 29816.0,
-            "ttw": 323.1,
+            "dps": 100.4,
+            "tdo": 30049.0,
+            "ttw": 300.0,
             "faints": 1,
-            "survivalRate": 88.0
+            "survivalRate": 96.0
           },
           {
             "name": "Latias (D-Max)",
@@ -20811,6 +20806,22 @@
             "ttw": 342.8,
             "faints": 0,
             "survivalRate": 98.0
+          },
+          {
+            "name": "Rhyperior (D-Max)",
+            "types": [
+              "Ground",
+              "Rock"
+            ],
+            "fast": "Mud Slap",
+            "charged": "Earthquake",
+            "maxMove": "Max Quake",
+            "role": "attacker",
+            "dps": 93.6,
+            "tdo": 29816.0,
+            "ttw": 323.1,
+            "faints": 1,
+            "survivalRate": 88.0
           },
           {
             "name": "Kingler (D-Max)",
@@ -20875,22 +20886,6 @@
             "survivalRate": 42.0
           },
           {
-            "name": "Gallade (D-Max)",
-            "types": [
-              "Psychic",
-              "Fighting"
-            ],
-            "fast": "Psycho Cut",
-            "charged": "Psychic",
-            "maxMove": "Max Mindstorm",
-            "role": "attacker",
-            "dps": 71.0,
-            "tdo": 25912.0,
-            "ttw": 426.7,
-            "faints": 2,
-            "survivalRate": 42.0
-          },
-          {
             "name": "Regirock (D-Max)",
             "types": [
               "Rock"
@@ -20919,6 +20914,22 @@
             "ttw": 383.1,
             "faints": 1,
             "survivalRate": 78.0
+          },
+          {
+            "name": "Gallade (D-Max)",
+            "types": [
+              "Psychic",
+              "Fighting"
+            ],
+            "fast": "Psycho Cut",
+            "charged": "Psychic",
+            "maxMove": "Max Mindstorm",
+            "role": "attacker",
+            "dps": 71.0,
+            "tdo": 25912.0,
+            "ttw": 426.7,
+            "faints": 2,
+            "survivalRate": 42.0
           },
           {
             "name": "Kabutops (D-Max)",
@@ -20950,22 +20961,6 @@
             "tdo": 27013.0,
             "ttw": 441.4,
             "faints": 2,
-            "survivalRate": 38.0
-          },
-          {
-            "name": "Lugia (D-Max)",
-            "types": [
-              "Psychic",
-              "Flying"
-            ],
-            "fast": "Extrasensory",
-            "charged": "Futuresight",
-            "maxMove": "Max Mindstorm",
-            "role": "attacker",
-            "dps": 52.3,
-            "tdo": 22570.0,
-            "ttw": 590.9,
-            "faints": 3,
             "survivalRate": 38.0
           }
         ],
@@ -21003,20 +20998,19 @@
             "survivalRate": 100.0
           },
           {
-            "name": "Rhyperior (D-Max)",
+            "name": "Sandslash (D-Max)",
             "types": [
-              "Ground",
-              "Rock"
+              "Ground"
             ],
-            "fast": "Mud Slap",
+            "fast": "Sand Attack",
             "charged": "Earthquake",
             "maxMove": "Max Quake",
             "role": "attacker",
-            "dps": 82.4,
-            "tdo": 29955.0,
-            "ttw": 360.7,
+            "dps": 85.9,
+            "tdo": 30111.0,
+            "ttw": 349.8,
             "faints": 1,
-            "survivalRate": 82.0
+            "survivalRate": 94.0
           },
           {
             "name": "Latias (D-Max)",
@@ -21048,6 +21042,22 @@
             "ttw": 335.5,
             "faints": 0,
             "survivalRate": 100.0
+          },
+          {
+            "name": "Rhyperior (D-Max)",
+            "types": [
+              "Ground",
+              "Rock"
+            ],
+            "fast": "Mud Slap",
+            "charged": "Earthquake",
+            "maxMove": "Max Quake",
+            "role": "attacker",
+            "dps": 82.4,
+            "tdo": 29955.0,
+            "ttw": 360.7,
+            "faints": 1,
+            "survivalRate": 82.0
           },
           {
             "name": "Rhydon (D-Max)",
@@ -21112,22 +21122,6 @@
             "survivalRate": 40.0
           },
           {
-            "name": "Gallade (D-Max)",
-            "types": [
-              "Psychic",
-              "Fighting"
-            ],
-            "fast": "Psycho Cut",
-            "charged": "Synchronoise",
-            "maxMove": "Max Mindstorm",
-            "role": "attacker",
-            "dps": 64.5,
-            "tdo": 26055.0,
-            "ttw": 468.3,
-            "faints": 2,
-            "survivalRate": 40.0
-          },
-          {
             "name": "Regirock (D-Max)",
             "types": [
               "Rock"
@@ -21156,6 +21150,22 @@
             "ttw": 376.8,
             "faints": 1,
             "survivalRate": 72.0
+          },
+          {
+            "name": "Gallade (D-Max)",
+            "types": [
+              "Psychic",
+              "Fighting"
+            ],
+            "fast": "Psycho Cut",
+            "charged": "Synchronoise",
+            "maxMove": "Max Mindstorm",
+            "role": "attacker",
+            "dps": 64.5,
+            "tdo": 26055.0,
+            "ttw": 468.3,
+            "faints": 2,
+            "survivalRate": 40.0
           },
           {
             "name": "Lugia (D-Max)",
@@ -21188,22 +21198,6 @@
             "ttw": 494.1,
             "faints": 2,
             "survivalRate": 38.0
-          },
-          {
-            "name": "Ho-Oh (D-Max)",
-            "types": [
-              "Fire",
-              "Flying"
-            ],
-            "fast": "Extrasensory",
-            "charged": "Earthquake",
-            "maxMove": "Max Mindstorm",
-            "role": "attacker",
-            "dps": 51.5,
-            "tdo": 23033.0,
-            "ttw": 592.3,
-            "faints": 3,
-            "survivalRate": 36.0
           }
         ],
         "team_composition": {
@@ -25789,6 +25783,1126 @@
               "maxMove": "Max Spirit",
               "dps": 23.8,
               "tdo": 8855.0
+            }
+          }
+        }
+      }
+    },
+    "Sandshrew (Alola)": {
+      "types": [
+        "Ice",
+        "Steel"
+      ],
+      "tier": "D-Max T1",
+      "cpStandard": 739,
+      "cpBoosted": 923,
+      "strategy_guide": "Sandshrew (Alola) is a Ice/Steel-type Max Battle boss. Build a team of strong Max Attackers with super-effective Max Moves. Coordinate Max Meter charging with fast attacks, swap to a defensive tank when targeted, and unleash Max Phase attacks.",
+      "l40": {
+        "standard": [
+          {
+            "name": "Charizard (G-Max)",
+            "types": [
+              "Fire",
+              "Flying"
+            ],
+            "fast": "Fire Spin",
+            "charged": "Blast Burn",
+            "maxMove": "G-Max Wildfire",
+            "role": "attacker",
+            "dps": 370.0,
+            "tdo": 2891.0,
+            "ttw": 7.8,
+            "faints": 0,
+            "survivalRate": 100.0
+          },
+          {
+            "name": "Charizard (D-Max)",
+            "types": [
+              "Fire",
+              "Flying"
+            ],
+            "fast": "Fire Spin",
+            "charged": "Blast Burn",
+            "maxMove": "Max Flare",
+            "role": "attacker",
+            "dps": 303.9,
+            "tdo": 2445.0,
+            "ttw": 8.0,
+            "faints": 0,
+            "survivalRate": 100.0
+          },
+          {
+            "name": "Urshifu (Single Strike D-Max)",
+            "types": [
+              "Fighting",
+              "Dark"
+            ],
+            "fast": "Rock Smash",
+            "charged": "Dynamic Punch",
+            "maxMove": "Max Knuckle",
+            "role": "attacker",
+            "dps": 277.4,
+            "tdo": 2623.0,
+            "ttw": 9.5,
+            "faints": 0,
+            "survivalRate": 100.0
+          },
+          {
+            "name": "Zamazenta (Crowned Shield)",
+            "types": [
+              "Fighting",
+              "Steel"
+            ],
+            "fast": "Metal Claw",
+            "charged": "Close Combat",
+            "maxMove": "Max Guard",
+            "role": "tank",
+            "dps": 162.2,
+            "tdo": 2791.0,
+            "ttw": 17.2,
+            "faints": 0,
+            "survivalRate": 100.0
+          },
+          {
+            "name": "Blissey (D-Max)",
+            "types": [
+              "Normal"
+            ],
+            "fast": "Pound",
+            "charged": "Wild Charge",
+            "maxMove": "Max Spirit",
+            "role": "healer",
+            "dps": 67.6,
+            "tdo": 2500.0,
+            "ttw": 37.0,
+            "faints": 0,
+            "survivalRate": 100.0
+          },
+          {
+            "name": "Urshifu (Rapid Strike D-Max)",
+            "types": [
+              "Fighting",
+              "Water"
+            ],
+            "fast": "Rock Smash",
+            "charged": "Dynamic Punch",
+            "maxMove": "Max Knuckle",
+            "role": "attacker",
+            "dps": 277.4,
+            "tdo": 2623.0,
+            "ttw": 9.5,
+            "faints": 0,
+            "survivalRate": 100.0
+          },
+          {
+            "name": "Magmar (D-Max)",
+            "types": [
+              "Fire"
+            ],
+            "fast": "Karate Chop",
+            "charged": "Fire Blast",
+            "maxMove": "Max Knuckle",
+            "role": "attacker",
+            "dps": 199.0,
+            "tdo": 2068.0,
+            "ttw": 10.4,
+            "faints": 0,
+            "survivalRate": 100.0
+          },
+          {
+            "name": "Machamp (G-Max)",
+            "types": [
+              "Fighting"
+            ],
+            "fast": "Counter",
+            "charged": "Dynamic Punch",
+            "maxMove": "G-Max Chi Strike",
+            "role": "attacker",
+            "dps": 261.2,
+            "tdo": 2983.0,
+            "ttw": 11.4,
+            "faints": 0,
+            "survivalRate": 100.0
+          },
+          {
+            "name": "Machamp (D-Max)",
+            "types": [
+              "Fighting"
+            ],
+            "fast": "Counter",
+            "charged": "Dynamic Punch",
+            "maxMove": "Max Knuckle",
+            "role": "attacker",
+            "dps": 216.1,
+            "tdo": 2516.0,
+            "ttw": 11.6,
+            "faints": 0,
+            "survivalRate": 100.0
+          },
+          {
+            "name": "Gallade (D-Max)",
+            "types": [
+              "Psychic",
+              "Fighting"
+            ],
+            "fast": "Low Kick",
+            "charged": "Sacred Sword",
+            "maxMove": "Max Knuckle",
+            "role": "attacker",
+            "dps": 215.2,
+            "tdo": 2510.0,
+            "ttw": 11.7,
+            "faints": 0,
+            "survivalRate": 100.0
+          },
+          {
+            "name": "Registeel (D-Max)",
+            "types": [
+              "Steel"
+            ],
+            "fast": "Metal Claw",
+            "charged": "Focus Blast",
+            "maxMove": "Max Guard",
+            "role": "tank",
+            "dps": 93.5,
+            "tdo": 2717.0,
+            "ttw": 29.1,
+            "faints": 0,
+            "survivalRate": 100.0
+          },
+          {
+            "name": "Chansey (D-Max)",
+            "types": [
+              "Normal"
+            ],
+            "fast": "Pound",
+            "charged": "Hyper Beam",
+            "maxMove": "Max Spirit",
+            "role": "healer",
+            "dps": 51.9,
+            "tdo": 2299.0,
+            "ttw": 44.3,
+            "faints": 0,
+            "survivalRate": 100.0
+          },
+          {
+            "name": "Flareon (D-Max)",
+            "types": [
+              "Fire"
+            ],
+            "fast": "Fire Spin",
+            "charged": "Flamethrower",
+            "maxMove": "Max Flare",
+            "role": "attacker",
+            "dps": 216.4,
+            "tdo": 2603.0,
+            "ttw": 12.0,
+            "faints": 0,
+            "survivalRate": 100.0
+          },
+          {
+            "name": "Magmortar (D-Max)",
+            "types": [
+              "Fire"
+            ],
+            "fast": "Fire Spin",
+            "charged": "Fire Punch",
+            "maxMove": "Max Flare",
+            "role": "attacker",
+            "dps": 223.6,
+            "tdo": 2703.0,
+            "ttw": 12.1,
+            "faints": 0,
+            "survivalRate": 100.0
+          },
+          {
+            "name": "Centiskorch (G-Max)",
+            "types": [
+              "Fire",
+              "Bug"
+            ],
+            "fast": "Ember",
+            "charged": "Heat Wave",
+            "maxMove": "G-Max Centiferno",
+            "role": "attacker",
+            "dps": 227.1,
+            "tdo": 2867.0,
+            "ttw": 12.6,
+            "faints": 0,
+            "survivalRate": 100.0
+          }
+        ],
+        "dodging": [
+          {
+            "name": "Charizard (G-Max)",
+            "types": [
+              "Fire",
+              "Flying"
+            ],
+            "fast": "Fire Spin",
+            "charged": "Blast Burn",
+            "maxMove": "G-Max Wildfire",
+            "role": "attacker",
+            "dps": 370.0,
+            "tdo": 2891.0,
+            "ttw": 7.8,
+            "faints": 0,
+            "survivalRate": 100.0
+          },
+          {
+            "name": "Charizard (D-Max)",
+            "types": [
+              "Fire",
+              "Flying"
+            ],
+            "fast": "Fire Spin",
+            "charged": "Blast Burn",
+            "maxMove": "Max Flare",
+            "role": "attacker",
+            "dps": 303.9,
+            "tdo": 2445.0,
+            "ttw": 8.0,
+            "faints": 0,
+            "survivalRate": 100.0
+          },
+          {
+            "name": "Urshifu (Single Strike D-Max)",
+            "types": [
+              "Fighting",
+              "Dark"
+            ],
+            "fast": "Rock Smash",
+            "charged": "Dynamic Punch",
+            "maxMove": "Max Knuckle",
+            "role": "attacker",
+            "dps": 277.4,
+            "tdo": 2623.0,
+            "ttw": 9.5,
+            "faints": 0,
+            "survivalRate": 100.0
+          },
+          {
+            "name": "Zamazenta (Crowned Shield)",
+            "types": [
+              "Fighting",
+              "Steel"
+            ],
+            "fast": "Metal Claw",
+            "charged": "Close Combat",
+            "maxMove": "Max Guard",
+            "role": "tank",
+            "dps": 166.3,
+            "tdo": 2785.0,
+            "ttw": 16.7,
+            "faints": 0,
+            "survivalRate": 100.0
+          },
+          {
+            "name": "Blissey (D-Max)",
+            "types": [
+              "Normal"
+            ],
+            "fast": "Pound",
+            "charged": "Wild Charge",
+            "maxMove": "Max Spirit",
+            "role": "healer",
+            "dps": 74.5,
+            "tdo": 2499.0,
+            "ttw": 33.6,
+            "faints": 0,
+            "survivalRate": 100.0
+          },
+          {
+            "name": "Urshifu (Rapid Strike D-Max)",
+            "types": [
+              "Fighting",
+              "Water"
+            ],
+            "fast": "Rock Smash",
+            "charged": "Dynamic Punch",
+            "maxMove": "Max Knuckle",
+            "role": "attacker",
+            "dps": 277.4,
+            "tdo": 2623.0,
+            "ttw": 9.5,
+            "faints": 0,
+            "survivalRate": 100.0
+          },
+          {
+            "name": "Magmar (D-Max)",
+            "types": [
+              "Fire"
+            ],
+            "fast": "Karate Chop",
+            "charged": "Fire Blast",
+            "maxMove": "Max Knuckle",
+            "role": "attacker",
+            "dps": 199.0,
+            "tdo": 2068.0,
+            "ttw": 10.4,
+            "faints": 0,
+            "survivalRate": 100.0
+          },
+          {
+            "name": "Machamp (G-Max)",
+            "types": [
+              "Fighting"
+            ],
+            "fast": "Counter",
+            "charged": "Dynamic Punch",
+            "maxMove": "G-Max Chi Strike",
+            "role": "attacker",
+            "dps": 264.7,
+            "tdo": 2985.0,
+            "ttw": 11.3,
+            "faints": 0,
+            "survivalRate": 100.0
+          },
+          {
+            "name": "Machamp (D-Max)",
+            "types": [
+              "Fighting"
+            ],
+            "fast": "Counter",
+            "charged": "Dynamic Punch",
+            "maxMove": "Max Knuckle",
+            "role": "attacker",
+            "dps": 219.0,
+            "tdo": 2518.0,
+            "ttw": 11.5,
+            "faints": 0,
+            "survivalRate": 100.0
+          },
+          {
+            "name": "Flareon (D-Max)",
+            "types": [
+              "Fire"
+            ],
+            "fast": "Ember",
+            "charged": "Overheat",
+            "maxMove": "Max Flare",
+            "role": "attacker",
+            "dps": 259.6,
+            "tdo": 2985.0,
+            "ttw": 11.5,
+            "faints": 0,
+            "survivalRate": 100.0
+          },
+          {
+            "name": "Registeel (D-Max)",
+            "types": [
+              "Steel"
+            ],
+            "fast": "Metal Claw",
+            "charged": "Focus Blast",
+            "maxMove": "Max Guard",
+            "role": "tank",
+            "dps": 106.3,
+            "tdo": 2879.0,
+            "ttw": 27.1,
+            "faints": 0,
+            "survivalRate": 100.0
+          },
+          {
+            "name": "Chansey (D-Max)",
+            "types": [
+              "Normal"
+            ],
+            "fast": "Pound",
+            "charged": "Hyper Beam",
+            "maxMove": "Max Spirit",
+            "role": "healer",
+            "dps": 57.4,
+            "tdo": 2320.0,
+            "ttw": 40.4,
+            "faints": 0,
+            "survivalRate": 100.0
+          },
+          {
+            "name": "Gallade (D-Max)",
+            "types": [
+              "Psychic",
+              "Fighting"
+            ],
+            "fast": "Low Kick",
+            "charged": "Sacred Sword",
+            "maxMove": "Max Knuckle",
+            "role": "attacker",
+            "dps": 218.0,
+            "tdo": 2511.0,
+            "ttw": 11.5,
+            "faints": 0,
+            "survivalRate": 100.0
+          },
+          {
+            "name": "Magmortar (D-Max)",
+            "types": [
+              "Fire"
+            ],
+            "fast": "Fire Spin",
+            "charged": "Fire Punch",
+            "maxMove": "Max Flare",
+            "role": "attacker",
+            "dps": 230.5,
+            "tdo": 2722.0,
+            "ttw": 11.8,
+            "faints": 0,
+            "survivalRate": 100.0
+          },
+          {
+            "name": "Centiskorch (G-Max)",
+            "types": [
+              "Fire",
+              "Bug"
+            ],
+            "fast": "Ember",
+            "charged": "Heat Wave",
+            "maxMove": "G-Max Centiferno",
+            "role": "attacker",
+            "dps": 240.8,
+            "tdo": 2851.0,
+            "ttw": 11.8,
+            "faints": 0,
+            "survivalRate": 100.0
+          }
+        ],
+        "team_composition": {
+          "standard": {
+            "min_players_needed": 1,
+            "strategy_label": "1 Attacker + 1 Tank + 1 Healer",
+            "slot1": {
+              "name": "Charizard (G-Max)",
+              "types": [
+                "Fire",
+                "Flying"
+              ],
+              "role": "attacker",
+              "fast": "Fire Spin",
+              "charged": "Blast Burn",
+              "maxMove": "G-Max Wildfire",
+              "dps": 370.0,
+              "tdo": 2891.0
+            },
+            "slot2": {
+              "name": "Zamazenta (Crowned Shield)",
+              "types": [
+                "Fighting",
+                "Steel"
+              ],
+              "role": "tank",
+              "fast": "Metal Claw",
+              "charged": "Close Combat",
+              "maxMove": "Max Guard",
+              "dps": 162.2,
+              "tdo": 2791.0
+            },
+            "slot3": {
+              "name": "Blissey (D-Max)",
+              "types": [
+                "Normal"
+              ],
+              "role": "healer",
+              "fast": "Pound",
+              "charged": "Wild Charge",
+              "maxMove": "Max Spirit",
+              "dps": 67.6,
+              "tdo": 2500.0
+            }
+          },
+          "dodging": {
+            "min_players_needed": 1,
+            "strategy_label": "1 Attacker + 1 Tank + 1 Healer",
+            "slot1": {
+              "name": "Charizard (G-Max)",
+              "types": [
+                "Fire",
+                "Flying"
+              ],
+              "role": "attacker",
+              "fast": "Fire Spin",
+              "charged": "Blast Burn",
+              "maxMove": "G-Max Wildfire",
+              "dps": 370.0,
+              "tdo": 2891.0
+            },
+            "slot2": {
+              "name": "Zamazenta (Crowned Shield)",
+              "types": [
+                "Fighting",
+                "Steel"
+              ],
+              "role": "tank",
+              "fast": "Metal Claw",
+              "charged": "Close Combat",
+              "maxMove": "Max Guard",
+              "dps": 166.3,
+              "tdo": 2785.0
+            },
+            "slot3": {
+              "name": "Blissey (D-Max)",
+              "types": [
+                "Normal"
+              ],
+              "role": "healer",
+              "fast": "Pound",
+              "charged": "Wild Charge",
+              "maxMove": "Max Spirit",
+              "dps": 74.5,
+              "tdo": 2499.0
+            }
+          }
+        }
+      },
+      "l50": {
+        "standard": [
+          {
+            "name": "Charizard (G-Max)",
+            "types": [
+              "Fire",
+              "Flying"
+            ],
+            "fast": "Fire Spin",
+            "charged": "Blast Burn",
+            "maxMove": "G-Max Wildfire",
+            "role": "attacker",
+            "dps": 398.8,
+            "tdo": 3075.0,
+            "ttw": 7.7,
+            "faints": 0,
+            "survivalRate": 100.0
+          },
+          {
+            "name": "Urshifu (Rapid Strike D-Max)",
+            "types": [
+              "Fighting",
+              "Water"
+            ],
+            "fast": "Counter",
+            "charged": "Dynamic Punch",
+            "maxMove": "Max Knuckle",
+            "role": "attacker",
+            "dps": 349.3,
+            "tdo": 2752.0,
+            "ttw": 7.9,
+            "faints": 0,
+            "survivalRate": 100.0
+          },
+          {
+            "name": "Urshifu (Single Strike D-Max)",
+            "types": [
+              "Fighting",
+              "Dark"
+            ],
+            "fast": "Counter",
+            "charged": "Dynamic Punch",
+            "maxMove": "Max Knuckle",
+            "role": "attacker",
+            "dps": 349.3,
+            "tdo": 2752.0,
+            "ttw": 7.9,
+            "faints": 0,
+            "survivalRate": 100.0
+          },
+          {
+            "name": "Zamazenta (Crowned Shield)",
+            "types": [
+              "Fighting",
+              "Steel"
+            ],
+            "fast": "Metal Claw",
+            "charged": "Close Combat",
+            "maxMove": "Max Guard",
+            "role": "tank",
+            "dps": 183.1,
+            "tdo": 2965.0,
+            "ttw": 16.2,
+            "faints": 0,
+            "survivalRate": 100.0
+          },
+          {
+            "name": "Blissey (D-Max)",
+            "types": [
+              "Normal"
+            ],
+            "fast": "Pound",
+            "charged": "Wild Charge",
+            "maxMove": "Max Spirit",
+            "role": "healer",
+            "dps": 77.0,
+            "tdo": 2674.0,
+            "ttw": 34.7,
+            "faints": 0,
+            "survivalRate": 100.0
+          },
+          {
+            "name": "Charizard (D-Max)",
+            "types": [
+              "Fire",
+              "Flying"
+            ],
+            "fast": "Fire Spin",
+            "charged": "Blast Burn",
+            "maxMove": "Max Flare",
+            "role": "attacker",
+            "dps": 328.7,
+            "tdo": 2601.0,
+            "ttw": 7.9,
+            "faints": 0,
+            "survivalRate": 100.0
+          },
+          {
+            "name": "Gallade (D-Max)",
+            "types": [
+              "Psychic",
+              "Fighting"
+            ],
+            "fast": "Low Kick",
+            "charged": "Sacred Sword",
+            "maxMove": "Max Knuckle",
+            "role": "attacker",
+            "dps": 263.6,
+            "tdo": 2623.0,
+            "ttw": 9.9,
+            "faints": 0,
+            "survivalRate": 100.0
+          },
+          {
+            "name": "Hitmonlee (D-Max)",
+            "types": [
+              "Fighting"
+            ],
+            "fast": "Double Kick",
+            "charged": "Close Combat",
+            "maxMove": "Max Knuckle",
+            "role": "attacker",
+            "dps": 255.6,
+            "tdo": 2551.0,
+            "ttw": 10.0,
+            "faints": 0,
+            "survivalRate": 100.0
+          },
+          {
+            "name": "Magmar (D-Max)",
+            "types": [
+              "Fire"
+            ],
+            "fast": "Karate Chop",
+            "charged": "Fire Blast",
+            "maxMove": "Max Knuckle",
+            "role": "attacker",
+            "dps": 214.8,
+            "tdo": 2197.0,
+            "ttw": 10.2,
+            "faints": 0,
+            "survivalRate": 100.0
+          },
+          {
+            "name": "Machamp (G-Max)",
+            "types": [
+              "Fighting"
+            ],
+            "fast": "Counter",
+            "charged": "Dynamic Punch",
+            "maxMove": "G-Max Chi Strike",
+            "role": "attacker",
+            "dps": 303.7,
+            "tdo": 3109.0,
+            "ttw": 10.2,
+            "faints": 0,
+            "survivalRate": 100.0
+          },
+          {
+            "name": "Registeel (D-Max)",
+            "types": [
+              "Steel"
+            ],
+            "fast": "Metal Claw",
+            "charged": "Focus Blast",
+            "maxMove": "Max Guard",
+            "role": "tank",
+            "dps": 102.2,
+            "tdo": 2888.0,
+            "ttw": 28.3,
+            "faints": 0,
+            "survivalRate": 100.0
+          },
+          {
+            "name": "Chansey (D-Max)",
+            "types": [
+              "Normal"
+            ],
+            "fast": "Pound",
+            "charged": "Hyper Beam",
+            "maxMove": "Max Spirit",
+            "role": "healer",
+            "dps": 55.1,
+            "tdo": 2433.0,
+            "ttw": 44.1,
+            "faints": 0,
+            "survivalRate": 100.0
+          },
+          {
+            "name": "Machamp (D-Max)",
+            "types": [
+              "Fighting"
+            ],
+            "fast": "Counter",
+            "charged": "Dynamic Punch",
+            "maxMove": "Max Knuckle",
+            "role": "attacker",
+            "dps": 250.1,
+            "tdo": 2613.0,
+            "ttw": 10.4,
+            "faints": 0,
+            "survivalRate": 100.0
+          },
+          {
+            "name": "Flareon (D-Max)",
+            "types": [
+              "Fire"
+            ],
+            "fast": "Fire Spin",
+            "charged": "Flamethrower",
+            "maxMove": "Max Flare",
+            "role": "attacker",
+            "dps": 247.9,
+            "tdo": 2702.0,
+            "ttw": 10.9,
+            "faints": 0,
+            "survivalRate": 100.0
+          },
+          {
+            "name": "Passimian (D-Max)",
+            "types": [
+              "Fighting"
+            ],
+            "fast": "Counter",
+            "charged": "Brick Break",
+            "maxMove": "Max Knuckle",
+            "role": "attacker",
+            "dps": 214.4,
+            "tdo": 2521.0,
+            "ttw": 11.8,
+            "faints": 0,
+            "survivalRate": 100.0
+          }
+        ],
+        "dodging": [
+          {
+            "name": "Charizard (G-Max)",
+            "types": [
+              "Fire",
+              "Flying"
+            ],
+            "fast": "Fire Spin",
+            "charged": "Blast Burn",
+            "maxMove": "G-Max Wildfire",
+            "role": "attacker",
+            "dps": 398.8,
+            "tdo": 3075.0,
+            "ttw": 7.7,
+            "faints": 0,
+            "survivalRate": 100.0
+          },
+          {
+            "name": "Urshifu (Single Strike D-Max)",
+            "types": [
+              "Fighting",
+              "Dark"
+            ],
+            "fast": "Counter",
+            "charged": "Dynamic Punch",
+            "maxMove": "Max Knuckle",
+            "role": "attacker",
+            "dps": 349.3,
+            "tdo": 2752.0,
+            "ttw": 7.9,
+            "faints": 0,
+            "survivalRate": 100.0
+          },
+          {
+            "name": "Urshifu (Rapid Strike D-Max)",
+            "types": [
+              "Fighting",
+              "Water"
+            ],
+            "fast": "Counter",
+            "charged": "Dynamic Punch",
+            "maxMove": "Max Knuckle",
+            "role": "attacker",
+            "dps": 349.3,
+            "tdo": 2752.0,
+            "ttw": 7.9,
+            "faints": 0,
+            "survivalRate": 100.0
+          },
+          {
+            "name": "Zamazenta (Crowned Shield)",
+            "types": [
+              "Fighting",
+              "Steel"
+            ],
+            "fast": "Metal Claw",
+            "charged": "Close Combat",
+            "maxMove": "Max Guard",
+            "role": "tank",
+            "dps": 188.2,
+            "tdo": 2958.0,
+            "ttw": 15.7,
+            "faints": 0,
+            "survivalRate": 100.0
+          },
+          {
+            "name": "Blissey (D-Max)",
+            "types": [
+              "Normal"
+            ],
+            "fast": "Pound",
+            "charged": "Wild Charge",
+            "maxMove": "Max Spirit",
+            "role": "healer",
+            "dps": 84.5,
+            "tdo": 2674.0,
+            "ttw": 31.7,
+            "faints": 0,
+            "survivalRate": 100.0
+          },
+          {
+            "name": "Charizard (D-Max)",
+            "types": [
+              "Fire",
+              "Flying"
+            ],
+            "fast": "Fire Spin",
+            "charged": "Blast Burn",
+            "maxMove": "Max Flare",
+            "role": "attacker",
+            "dps": 328.7,
+            "tdo": 2601.0,
+            "ttw": 7.9,
+            "faints": 0,
+            "survivalRate": 100.0
+          },
+          {
+            "name": "Gallade (D-Max)",
+            "types": [
+              "Psychic",
+              "Fighting"
+            ],
+            "fast": "Low Kick",
+            "charged": "Sacred Sword",
+            "maxMove": "Max Knuckle",
+            "role": "attacker",
+            "dps": 263.6,
+            "tdo": 2623.0,
+            "ttw": 9.9,
+            "faints": 0,
+            "survivalRate": 100.0
+          },
+          {
+            "name": "Hitmonlee (D-Max)",
+            "types": [
+              "Fighting"
+            ],
+            "fast": "Double Kick",
+            "charged": "Close Combat",
+            "maxMove": "Max Knuckle",
+            "role": "attacker",
+            "dps": 255.6,
+            "tdo": 2551.0,
+            "ttw": 10.0,
+            "faints": 0,
+            "survivalRate": 100.0
+          },
+          {
+            "name": "Magmar (D-Max)",
+            "types": [
+              "Fire"
+            ],
+            "fast": "Karate Chop",
+            "charged": "Fire Blast",
+            "maxMove": "Max Knuckle",
+            "role": "attacker",
+            "dps": 214.8,
+            "tdo": 2197.0,
+            "ttw": 10.2,
+            "faints": 0,
+            "survivalRate": 100.0
+          },
+          {
+            "name": "Machamp (G-Max)",
+            "types": [
+              "Fighting"
+            ],
+            "fast": "Counter",
+            "charged": "Dynamic Punch",
+            "maxMove": "G-Max Chi Strike",
+            "role": "attacker",
+            "dps": 303.7,
+            "tdo": 3109.0,
+            "ttw": 10.2,
+            "faints": 0,
+            "survivalRate": 100.0
+          },
+          {
+            "name": "Registeel (D-Max)",
+            "types": [
+              "Steel"
+            ],
+            "fast": "Metal Claw",
+            "charged": "Focus Blast",
+            "maxMove": "Max Guard",
+            "role": "tank",
+            "dps": 113.1,
+            "tdo": 3019.0,
+            "ttw": 26.7,
+            "faints": 0,
+            "survivalRate": 100.0
+          },
+          {
+            "name": "Chansey (D-Max)",
+            "types": [
+              "Normal"
+            ],
+            "fast": "Pound",
+            "charged": "Hyper Beam",
+            "maxMove": "Max Spirit",
+            "role": "healer",
+            "dps": 61.3,
+            "tdo": 2455.0,
+            "ttw": 40.1,
+            "faints": 0,
+            "survivalRate": 100.0
+          },
+          {
+            "name": "Machamp (D-Max)",
+            "types": [
+              "Fighting"
+            ],
+            "fast": "Counter",
+            "charged": "Dynamic Punch",
+            "maxMove": "Max Knuckle",
+            "role": "attacker",
+            "dps": 250.1,
+            "tdo": 2613.0,
+            "ttw": 10.4,
+            "faints": 0,
+            "survivalRate": 100.0
+          },
+          {
+            "name": "Flareon (D-Max)",
+            "types": [
+              "Fire"
+            ],
+            "fast": "Fire Spin",
+            "charged": "Flamethrower",
+            "maxMove": "Max Flare",
+            "role": "attacker",
+            "dps": 247.9,
+            "tdo": 2702.0,
+            "ttw": 10.9,
+            "faints": 0,
+            "survivalRate": 100.0
+          },
+          {
+            "name": "Passimian (D-Max)",
+            "types": [
+              "Fighting"
+            ],
+            "fast": "Counter",
+            "charged": "Brick Break",
+            "maxMove": "Max Knuckle",
+            "role": "attacker",
+            "dps": 219.8,
+            "tdo": 2527.0,
+            "ttw": 11.5,
+            "faints": 0,
+            "survivalRate": 100.0
+          }
+        ],
+        "team_composition": {
+          "standard": {
+            "min_players_needed": 1,
+            "strategy_label": "1 Attacker + 1 Tank + 1 Healer",
+            "slot1": {
+              "name": "Charizard (G-Max)",
+              "types": [
+                "Fire",
+                "Flying"
+              ],
+              "role": "attacker",
+              "fast": "Fire Spin",
+              "charged": "Blast Burn",
+              "maxMove": "G-Max Wildfire",
+              "dps": 398.8,
+              "tdo": 3075.0
+            },
+            "slot2": {
+              "name": "Zamazenta (Crowned Shield)",
+              "types": [
+                "Fighting",
+                "Steel"
+              ],
+              "role": "tank",
+              "fast": "Metal Claw",
+              "charged": "Close Combat",
+              "maxMove": "Max Guard",
+              "dps": 183.1,
+              "tdo": 2965.0
+            },
+            "slot3": {
+              "name": "Blissey (D-Max)",
+              "types": [
+                "Normal"
+              ],
+              "role": "healer",
+              "fast": "Pound",
+              "charged": "Wild Charge",
+              "maxMove": "Max Spirit",
+              "dps": 77.0,
+              "tdo": 2674.0
+            }
+          },
+          "dodging": {
+            "min_players_needed": 1,
+            "strategy_label": "1 Attacker + 1 Tank + 1 Healer",
+            "slot1": {
+              "name": "Charizard (G-Max)",
+              "types": [
+                "Fire",
+                "Flying"
+              ],
+              "role": "attacker",
+              "fast": "Fire Spin",
+              "charged": "Blast Burn",
+              "maxMove": "G-Max Wildfire",
+              "dps": 398.8,
+              "tdo": 3075.0
+            },
+            "slot2": {
+              "name": "Zamazenta (Crowned Shield)",
+              "types": [
+                "Fighting",
+                "Steel"
+              ],
+              "role": "tank",
+              "fast": "Metal Claw",
+              "charged": "Close Combat",
+              "maxMove": "Max Guard",
+              "dps": 188.2,
+              "tdo": 2958.0
+            },
+            "slot3": {
+              "name": "Blissey (D-Max)",
+              "types": [
+                "Normal"
+              ],
+              "role": "healer",
+              "fast": "Pound",
+              "charged": "Wild Charge",
+              "maxMove": "Max Spirit",
+              "dps": 84.5,
+              "tdo": 2674.0
             }
           }
         }
