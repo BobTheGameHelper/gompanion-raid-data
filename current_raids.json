@@ -1,14 +1,24 @@
 {
   "bosses": [
     {
-      "name": "Bronzor",
-      "tier": "T1",
+      "name": "Charjabug",
+      "tier": "T3",
       "types": [
-        "Steel",
-        "Psychic"
+        "Bug",
+        "Electric"
       ],
-      "cp20": 344,
-      "cp25": 430
+      "cp20": 970,
+      "cp25": 1212
+    },
+    {
+      "name": "Clodsire",
+      "tier": "T3",
+      "types": [
+        "Poison",
+        "Ground"
+      ],
+      "cp20": 1115,
+      "cp25": 1394
     },
     {
       "name": "Dedenne",
@@ -30,36 +40,6 @@
       "cp25": 1504
     },
     {
-      "name": "Golem (Alola)",
-      "tier": "T3",
-      "types": [
-        "Rock",
-        "Electric"
-      ],
-      "cp20": 1685,
-      "cp25": 2106
-    },
-    {
-      "name": "Growlithe (Hisuian)",
-      "tier": "T1",
-      "types": [
-        "Fire",
-        "Rock"
-      ],
-      "cp20": 755,
-      "cp25": 944
-    },
-    {
-      "name": "Helioptile",
-      "tier": "T1",
-      "types": [
-        "Electric",
-        "Normal"
-      ],
-      "cp20": 533,
-      "cp25": 666
-    },
-    {
       "name": "Ho-Oh",
       "tier": "T5",
       "types": [
@@ -78,26 +58,6 @@
       ],
       "cp20": 2115,
       "cp25": 2644
-    },
-    {
-      "name": "Magneton",
-      "tier": "T3",
-      "types": [
-        "Electric",
-        "Steel"
-      ],
-      "cp20": 1420,
-      "cp25": 1775
-    },
-    {
-      "name": "Marowak (Alola)",
-      "tier": "T3",
-      "types": [
-        "Fire",
-        "Ghost"
-      ],
-      "cp20": 1048,
-      "cp25": 1311
     },
     {
       "name": "Rolycoly",
@@ -184,6 +144,33 @@
       ],
       "cp20": 1204,
       "cp25": 1506
+    },
+    {
+      "name": "Sudowoodo",
+      "tier": "T3",
+      "types": [
+        "Rock"
+      ],
+      "cp20": 1227,
+      "cp25": 1534
+    },
+    {
+      "name": "Tangrowth",
+      "tier": "T3",
+      "types": [
+        "Grass"
+      ],
+      "cp20": 1731,
+      "cp25": 2164
+    },
+    {
+      "name": "Wooloo",
+      "tier": "T1",
+      "types": [
+        "Normal"
+      ],
+      "cp20": 403,
+      "cp25": 504
     }
   ]
 }
