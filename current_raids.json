@@ -1,34 +1,13 @@
 {
   "bosses": [
     {
-      "name": "Charjabug",
+      "name": "Absol",
       "tier": "T3",
       "types": [
-        "Bug",
-        "Electric"
+        "Dark"
       ],
-      "cp20": 970,
-      "cp25": 1212
-    },
-    {
-      "name": "Clodsire",
-      "tier": "T3",
-      "types": [
-        "Poison",
-        "Ground"
-      ],
-      "cp20": 1115,
-      "cp25": 1394
-    },
-    {
-      "name": "Dedenne",
-      "tier": "T1",
-      "types": [
-        "Electric",
-        "Fairy"
-      ],
-      "cp20": 1051,
-      "cp25": 1314
+      "cp20": 1443,
+      "cp25": 1804
     },
     {
       "name": "Falinks (MEGA)",
@@ -47,6 +26,26 @@
       ],
       "cp20": 1203,
       "cp25": 1504
+    },
+    {
+      "name": "Hoothoot",
+      "tier": "T1",
+      "types": [
+        "Normal",
+        "Flying"
+      ],
+      "cp20": 387,
+      "cp25": 484
+    },
+    {
+      "name": "Jigglypuff",
+      "tier": "T1",
+      "types": [
+        "Normal",
+        "Fairy"
+      ],
+      "cp20": 413,
+      "cp25": 517
     },
     {
       "name": "Landorus (Therian)",
@@ -69,13 +68,32 @@
       "cp25": 2644
     },
     {
-      "name": "Rolycoly",
+      "name": "Pikachu",
       "tier": "T1",
       "types": [
-        "Rock"
+        "Electric"
       ],
-      "cp20": 349,
-      "cp25": 437
+      "cp20": 536,
+      "cp25": 669
+    },
+    {
+      "name": "Primeape",
+      "tier": "T3",
+      "types": [
+        "Fighting"
+      ],
+      "cp20": 1307,
+      "cp25": 1634
+    },
+    {
+      "name": "Raichu (Alola)",
+      "tier": "T3",
+      "types": [
+        "Electric",
+        "Psychic"
+      ],
+      "cp20": 1306,
+      "cp25": 1633
     },
     {
       "name": "Shadow Cacnea",
@@ -145,24 +163,6 @@
       "cp25": 1546
     },
     {
-      "name": "Sudowoodo",
-      "tier": "T3",
-      "types": [
-        "Rock"
-      ],
-      "cp20": 1227,
-      "cp25": 1534
-    },
-    {
-      "name": "Tangrowth",
-      "tier": "T3",
-      "types": [
-        "Grass"
-      ],
-      "cp20": 1731,
-      "cp25": 2164
-    },
-    {
       "name": "Thundurus (Therian)",
       "tier": "T5",
       "types": [
@@ -180,15 +180,6 @@
       ],
       "cp20": 1837,
       "cp25": 2296
-    },
-    {
-      "name": "Wooloo",
-      "tier": "T1",
-      "types": [
-        "Normal"
-      ],
-      "cp20": 403,
-      "cp25": 504
     }
   ]
 }
