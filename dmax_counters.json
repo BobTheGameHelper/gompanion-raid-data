@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-30T12:01:48.797160Z",
+  "generated_at": "2026-12-30T18:21:12.871157Z",
   "bosses": {
     "Bulbasaur": {
       "types": [
@@ -25783,6 +25783,1115 @@
               "maxMove": "Max Spirit",
               "dps": 23.8,
               "tdo": 8855.0
+            }
+          }
+        }
+      }
+    },
+    "Magikarp": {
+      "types": [
+        "Water"
+      ],
+      "tier": "D-Max T2",
+      "cpStandard": 157,
+      "cpBoosted": 196,
+      "strategy_guide": "Magikarp is a Water-type Max Battle boss. Build a team of strong Max Attackers with super-effective Max Moves. Coordinate Max Meter charging with fast attacks, swap to a defensive tank when targeted, and unleash Max Phase attacks.",
+      "l40": {
+        "standard": [
+          {
+            "name": "Electivire (D-Max)",
+            "types": [
+              "Electric"
+            ],
+            "fast": "Thunder Shock",
+            "charged": "Wild Charge",
+            "maxMove": "Max Lightning",
+            "role": "attacker",
+            "dps": 198.5,
+            "tdo": 6197.0,
+            "ttw": 31.2,
+            "faints": 0,
+            "survivalRate": 100.0
+          },
+          {
+            "name": "Zapdos (D-Max)",
+            "types": [
+              "Electric",
+              "Flying"
+            ],
+            "fast": "Thunder Shock",
+            "charged": "Thunderbolt",
+            "maxMove": "Max Lightning",
+            "role": "attacker",
+            "dps": 194.8,
+            "tdo": 6121.0,
+            "ttw": 31.4,
+            "faints": 0,
+            "survivalRate": 100.0
+          },
+          {
+            "name": "Rillaboom (G-Max)",
+            "types": [
+              "Grass"
+            ],
+            "fast": "Razor Leaf",
+            "charged": "Drum Beating",
+            "maxMove": "G-Max Drum Solo",
+            "role": "attacker",
+            "dps": 178.2,
+            "tdo": 5614.0,
+            "ttw": 31.5,
+            "faints": 0,
+            "survivalRate": 100.0
+          },
+          {
+            "name": "Zamazenta (Crowned Shield)",
+            "types": [
+              "Fighting",
+              "Steel"
+            ],
+            "fast": "Metal Claw",
+            "charged": "Behemoth Bash",
+            "maxMove": "Max Guard",
+            "role": "tank",
+            "dps": 79.7,
+            "tdo": 5055.0,
+            "ttw": 63.5,
+            "faints": 0,
+            "survivalRate": 100.0
+          },
+          {
+            "name": "Blissey (D-Max)",
+            "types": [
+              "Normal"
+            ],
+            "fast": "Pound",
+            "charged": "Wild Charge",
+            "maxMove": "Max Spirit",
+            "role": "healer",
+            "dps": 124.0,
+            "tdo": 5320.0,
+            "ttw": 42.9,
+            "faints": 0,
+            "survivalRate": 100.0
+          },
+          {
+            "name": "Raikou (D-Max)",
+            "types": [
+              "Electric"
+            ],
+            "fast": "Thunder Shock",
+            "charged": "Wild Charge",
+            "maxMove": "Max Lightning",
+            "role": "attacker",
+            "dps": 190.1,
+            "tdo": 5993.0,
+            "ttw": 31.5,
+            "faints": 0,
+            "survivalRate": 100.0
+          },
+          {
+            "name": "Rillaboom (D-Max)",
+            "types": [
+              "Grass"
+            ],
+            "fast": "Razor Leaf",
+            "charged": "Drum Beating",
+            "maxMove": "Max Overgrowth",
+            "role": "attacker",
+            "dps": 187.4,
+            "tdo": 6183.0,
+            "ttw": 33.0,
+            "faints": 0,
+            "survivalRate": 100.0
+          },
+          {
+            "name": "Toxtricity (G-Max)",
+            "types": [
+              "Electric",
+              "Poison"
+            ],
+            "fast": "Spark",
+            "charged": "Wild Charge",
+            "maxMove": "G-Max Stun Shock",
+            "role": "attacker",
+            "dps": 162.6,
+            "tdo": 5412.0,
+            "ttw": 33.3,
+            "faints": 0,
+            "survivalRate": 100.0
+          },
+          {
+            "name": "Jolteon (D-Max)",
+            "types": [
+              "Electric"
+            ],
+            "fast": "Thunder Shock",
+            "charged": "Zap Cannon",
+            "maxMove": "Max Lightning",
+            "role": "attacker",
+            "dps": 166.4,
+            "tdo": 5559.0,
+            "ttw": 33.4,
+            "faints": 0,
+            "survivalRate": 100.0
+          },
+          {
+            "name": "Tsareena (D-Max)",
+            "types": [
+              "Grass"
+            ],
+            "fast": "Magical Leaf",
+            "charged": "Grass Knot",
+            "maxMove": "Max Overgrowth",
+            "role": "attacker",
+            "dps": 174.5,
+            "tdo": 5874.0,
+            "ttw": 33.7,
+            "faints": 0,
+            "survivalRate": 100.0
+          },
+          {
+            "name": "Regirock (D-Max)",
+            "types": [
+              "Rock"
+            ],
+            "fast": "Lock On",
+            "charged": "Zap Cannon",
+            "maxMove": "Max Guard",
+            "role": "tank",
+            "dps": 81.8,
+            "tdo": 5127.0,
+            "ttw": 62.7,
+            "faints": 0,
+            "survivalRate": 100.0
+          },
+          {
+            "name": "Chansey (D-Max)",
+            "types": [
+              "Normal"
+            ],
+            "fast": "Pound",
+            "charged": "Hyper Beam",
+            "maxMove": "Max Spirit",
+            "role": "healer",
+            "dps": 74.1,
+            "tdo": 5059.0,
+            "ttw": 68.3,
+            "faints": 0,
+            "survivalRate": 100.0
+          },
+          {
+            "name": "Toxtricity (D-Max)",
+            "types": [
+              "Electric",
+              "Poison"
+            ],
+            "fast": "Spark",
+            "charged": "Wild Charge",
+            "maxMove": "Max Lightning",
+            "role": "attacker",
+            "dps": 164.0,
+            "tdo": 5630.0,
+            "ttw": 34.3,
+            "faints": 0,
+            "survivalRate": 100.0
+          },
+          {
+            "name": "Electabuzz (D-Max)",
+            "types": [
+              "Electric"
+            ],
+            "fast": "Thunder Shock",
+            "charged": "Wild Charge",
+            "maxMove": "Max Lightning",
+            "role": "attacker",
+            "dps": 142.2,
+            "tdo": 5004.0,
+            "ttw": 35.2,
+            "faints": 0,
+            "survivalRate": 100.0
+          },
+          {
+            "name": "Venusaur (G-Max)",
+            "types": [
+              "Grass",
+              "Poison"
+            ],
+            "fast": "Vine Whip",
+            "charged": "Frenzy Plant",
+            "maxMove": "G-Max Vine Lash",
+            "role": "attacker",
+            "dps": 164.9,
+            "tdo": 5872.0,
+            "ttw": 35.6,
+            "faints": 0,
+            "survivalRate": 100.0
+          }
+        ],
+        "dodging": [
+          {
+            "name": "Rillaboom (G-Max)",
+            "types": [
+              "Grass"
+            ],
+            "fast": "Razor Leaf",
+            "charged": "Drum Beating",
+            "maxMove": "G-Max Drum Solo",
+            "role": "attacker",
+            "dps": 191.1,
+            "tdo": 5532.0,
+            "ttw": 28.9,
+            "faints": 0,
+            "survivalRate": 100.0
+          },
+          {
+            "name": "Electivire (D-Max)",
+            "types": [
+              "Electric"
+            ],
+            "fast": "Thunder Shock",
+            "charged": "Wild Charge",
+            "maxMove": "Max Lightning",
+            "role": "attacker",
+            "dps": 209.0,
+            "tdo": 6166.0,
+            "ttw": 29.5,
+            "faints": 0,
+            "survivalRate": 100.0
+          },
+          {
+            "name": "Zapdos (D-Max)",
+            "types": [
+              "Electric",
+              "Flying"
+            ],
+            "fast": "Thunder Shock",
+            "charged": "Thunderbolt",
+            "maxMove": "Max Lightning",
+            "role": "attacker",
+            "dps": 204.7,
+            "tdo": 6092.0,
+            "ttw": 29.8,
+            "faints": 0,
+            "survivalRate": 100.0
+          },
+          {
+            "name": "Zamazenta (Crowned Shield)",
+            "types": [
+              "Fighting",
+              "Steel"
+            ],
+            "fast": "Metal Claw",
+            "charged": "Behemoth Bash",
+            "maxMove": "Max Guard",
+            "role": "tank",
+            "dps": 120.5,
+            "tdo": 5005.0,
+            "ttw": 41.5,
+            "faints": 0,
+            "survivalRate": 100.0
+          },
+          {
+            "name": "Blissey (D-Max)",
+            "types": [
+              "Normal"
+            ],
+            "fast": "Pound",
+            "charged": "Wild Charge",
+            "maxMove": "Max Spirit",
+            "role": "healer",
+            "dps": 159.9,
+            "tdo": 6403.0,
+            "ttw": 40.0,
+            "faints": 0,
+            "survivalRate": 100.0
+          },
+          {
+            "name": "Toxtricity (G-Max)",
+            "types": [
+              "Electric",
+              "Poison"
+            ],
+            "fast": "Spark",
+            "charged": "Wild Charge",
+            "maxMove": "G-Max Stun Shock",
+            "role": "attacker",
+            "dps": 170.0,
+            "tdo": 5070.0,
+            "ttw": 29.8,
+            "faints": 0,
+            "survivalRate": 100.0
+          },
+          {
+            "name": "Raikou (D-Max)",
+            "types": [
+              "Electric"
+            ],
+            "fast": "Thunder Shock",
+            "charged": "Wild Charge",
+            "maxMove": "Max Lightning",
+            "role": "attacker",
+            "dps": 200.0,
+            "tdo": 5965.0,
+            "ttw": 29.8,
+            "faints": 0,
+            "survivalRate": 100.0
+          },
+          {
+            "name": "Rillaboom (D-Max)",
+            "types": [
+              "Grass"
+            ],
+            "fast": "Razor Leaf",
+            "charged": "Drum Beating",
+            "maxMove": "Max Overgrowth",
+            "role": "attacker",
+            "dps": 204.2,
+            "tdo": 6109.0,
+            "ttw": 29.9,
+            "faints": 0,
+            "survivalRate": 100.0
+          },
+          {
+            "name": "Toxtricity (D-Max)",
+            "types": [
+              "Electric",
+              "Poison"
+            ],
+            "fast": "Spark",
+            "charged": "Wild Charge",
+            "maxMove": "Max Lightning",
+            "role": "attacker",
+            "dps": 181.5,
+            "tdo": 5616.0,
+            "ttw": 30.9,
+            "faints": 0,
+            "survivalRate": 100.0
+          },
+          {
+            "name": "Tsareena (D-Max)",
+            "types": [
+              "Grass"
+            ],
+            "fast": "Magical Leaf",
+            "charged": "Grass Knot",
+            "maxMove": "Max Overgrowth",
+            "role": "attacker",
+            "dps": 184.6,
+            "tdo": 5817.0,
+            "ttw": 31.5,
+            "faints": 0,
+            "survivalRate": 100.0
+          },
+          {
+            "name": "Regirock (D-Max)",
+            "types": [
+              "Rock"
+            ],
+            "fast": "Lock On",
+            "charged": "Zap Cannon",
+            "maxMove": "Max Guard",
+            "role": "tank",
+            "dps": 123.4,
+            "tdo": 5006.0,
+            "ttw": 40.6,
+            "faints": 0,
+            "survivalRate": 100.0
+          },
+          {
+            "name": "Chansey (D-Max)",
+            "types": [
+              "Normal"
+            ],
+            "fast": "Pound",
+            "charged": "Hyper Beam",
+            "maxMove": "Max Spirit",
+            "role": "healer",
+            "dps": 131.2,
+            "tdo": 5826.0,
+            "ttw": 44.4,
+            "faints": 0,
+            "survivalRate": 100.0
+          },
+          {
+            "name": "Jolteon (D-Max)",
+            "types": [
+              "Electric"
+            ],
+            "fast": "Thunder Shock",
+            "charged": "Zap Cannon",
+            "maxMove": "Max Lightning",
+            "role": "attacker",
+            "dps": 173.4,
+            "tdo": 5560.0,
+            "ttw": 32.1,
+            "faints": 0,
+            "survivalRate": 100.0
+          },
+          {
+            "name": "Venusaur (G-Max)",
+            "types": [
+              "Grass",
+              "Poison"
+            ],
+            "fast": "Vine Whip",
+            "charged": "Frenzy Plant",
+            "maxMove": "G-Max Vine Lash",
+            "role": "attacker",
+            "dps": 153.4,
+            "tdo": 5006.0,
+            "ttw": 32.6,
+            "faints": 0,
+            "survivalRate": 100.0
+          },
+          {
+            "name": "Electabuzz (D-Max)",
+            "types": [
+              "Electric"
+            ],
+            "fast": "Thunder Shock",
+            "charged": "Wild Charge",
+            "maxMove": "Max Lightning",
+            "role": "attacker",
+            "dps": 148.7,
+            "tdo": 5003.0,
+            "ttw": 33.6,
+            "faints": 0,
+            "survivalRate": 100.0
+          }
+        ],
+        "team_composition": {
+          "standard": {
+            "min_players_needed": 1,
+            "strategy_label": "1 Attacker + 1 Tank + 1 Healer",
+            "slot1": {
+              "name": "Electivire (D-Max)",
+              "types": [
+                "Electric"
+              ],
+              "role": "attacker",
+              "fast": "Thunder Shock",
+              "charged": "Wild Charge",
+              "maxMove": "Max Lightning",
+              "dps": 198.5,
+              "tdo": 6197.0
+            },
+            "slot2": {
+              "name": "Zamazenta (Crowned Shield)",
+              "types": [
+                "Fighting",
+                "Steel"
+              ],
+              "role": "tank",
+              "fast": "Metal Claw",
+              "charged": "Behemoth Bash",
+              "maxMove": "Max Guard",
+              "dps": 79.7,
+              "tdo": 5055.0
+            },
+            "slot3": {
+              "name": "Blissey (D-Max)",
+              "types": [
+                "Normal"
+              ],
+              "role": "healer",
+              "fast": "Pound",
+              "charged": "Wild Charge",
+              "maxMove": "Max Spirit",
+              "dps": 124.0,
+              "tdo": 5320.0
+            }
+          },
+          "dodging": {
+            "min_players_needed": 1,
+            "strategy_label": "1 Attacker + 1 Tank + 1 Healer",
+            "slot1": {
+              "name": "Rillaboom (G-Max)",
+              "types": [
+                "Grass"
+              ],
+              "role": "attacker",
+              "fast": "Razor Leaf",
+              "charged": "Drum Beating",
+              "maxMove": "G-Max Drum Solo",
+              "dps": 191.1,
+              "tdo": 5532.0
+            },
+            "slot2": {
+              "name": "Zamazenta (Crowned Shield)",
+              "types": [
+                "Fighting",
+                "Steel"
+              ],
+              "role": "tank",
+              "fast": "Metal Claw",
+              "charged": "Behemoth Bash",
+              "maxMove": "Max Guard",
+              "dps": 120.5,
+              "tdo": 5005.0
+            },
+            "slot3": {
+              "name": "Blissey (D-Max)",
+              "types": [
+                "Normal"
+              ],
+              "role": "healer",
+              "fast": "Pound",
+              "charged": "Wild Charge",
+              "maxMove": "Max Spirit",
+              "dps": 159.9,
+              "tdo": 6403.0
+            }
+          }
+        }
+      },
+      "l50": {
+        "standard": [
+          {
+            "name": "Zapdos (D-Max)",
+            "types": [
+              "Electric",
+              "Flying"
+            ],
+            "fast": "Thunder Shock",
+            "charged": "Zap Cannon",
+            "maxMove": "Max Lightning",
+            "role": "attacker",
+            "dps": 212.3,
+            "tdo": 6378.0,
+            "ttw": 30.0,
+            "faints": 0,
+            "survivalRate": 100.0
+          },
+          {
+            "name": "Electivire (D-Max)",
+            "types": [
+              "Electric"
+            ],
+            "fast": "Thunder Shock",
+            "charged": "Wild Charge",
+            "maxMove": "Max Lightning",
+            "role": "attacker",
+            "dps": 171.1,
+            "tdo": 5149.0,
+            "ttw": 30.1,
+            "faints": 0,
+            "survivalRate": 100.0
+          },
+          {
+            "name": "Rillaboom (G-Max)",
+            "types": [
+              "Grass"
+            ],
+            "fast": "Scratch",
+            "charged": "Drum Beating",
+            "maxMove": "G-Max Drum Solo",
+            "role": "attacker",
+            "dps": 178.4,
+            "tdo": 5473.0,
+            "ttw": 30.7,
+            "faints": 0,
+            "survivalRate": 100.0
+          },
+          {
+            "name": "Zamazenta (Crowned Shield)",
+            "types": [
+              "Fighting",
+              "Steel"
+            ],
+            "fast": "Metal Claw",
+            "charged": "Behemoth Bash",
+            "maxMove": "Max Guard",
+            "role": "tank",
+            "dps": 95.1,
+            "tdo": 5017.0,
+            "ttw": 52.7,
+            "faints": 0,
+            "survivalRate": 100.0
+          },
+          {
+            "name": "Blissey (D-Max)",
+            "types": [
+              "Normal"
+            ],
+            "fast": "Pound",
+            "charged": "Wild Charge",
+            "maxMove": "Max Spirit",
+            "role": "healer",
+            "dps": 134.7,
+            "tdo": 5696.0,
+            "ttw": 42.3,
+            "faints": 0,
+            "survivalRate": 100.0
+          },
+          {
+            "name": "Raikou (D-Max)",
+            "types": [
+              "Electric"
+            ],
+            "fast": "Thunder Shock",
+            "charged": "Wild Charge",
+            "maxMove": "Max Lightning",
+            "role": "attacker",
+            "dps": 205.1,
+            "tdo": 6353.0,
+            "ttw": 31.0,
+            "faints": 0,
+            "survivalRate": 100.0
+          },
+          {
+            "name": "Rillaboom (D-Max)",
+            "types": [
+              "Grass"
+            ],
+            "fast": "Razor Leaf",
+            "charged": "Drum Beating",
+            "maxMove": "Max Overgrowth",
+            "role": "attacker",
+            "dps": 163.7,
+            "tdo": 5194.0,
+            "ttw": 31.7,
+            "faints": 0,
+            "survivalRate": 100.0
+          },
+          {
+            "name": "Toxtricity (G-Max)",
+            "types": [
+              "Electric",
+              "Poison"
+            ],
+            "fast": "Spark",
+            "charged": "Wild Charge",
+            "maxMove": "G-Max Stun Shock",
+            "role": "attacker",
+            "dps": 167.9,
+            "tdo": 5398.0,
+            "ttw": 32.2,
+            "faints": 0,
+            "survivalRate": 100.0
+          },
+          {
+            "name": "Jolteon (D-Max)",
+            "types": [
+              "Electric"
+            ],
+            "fast": "Thunder Shock",
+            "charged": "Zap Cannon",
+            "maxMove": "Max Lightning",
+            "role": "attacker",
+            "dps": 182.6,
+            "tdo": 5885.0,
+            "ttw": 32.2,
+            "faints": 0,
+            "survivalRate": 100.0
+          },
+          {
+            "name": "Electabuzz (D-Max)",
+            "types": [
+              "Electric"
+            ],
+            "fast": "Thunder Shock",
+            "charged": "Wild Charge",
+            "maxMove": "Max Lightning",
+            "role": "attacker",
+            "dps": 160.9,
+            "tdo": 5304.0,
+            "ttw": 33.0,
+            "faints": 0,
+            "survivalRate": 100.0
+          },
+          {
+            "name": "Regirock (D-Max)",
+            "types": [
+              "Rock"
+            ],
+            "fast": "Lock On",
+            "charged": "Zap Cannon",
+            "maxMove": "Max Guard",
+            "role": "tank",
+            "dps": 94.7,
+            "tdo": 5073.0,
+            "ttw": 53.6,
+            "faints": 0,
+            "survivalRate": 100.0
+          },
+          {
+            "name": "Chansey (D-Max)",
+            "types": [
+              "Normal"
+            ],
+            "fast": "Pound",
+            "charged": "Hyper Beam",
+            "maxMove": "Max Spirit",
+            "role": "healer",
+            "dps": 104.7,
+            "tdo": 5092.0,
+            "ttw": 48.6,
+            "faints": 0,
+            "survivalRate": 100.0
+          },
+          {
+            "name": "Raichu (D-Max)",
+            "types": [
+              "Electric"
+            ],
+            "fast": "Thunder Shock",
+            "charged": "Wild Charge",
+            "maxMove": "Max Lightning",
+            "role": "attacker",
+            "dps": 155.8,
+            "tdo": 5197.0,
+            "ttw": 33.4,
+            "faints": 0,
+            "survivalRate": 100.0
+          },
+          {
+            "name": "Tsareena (D-Max)",
+            "types": [
+              "Grass"
+            ],
+            "fast": "Magical Leaf",
+            "charged": "Grass Knot",
+            "maxMove": "Max Overgrowth",
+            "role": "attacker",
+            "dps": 186.0,
+            "tdo": 6233.0,
+            "ttw": 33.5,
+            "faints": 0,
+            "survivalRate": 100.0
+          },
+          {
+            "name": "Toxtricity (D-Max)",
+            "types": [
+              "Electric",
+              "Poison"
+            ],
+            "fast": "Spark",
+            "charged": "Wild Charge",
+            "maxMove": "Max Lightning",
+            "role": "attacker",
+            "dps": 176.5,
+            "tdo": 5968.0,
+            "ttw": 33.8,
+            "faints": 0,
+            "survivalRate": 100.0
+          }
+        ],
+        "dodging": [
+          {
+            "name": "Electivire (D-Max)",
+            "types": [
+              "Electric"
+            ],
+            "fast": "Thunder Shock",
+            "charged": "Wild Charge",
+            "maxMove": "Max Lightning",
+            "role": "attacker",
+            "dps": 186.3,
+            "tdo": 5040.0,
+            "ttw": 27.1,
+            "faints": 0,
+            "survivalRate": 100.0
+          },
+          {
+            "name": "Rillaboom (G-Max)",
+            "types": [
+              "Grass"
+            ],
+            "fast": "Razor Leaf",
+            "charged": "Drum Beating",
+            "maxMove": "G-Max Drum Solo",
+            "role": "attacker",
+            "dps": 205.5,
+            "tdo": 5879.0,
+            "ttw": 28.6,
+            "faints": 0,
+            "survivalRate": 100.0
+          },
+          {
+            "name": "Raikou (D-Max)",
+            "types": [
+              "Electric"
+            ],
+            "fast": "Thunder Shock",
+            "charged": "Wild Charge",
+            "maxMove": "Max Lightning",
+            "role": "attacker",
+            "dps": 217.9,
+            "tdo": 6332.0,
+            "ttw": 29.1,
+            "faints": 0,
+            "survivalRate": 100.0
+          },
+          {
+            "name": "Zamazenta (Crowned Shield)",
+            "types": [
+              "Fighting",
+              "Steel"
+            ],
+            "fast": "Metal Claw",
+            "charged": "Behemoth Bash",
+            "maxMove": "Max Guard",
+            "role": "tank",
+            "dps": 99.0,
+            "tdo": 5006.0,
+            "ttw": 50.6,
+            "faints": 0,
+            "survivalRate": 100.0
+          },
+          {
+            "name": "Blissey (D-Max)",
+            "types": [
+              "Normal"
+            ],
+            "fast": "Pound",
+            "charged": "Wild Charge",
+            "maxMove": "Max Spirit",
+            "role": "healer",
+            "dps": 140.6,
+            "tdo": 5722.0,
+            "ttw": 40.7,
+            "faints": 0,
+            "survivalRate": 100.0
+          },
+          {
+            "name": "Zapdos (D-Max)",
+            "types": [
+              "Electric",
+              "Flying"
+            ],
+            "fast": "Thunder Shock",
+            "charged": "Thunderbolt",
+            "maxMove": "Max Lightning",
+            "role": "attacker",
+            "dps": 210.2,
+            "tdo": 6170.0,
+            "ttw": 29.4,
+            "faints": 0,
+            "survivalRate": 100.0
+          },
+          {
+            "name": "Rillaboom (D-Max)",
+            "types": [
+              "Grass"
+            ],
+            "fast": "Razor Leaf",
+            "charged": "Drum Beating",
+            "maxMove": "Max Overgrowth",
+            "role": "attacker",
+            "dps": 171.6,
+            "tdo": 5059.0,
+            "ttw": 29.5,
+            "faints": 0,
+            "survivalRate": 100.0
+          },
+          {
+            "name": "Toxtricity (G-Max)",
+            "types": [
+              "Electric",
+              "Poison"
+            ],
+            "fast": "Spark",
+            "charged": "Wild Charge",
+            "maxMove": "G-Max Stun Shock",
+            "role": "attacker",
+            "dps": 182.2,
+            "tdo": 5407.0,
+            "ttw": 29.7,
+            "faints": 0,
+            "survivalRate": 100.0
+          },
+          {
+            "name": "Toxtricity (D-Max)",
+            "types": [
+              "Electric",
+              "Poison"
+            ],
+            "fast": "Spark",
+            "charged": "Wild Charge",
+            "maxMove": "Max Lightning",
+            "role": "attacker",
+            "dps": 195.1,
+            "tdo": 5985.0,
+            "ttw": 30.7,
+            "faints": 0,
+            "survivalRate": 100.0
+          },
+          {
+            "name": "Jolteon (D-Max)",
+            "types": [
+              "Electric"
+            ],
+            "fast": "Thunder Shock",
+            "charged": "Zap Cannon",
+            "maxMove": "Max Lightning",
+            "role": "attacker",
+            "dps": 190.4,
+            "tdo": 5890.0,
+            "ttw": 30.9,
+            "faints": 0,
+            "survivalRate": 100.0
+          },
+          {
+            "name": "Regirock (D-Max)",
+            "types": [
+              "Rock"
+            ],
+            "fast": "Lock On",
+            "charged": "Zap Cannon",
+            "maxMove": "Max Guard",
+            "role": "tank",
+            "dps": 102.2,
+            "tdo": 5012.0,
+            "ttw": 49.0,
+            "faints": 0,
+            "survivalRate": 100.0
+          },
+          {
+            "name": "Chansey (D-Max)",
+            "types": [
+              "Normal"
+            ],
+            "fast": "Pound",
+            "charged": "Hyper Beam",
+            "maxMove": "Max Spirit",
+            "role": "healer",
+            "dps": 113.1,
+            "tdo": 5115.0,
+            "ttw": 45.2,
+            "faints": 0,
+            "survivalRate": 100.0
+          },
+          {
+            "name": "Tsareena (D-Max)",
+            "types": [
+              "Grass"
+            ],
+            "fast": "Magical Leaf",
+            "charged": "Grass Knot",
+            "maxMove": "Max Overgrowth",
+            "role": "attacker",
+            "dps": 199.4,
+            "tdo": 6189.0,
+            "ttw": 31.0,
+            "faints": 0,
+            "survivalRate": 100.0
+          },
+          {
+            "name": "Raichu (D-Max)",
+            "types": [
+              "Electric"
+            ],
+            "fast": "Spark",
+            "charged": "Wild Charge",
+            "maxMove": "Max Lightning",
+            "role": "attacker",
+            "dps": 164.0,
+            "tdo": 5212.0,
+            "ttw": 31.8,
+            "faints": 0,
+            "survivalRate": 100.0
+          },
+          {
+            "name": "Venusaur (G-Max)",
+            "types": [
+              "Grass",
+              "Poison"
+            ],
+            "fast": "Vine Whip",
+            "charged": "Frenzy Plant",
+            "maxMove": "G-Max Vine Lash",
+            "role": "attacker",
+            "dps": 204.1,
+            "tdo": 6493.0,
+            "ttw": 31.8,
+            "faints": 0,
+            "survivalRate": 100.0
+          }
+        ],
+        "team_composition": {
+          "standard": {
+            "min_players_needed": 1,
+            "strategy_label": "1 Attacker + 1 Tank + 1 Healer",
+            "slot1": {
+              "name": "Zapdos (D-Max)",
+              "types": [
+                "Electric",
+                "Flying"
+              ],
+              "role": "attacker",
+              "fast": "Thunder Shock",
+              "charged": "Zap Cannon",
+              "maxMove": "Max Lightning",
+              "dps": 212.3,
+              "tdo": 6378.0
+            },
+            "slot2": {
+              "name": "Zamazenta (Crowned Shield)",
+              "types": [
+                "Fighting",
+                "Steel"
+              ],
+              "role": "tank",
+              "fast": "Metal Claw",
+              "charged": "Behemoth Bash",
+              "maxMove": "Max Guard",
+              "dps": 95.1,
+              "tdo": 5017.0
+            },
+            "slot3": {
+              "name": "Blissey (D-Max)",
+              "types": [
+                "Normal"
+              ],
+              "role": "healer",
+              "fast": "Pound",
+              "charged": "Wild Charge",
+              "maxMove": "Max Spirit",
+              "dps": 134.7,
+              "tdo": 5696.0
+            }
+          },
+          "dodging": {
+            "min_players_needed": 1,
+            "strategy_label": "1 Attacker + 1 Tank + 1 Healer",
+            "slot1": {
+              "name": "Electivire (D-Max)",
+              "types": [
+                "Electric"
+              ],
+              "role": "attacker",
+              "fast": "Thunder Shock",
+              "charged": "Wild Charge",
+              "maxMove": "Max Lightning",
+              "dps": 186.3,
+              "tdo": 5040.0
+            },
+            "slot2": {
+              "name": "Zamazenta (Crowned Shield)",
+              "types": [
+                "Fighting",
+                "Steel"
+              ],
+              "role": "tank",
+              "fast": "Metal Claw",
+              "charged": "Behemoth Bash",
+              "maxMove": "Max Guard",
+              "dps": 99.0,
+              "tdo": 5006.0
+            },
+            "slot3": {
+              "name": "Blissey (D-Max)",
+              "types": [
+                "Normal"
+              ],
+              "role": "healer",
+              "fast": "Pound",
+              "charged": "Wild Charge",
+              "maxMove": "Max Spirit",
+              "dps": 140.6,
+              "tdo": 5722.0
             }
           }
         }

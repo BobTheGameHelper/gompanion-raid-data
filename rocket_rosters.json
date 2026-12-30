@@ -454,6 +454,70 @@
     }
   },
   {
+    "id": "water_male_grunt",
+    "name": "Water Grunt (Male)",
+    "type": "Water",
+    "dialogue": "These waters are treacherous!",
+    "gender": "Male",
+    "roster": {
+      "slot1": [
+        "Magikarp",
+        "Feebas"
+      ],
+      "slot2": [
+        "Magikarp"
+      ],
+      "slot3": [
+        "Magikarp",
+        "Gyarados"
+      ]
+    }
+  },
+  {
+    "id": "starter_grunt",
+    "name": "Starter Grunt",
+    "type": "Normal",
+    "dialogue": "Don't bother - I've already won!",
+    "gender": "Male",
+    "roster": {
+      "slot1": [
+        "Bulbasaur",
+        "Charmander",
+        "Squirtle"
+      ],
+      "slot2": [
+        "Ivysaur",
+        "Charmeleon",
+        "Wartortle"
+      ],
+      "slot3": [
+        "Venusaur",
+        "Charizard",
+        "Blastoise"
+      ]
+    }
+  },
+  {
+    "id": "decoy_grunt",
+    "name": "Decoy Grunt",
+    "type": "Normal",
+    "dialogue": "Fooled ya!",
+    "gender": "Female",
+    "roster": {
+      "slot1": [
+        "Bellsprout"
+      ],
+      "slot2": [
+        "Raticate",
+        "Weepinbell"
+      ],
+      "slot3": [
+        "Raticate",
+        "Snorlax"
+      ]
+    }
+  },
+  {
     "id": "arlo",
     "name": "Arlo",
     "type": "Leader",
