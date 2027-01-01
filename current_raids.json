@@ -1,13 +1,24 @@
 {
   "bosses": [
     {
-      "name": "Absol",
+      "name": "Aggron",
       "tier": "T3",
       "types": [
-        "Dark"
+        "Steel",
+        "Rock"
       ],
-      "cp20": 1443,
-      "cp25": 1804
+      "cp20": 1714,
+      "cp25": 2142
+    },
+    {
+      "name": "Avalugg (Hisuian)",
+      "tier": "T3",
+      "types": [
+        "Ice",
+        "Rock"
+      ],
+      "cp20": 1975,
+      "cp25": 2469
     },
     {
       "name": "Falinks (MEGA)",
@@ -39,6 +50,26 @@
       "cp25": 517
     },
     {
+      "name": "Landorus (Therian)",
+      "tier": "T5",
+      "types": [
+        "Ground",
+        "Flying"
+      ],
+      "cp20": 2241,
+      "cp25": 2801
+    },
+    {
+      "name": "Mr. Mime (Galarian)",
+      "tier": "T3",
+      "types": [
+        "Ice",
+        "Psychic"
+      ],
+      "cp20": 1181,
+      "cp25": 1477
+    },
+    {
       "name": "Pikachu",
       "tier": "T1",
       "types": [
@@ -46,25 +77,6 @@
       ],
       "cp20": 536,
       "cp25": 669
-    },
-    {
-      "name": "Primeape",
-      "tier": "T3",
-      "types": [
-        "Fighting"
-      ],
-      "cp20": 1307,
-      "cp25": 1634
-    },
-    {
-      "name": "Raichu (Alola)",
-      "tier": "T3",
-      "types": [
-        "Electric",
-        "Psychic"
-      ],
-      "cp20": 1306,
-      "cp25": 1633
     },
     {
       "name": "Shadow Cacnea",
@@ -132,6 +144,25 @@
       ],
       "cp20": 1236,
       "cp25": 1546
+    },
+    {
+      "name": "Thundurus (Therian)",
+      "tier": "T5",
+      "types": [
+        "Electric",
+        "Flying"
+      ],
+      "cp20": 2091,
+      "cp25": 2613
+    },
+    {
+      "name": "Tornadus (Therian)",
+      "tier": "T5",
+      "types": [
+        "Flying"
+      ],
+      "cp20": 1837,
+      "cp25": 2296
     }
   ]
 }
